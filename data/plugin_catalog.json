@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:56:31.751993+00:00",
+  "generated_at": "2026-12-02T11:51:44.963702+00:00",
   "plugins": {
     "startree-pinot-datasource": {
       "name": "StarTree Pinot",
@@ -13,13 +13,13 @@
     },
     "grafana-assistant-app": {
       "name": "Grafana Assistant",
-      "version": "2.1.19",
+      "version": "2.1.20",
       "type": "Application",
       "description": "AI assistant for Grafana that helps teams troubleshoot issues, query telemetry, manage dashboards, and navigate Grafana in Cloud or connected self-managed deployments.",
       "url": "https://grafana.com/grafana/plugins/grafana-assistant-app/",
       "repository": "https://github.com/grafana/grafana-assistant-app",
       "created_at": "2025-05-20T15:22:03.000Z",
-      "updated_at": "2026-11-24T14:42:08.000Z"
+      "updated_at": "2026-12-01T11:10:08.000Z"
     },
     "yesoreyeram-infinity-datasource": {
       "name": "Infinity",
@@ -73,13 +73,13 @@
     },
     "grafana-github-datasource": {
       "name": "GitHub",
-      "version": "2.11.0",
+      "version": "2.11.1",
       "type": "Data Source",
       "description": "The GitHub data source plugin for Grafana lets you to query the GitHub API in Grafana so you can visualize your GitHub repositories and projects.",
       "url": "https://grafana.com/grafana/plugins/grafana-github-datasource/",
       "repository": "https://github.com/grafana/github-datasource",
       "created_at": "2020-09-11T04:02:59.000Z",
-      "updated_at": "2026-11-18T21:30:03.000Z"
+      "updated_at": "2026-12-01T14:59:42.000Z"
     },
     "kensobi-spcboxplot-panel": {
       "name": "SPC Box Plot",
@@ -363,13 +363,13 @@
     },
     "vertamedia-clickhouse-datasource": {
       "name": "Altinity plugin for ClickHouse",
-      "version": "3.5.0",
+      "version": "3.6.0",
       "type": "Data Source",
       "description": "Altinity Grafana datasource for ClickHouse",
       "url": "https://grafana.com/grafana/plugins/vertamedia-clickhouse-datasource/",
       "repository": "https://github.com/Altinity/clickhouse-grafana",
       "created_at": "2017-03-01T09:52:51.000Z",
-      "updated_at": "2026-08-11T13:32:47.000Z"
+      "updated_at": "2026-12-01T11:39:28.000Z"
     },
     "grafana-athena-datasource": {
       "name": "Amazon Athena",
@@ -379,7 +379,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-athena-datasource/",
       "repository": "https://github.com/grafana/athena-datasource",
       "created_at": "2021-11-24T08:55:41.000Z",
-      "updated_at": "2026-11-02T14:58:55.000Z"
+      "updated_at": "2026-12-02T09:59:29.000Z"
     },
     "grafana-aurora-datasource": {
       "name": "Amazon Aurora",
@@ -389,7 +389,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-aurora-datasource/",
       "repository": "https://github.com/grafana/grafana-aurora-datasource",
       "created_at": "2024-07-29T18:01:40.000Z",
-      "updated_at": "2026-11-18T21:41:34.000Z"
+      "updated_at": "2026-12-02T11:45:37.000Z"
     },
     "grafana-amazonprometheus-datasource": {
       "name": "Amazon Managed Service for Prometheus",
@@ -409,17 +409,17 @@
       "url": "https://grafana.com/grafana/plugins/grafana-redshift-datasource/",
       "repository": "https://github.com/grafana/redshift-datasource",
       "created_at": "2021-11-24T08:37:47.000Z",
-      "updated_at": "2026-11-19T19:45:53.000Z"
+      "updated_at": "2026-12-02T09:38:31.000Z"
     },
     "grafana-timestream-datasource": {
       "name": "Amazon Timestream",
-      "version": "2.14.6",
+      "version": "2.15.0",
       "type": "Data Source",
       "description": "Managed timeseries database from amazon",
       "url": "https://grafana.com/grafana/plugins/grafana-timestream-datasource/",
       "repository": "https://github.com/grafana/timestream-datasource",
       "created_at": "2018-11-28T21:50:21.000Z",
-      "updated_at": "2026-11-24T21:48:58.000Z"
+      "updated_at": "2026-12-02T11:46:44.000Z"
     },
     "macropower-analytics-panel": {
       "name": "Analytics Panel",
@@ -489,7 +489,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-astradb-datasource/",
       "repository": "https://github.com/grafana/astradb-datasource",
       "created_at": "2022-09-06T18:49:23.000Z",
-      "updated_at": "2026-11-04T16:49:42.000Z"
+      "updated_at": "2026-12-02T09:53:41.000Z"
     },
     "rocketcom-astrotheme-panel": {
       "name": "Astro Theme",
@@ -519,7 +519,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-x-ray-datasource/",
       "repository": "https://github.com/grafana/x-ray-datasource",
       "created_at": "2020-09-28T17:55:09.000Z",
-      "updated_at": "2026-11-19T20:20:00.000Z"
+      "updated_at": "2026-12-02T09:26:12.000Z"
     },
     "ivlabsdev-awscostexplorer-datasource": {
       "name": "AWS Cost Explorer",
@@ -549,7 +549,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-iot-sitewise-datasource/",
       "repository": "https://github.com/grafana/iot-sitewise-datasource",
       "created_at": "2020-10-08T18:15:44.000Z",
-      "updated_at": "2026-11-19T19:41:36.000Z"
+      "updated_at": "2026-12-02T09:27:36.000Z"
     },
     "grafana-iot-twinmaker-app": {
       "name": "AWS IoT TwinMaker App",
@@ -599,7 +599,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-azure-data-explorer-datasource/",
       "repository": "https://github.com/grafana/azure-data-explorer-datasource",
       "created_at": "2018-10-05T22:35:34.000Z",
-      "updated_at": "2026-11-11T12:53:40.000Z"
+      "updated_at": "2026-12-02T01:14:27.000Z"
     },
     "grafana-azuredevops-datasource": {
       "name": "Azure DevOps",
@@ -613,7 +613,7 @@
     },
     "grafana-azure-monitor-datasource": {
       "name": "Azure Monitor",
-      "version": "13.1.0",
+      "version": "13.1.1",
       "type": "Data Source",
       "description": "Data source for Microsoft Azure Monitor & Application Insights",
       "url": "https://grafana.com/grafana/plugins/grafana-azure-monitor-datasource/",
@@ -853,13 +853,13 @@
     },
     "checkmk-cloud-datasource": {
       "name": "Checkmk data source",
-      "version": "4.1.1",
+      "version": "4.2.1",
       "type": "Data Source",
-      "description": "Checkmk data source for Checkmk 2.2.0 or higher",
+      "description": "Checkmk data source for Checkmk 2.3.0 or higher",
       "url": "https://grafana.com/grafana/plugins/checkmk-cloud-datasource/",
       "repository": "https://github.com/Checkmk/grafana-checkmk-datasource",
       "created_at": "2023-06-08T12:08:19.000Z",
-      "updated_at": "2026-06-09T14:41:59.000Z"
+      "updated_at": "2026-12-01T11:12:18.000Z"
     },
     "crestdata-ciscoasa-datasource": {
       "name": "Cisco ASA",
@@ -893,13 +893,13 @@
     },
     "crestdata-citrixcloud-datasource": {
       "name": "Citrix Cloud",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "type": "Data Source",
       "description": "Query Citrix Cloud platform data — system logs, administrators, Cloud Connectors, licensing, notifications, and resource locations.",
       "url": "https://grafana.com/grafana/plugins/crestdata-citrixcloud-datasource/",
       "repository": "",
       "created_at": "2026-09-14T11:00:57.000Z",
-      "updated_at": "2026-11-20T14:51:19.000Z"
+      "updated_at": "2026-12-01T12:50:08.000Z"
     },
     "crestdata-citrixdaas-datasource": {
       "name": "Citrix DaaS",
@@ -1249,7 +1249,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-dynamodb-datasource/",
       "repository": "https://github.com/grafana/dynamodb-datasource",
       "created_at": "2024-03-21T18:19:50.000Z",
-      "updated_at": "2026-11-19T19:35:12.000Z"
+      "updated_at": "2026-12-02T11:46:35.000Z"
     },
     "grafana-dynatrace-datasource": {
       "name": "Dynatrace",
@@ -1349,7 +1349,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-falconlogscale-datasource/",
       "repository": "https://github.com/grafana/falconlogscale-datasource",
       "created_at": "2023-05-08T14:16:02.000Z",
-      "updated_at": "2026-11-04T16:46:23.000Z"
+      "updated_at": "2026-12-02T10:26:10.000Z"
     },
     "siostech-fiap-datasource": {
       "name": "fiap",
@@ -1509,7 +1509,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-bigquery-datasource/",
       "repository": "https://github.com/grafana/google-bigquery-datasource",
       "created_at": "2022-01-13T13:35:17.000Z",
-      "updated_at": "2026-11-24T19:23:59.000Z"
+      "updated_at": "2026-12-02T11:00:29.000Z"
     },
     "googlecloud-logging-datasource": {
       "name": "Google Cloud Logging",
@@ -1561,6 +1561,16 @@
       "created_at": "2025-02-21T11:31:30.000Z",
       "updated_at": "2026-11-17T10:51:55.000Z"
     },
+    "digitalrcs-currentviewexporter-app": {
+      "name": "Grafana Current View Exporter",
+      "version": "1.2.5",
+      "type": "Application",
+      "description": "Export the current dashboard as a browser-local PNG without calling render endpoints or deliberately refreshing datasource queries.",
+      "url": "https://grafana.com/grafana/plugins/digitalrcs-currentviewexporter-app/",
+      "repository": "https://github.com/digitalrcs/grafana-current-view-exporter",
+      "created_at": "2026-10-30T11:57:54.000Z",
+      "updated_at": "2026-12-01T12:31:17.000Z"
+    },
     "grafana-enterprise-logs-app": {
       "name": "Grafana Enterprise Logs",
       "version": "7.1.0",
@@ -1593,13 +1603,13 @@
     },
     "digitalrcs-intelligencegateway-panel": {
       "name": "Grafana Intelligence Gateway",
-      "version": "1.1.1",
+      "version": "1.2.1",
       "type": "Panel",
-      "description": "Assess panel query data, reviewed dashboard captures, or uploaded images with local or hosted AI. Connect through the required DigitalRCS secure AI data source.",
+      "description": "Analyze panel query results or uploaded PNG/JPEG images through the DigitalRCS secure AI data source.",
       "url": "https://grafana.com/grafana/plugins/digitalrcs-intelligencegateway-panel/",
       "repository": "https://github.com/DigitalRCS/grafana-intelligence-gateway",
       "created_at": "2026-10-30T11:54:36.000Z",
-      "updated_at": "2026-10-30T17:42:45.000Z"
+      "updated_at": "2026-12-01T11:28:38.000Z"
     },
     "grafana-lokiexplore-app": {
       "name": "Grafana Logs Drilldown",
@@ -1639,7 +1649,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-pyroscope-datasource/",
       "repository": "https://github.com/grafana/grafana-pyroscope-datasource",
       "created_at": "2023-09-13T12:32:29.000Z",
-      "updated_at": "2026-11-02T15:24:24.000Z"
+      "updated_at": "2026-12-02T10:44:50.000Z"
     },
     "grafana-exploretraces-app": {
       "name": "Grafana Traces Drilldown",
@@ -1679,7 +1689,7 @@
       "url": "https://grafana.com/grafana/plugins/graphite/",
       "repository": "https://github.com/grafana/grafana-graphite-datasource",
       "created_at": "2016-03-31T13:10:24.000Z",
-      "updated_at": "2026-10-27T16:05:57.000Z"
+      "updated_at": "2026-12-02T10:44:47.000Z"
     },
     "groonga-datasource": {
       "name": "Groonga",
@@ -1903,13 +1913,13 @@
     },
     "grafana-pathfinder-app": {
       "name": "Interactive learning",
-      "version": "2.30.0",
+      "version": "3.0.0",
       "type": "Application",
       "description": "Get help exactly when and where you need it. Interactive learning brings contextual documentation and interactive guides directly into Grafana, so you can learn and build without leaving your workflow.",
       "url": "https://grafana.com/grafana/plugins/grafana-pathfinder-app/",
       "repository": "https://github.com/grafana/grafana-pathfinder-app",
       "created_at": "2025-10-13T11:29:42.000Z",
-      "updated_at": "2026-11-19T16:34:24.000Z"
+      "updated_at": "2026-12-01T18:57:46.000Z"
     },
     "equansdatahub-tree-panel": {
       "name": "Interactive Tree Panel",
@@ -2003,13 +2013,13 @@
     },
     "keneth80-kchart-panel": {
       "name": "KChart Panel",
-      "version": "1.0.5",
+      "version": "1.0.9",
       "type": "Panel",
       "description": "Hybrid SVG, Canvas, and WebGL time-series panel powered by KChart.",
       "url": "https://grafana.com/grafana/plugins/keneth80-kchart-panel/",
       "repository": "https://github.com/keneth80/k-chart-grafana-panel",
       "created_at": "2026-09-23T09:06:20.000Z",
-      "updated_at": "2026-11-02T10:59:41.000Z"
+      "updated_at": "2026-12-01T11:59:55.000Z"
     },
     "aquaqanalytics-kdbbackend-datasource": {
       "name": "kdb+",
@@ -2021,35 +2031,25 @@
       "created_at": "2022-07-22T13:29:09.000Z",
       "updated_at": "2022-07-29T17:02:39.000Z"
     },
-    "kentik-connect-datasource": {
-      "name": "Kentik",
-      "version": "3.0.1",
-      "type": "Data Source",
-      "description": "Visualize and explore Kentik network observability data in Grafana.",
-      "url": "https://grafana.com/grafana/plugins/kentik-connect-datasource/",
-      "repository": "https://github.com/kentik/kentik-grafana-app",
-      "created_at": "2026-04-07T12:34:40.000Z",
-      "updated_at": "2026-09-15T14:40:08.000Z"
-    },
-    "kentik-connect-app": {
-      "name": "Kentik Connect Pro",
-      "version": "1.8.0",
-      "type": "Application",
-      "description": "This plugin has been replaced by the Kentik Connect Datasource (kentik-connect-datasource). It is kept as a bridge to auto-install the new datasource for existing users. Please configure and use kentik-connect-datasource directly.",
-      "url": "https://grafana.com/grafana/plugins/kentik-connect-app/",
-      "repository": "",
-      "created_at": "2022-02-24T11:09:53.000Z",
-      "updated_at": "2026-05-13T08:29:30.000Z"
+    "ubica-keplergl-panel": {
+      "name": "Kepler Geospatial Maps",
+      "version": "1.12.1",
+      "type": "Panel",
+      "description": "Spatio-temporal maps for Grafana dashboards — trajectories, origin-destination flows and velocity fields from any data source. Runs kepler.gl inside the panel, and works with Grafana Assistant.",
+      "url": "https://grafana.com/grafana/plugins/ubica-keplergl-panel/",
+      "repository": "https://github.com/ubica-ecuador/keplergl-grafana-panel",
+      "created_at": "2026-11-27T10:59:00.000Z",
+      "updated_at": "2026-12-01T13:08:56.000Z"
     },
     "ubica-keplerplus-app": {
       "name": "Kepler Geospatial Maps Plus",
-      "version": "1.5.0",
+      "version": "1.7.0",
       "type": "Application",
       "description": "Every sensor, site and vehicle on the map with its own time series: animated gauge, sparkline, traffic, fleet, surface and 3D layers for energy, networks, environment, IoT and fleets.",
       "url": "https://grafana.com/grafana/plugins/ubica-keplerplus-app/",
       "repository": "",
       "created_at": "2026-10-22T10:31:24.000Z",
-      "updated_at": "2026-10-29T17:32:21.000Z"
+      "updated_at": "2026-12-01T11:10:32.000Z"
     },
     "kinetica-grafana-datasource": {
       "name": "Kinetica",
@@ -2143,13 +2143,13 @@
     },
     "vaduga-mapgl-panel": {
       "name": "Mapgl",
-      "version": "2.13.1",
+      "version": "2.13.3",
       "type": "Panel",
       "description": "Node Graph and Network Geomap",
       "url": "https://grafana.com/grafana/plugins/vaduga-mapgl-panel/",
       "repository": "https://github.com/vaduga/mapgl",
       "created_at": "2023-03-15T16:26:25.000Z",
-      "updated_at": "2026-11-24T16:21:25.000Z"
+      "updated_at": "2026-12-01T13:18:38.000Z"
     },
     "flaminggoat-maptrack3d-panel": {
       "name": "MapTrack3D",
@@ -2219,7 +2219,7 @@
       "url": "https://grafana.com/grafana/plugins/mssql/",
       "repository": "https://github.com/grafana/grafana-mssql-datasource",
       "created_at": "2022-06-23T14:29:30.000Z",
-      "updated_at": "2026-11-02T15:24:09.000Z"
+      "updated_at": "2026-12-02T10:43:43.000Z"
     },
     "grafana-mock-datasource": {
       "name": "Mock",
@@ -2299,17 +2299,17 @@
       "url": "https://grafana.com/grafana/plugins/mysql/",
       "repository": "https://github.com/grafana/grafana-mysql-datasource",
       "created_at": "2018-02-15T18:05:57.000Z",
-      "updated_at": "2026-11-02T17:11:36.000Z"
+      "updated_at": "2026-12-02T10:43:04.000Z"
     },
     "nluecke-n8n-datasource": {
       "name": "n8n",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "type": "Data Source",
       "description": "Workflow and execution observability for n8n Cloud and self-hosted n8n via the n8n public API (community plugin, not affiliated with n8n GmbH)",
       "url": "https://grafana.com/grafana/plugins/nluecke-n8n-datasource/",
       "repository": "https://github.com/nluecke/grafana-n8n-datasource",
       "created_at": "2026-11-05T15:51:27.000Z",
-      "updated_at": "2026-11-06T09:10:13.000Z"
+      "updated_at": "2026-12-01T11:47:25.000Z"
     },
     "kniepdennis-neo4j-datasource": {
       "name": "Neo4j Datasource",
@@ -2453,13 +2453,13 @@
     },
     "sameeraswal-odometer-panel": {
       "name": "Odometer",
-      "version": "1.0.0",
+      "version": "1.2.1",
       "type": "Panel",
       "description": "Display moving counter for countdown countup",
       "url": "https://grafana.com/grafana/plugins/sameeraswal-odometer-panel/",
       "repository": "",
       "created_at": "2023-10-27T02:00:36.000Z",
-      "updated_at": "2023-11-02T12:30:01.000Z"
+      "updated_at": "2026-12-01T12:22:24.000Z"
     },
     "opengemini-opengemini-datasource": {
       "name": "openGemini",
@@ -2499,7 +2499,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-opensearch-datasource/",
       "repository": "https://github.com/grafana/opensearch-datasource",
       "created_at": "2021-08-24T11:56:13.000Z",
-      "updated_at": "2026-11-11T13:19:14.000Z"
+      "updated_at": "2026-12-01T22:01:43.000Z"
     },
     "opentsdb": {
       "name": "OpenTSDB",
@@ -2509,7 +2509,7 @@
       "url": "https://grafana.com/grafana/plugins/opentsdb/",
       "repository": "https://github.com/grafana/grafana-opentsdb-datasource",
       "created_at": "2016-03-31T13:10:24.000Z",
-      "updated_at": "2026-11-02T17:51:41.000Z"
+      "updated_at": "2026-12-02T10:43:08.000Z"
     },
     "operato-windrose-panel": {
       "name": "Operato Windrose",
@@ -2799,7 +2799,7 @@
       "url": "https://grafana.com/grafana/plugins/prometheus/",
       "repository": "https://github.com/grafana/grafana-prometheus-datasource",
       "created_at": "2016-03-31T13:10:24.000Z",
-      "updated_at": "2026-11-24T14:16:03.000Z"
+      "updated_at": "2026-12-02T10:14:46.000Z"
     },
     "grafana-prometheusalerting-app": {
       "name": "Prometheus Alerting",
@@ -2933,13 +2933,13 @@
     },
     "kentrow-rackelevation-panel": {
       "name": "Rack elevation",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "type": "Panel",
       "description": "Front and rear view of server racks, U by U, placed from your inventory data and coloured by device state or metric.",
       "url": "https://grafana.com/grafana/plugins/kentrow-rackelevation-panel/",
       "repository": "https://github.com/Kentrow/grafana-rackelevation-panel",
       "created_at": "2026-11-04T15:00:05.000Z",
-      "updated_at": "2026-11-05T09:32:46.000Z"
+      "updated_at": "2026-12-01T11:52:13.000Z"
     },
     "teuwsenservices-radio-panel": {
       "name": "Radio Panel",
@@ -3211,6 +3211,16 @@
       "created_at": "2022-06-29T09:04:32.000Z",
       "updated_at": "2024-10-14T11:13:48.000Z"
     },
+    "tomzone-slurm-panel": {
+      "name": "Slurm Node Grid",
+      "version": "0.1.2",
+      "type": "Panel",
+      "description": "One cell per Slurm node, coloured by state, CPU, memory or GPU utilisation, and grouped to match how the cluster is actually organised.",
+      "url": "https://grafana.com/grafana/plugins/tomzone-slurm-panel/",
+      "repository": "https://github.com/SckyzO/grafana-plugin-slurm-panel",
+      "created_at": "2026-11-26T14:37:25.000Z",
+      "updated_at": "2026-12-01T13:06:23.000Z"
+    },
     "sarika1731-smartanalytics-panel": {
       "name": "Smart Analytics Panel",
       "version": "1.0.2",
@@ -3363,13 +3373,13 @@
     },
     "frser-sqlite-datasource": {
       "name": "SQLite",
-      "version": "4.0.6",
+      "version": "4.0.10",
       "type": "Data Source",
       "description": "SQLite as a (Backend) Datasource",
       "url": "https://grafana.com/grafana/plugins/frser-sqlite-datasource/",
       "repository": "https://github.com/fr-ser/grafana-sqlite-datasource",
       "created_at": "2020-11-20T14:52:28.000Z",
-      "updated_at": "2026-05-13T03:48:52.000Z"
+      "updated_at": "2026-12-01T12:15:37.000Z"
     },
     "grafana-odbc-datasource": {
       "name": "Sqlyze Datasource",
@@ -3463,13 +3473,13 @@
     },
     "grafana-synthetic-monitoring-app": {
       "name": "Synthetics",
-      "version": "1.70.0",
+      "version": "1.71.0",
       "type": "Application",
       "description": "Worldwide black box monitoring for services and applications",
       "url": "https://grafana.com/grafana/plugins/grafana-synthetic-monitoring-app/",
       "repository": "https://github.com/grafana/synthetic-monitoring-app",
       "created_at": "2020-07-01T17:00:12.000Z",
-      "updated_at": "2026-11-23T18:41:25.000Z"
+      "updated_at": "2026-12-02T11:37:20.000Z"
     },
     "smelentyev-tablecolumngrouping-panel": {
       "name": "Table with Column Grouping",
@@ -3553,13 +3563,13 @@
     },
     "dmkskd-tracehouse-app": {
       "name": "TraceHouse",
-      "version": "0.19.3",
+      "version": "0.23.0",
       "type": "Application",
       "description": "Comprehensive ClickHouse monitoring with 3D visualizations, merge tracking, query analysis, and time travel",
       "url": "https://grafana.com/grafana/plugins/dmkskd-tracehouse-app/",
       "repository": "https://github.com/dmkskd/tracehouse",
       "created_at": "2026-07-14T13:13:43.000Z",
-      "updated_at": "2026-10-26T14:59:10.000Z"
+      "updated_at": "2026-12-01T12:19:50.000Z"
     },
     "pr0ps-trackmap-panel": {
       "name": "TrackMap",
@@ -3613,13 +3623,13 @@
     },
     "trino-datasource": {
       "name": "Trino",
-      "version": "1.4.1",
+      "version": "1.5.1",
       "type": "Data Source",
       "description": "The Trino datasource allows to query and visualize Trino data from within Grafana.",
       "url": "https://grafana.com/grafana/plugins/trino-datasource/",
       "repository": "https://github.com/trinodb/grafana-trino",
       "created_at": "2023-02-22T16:08:10.000Z",
-      "updated_at": "2026-10-16T14:37:51.000Z"
+      "updated_at": "2026-12-01T12:29:18.000Z"
     },
     "factry-untimely-panel": {
       "name": "Untimely",
@@ -3663,13 +3673,13 @@
     },
     "victoriametrics-metrics-datasource": {
       "name": "VictoriaMetrics",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "type": "Data Source",
       "description": "VictoriaMetrics datasource plugin for Grafana",
       "url": "https://grafana.com/grafana/plugins/victoriametrics-metrics-datasource/",
       "repository": "https://github.com/VictoriaMetrics/victoriametrics-datasource",
       "created_at": "2025-01-29T09:23:54.000Z",
-      "updated_at": "2026-11-04T14:38:22.000Z"
+      "updated_at": "2026-12-01T11:24:14.000Z"
     },
     "innius-video-panel": {
       "name": "Video",
@@ -3743,13 +3753,13 @@
     },
     "kentrow-wificoverage-panel": {
       "name": "Wi-Fi coverage",
-      "version": "0.1.1",
+      "version": "0.1.3",
       "type": "Panel",
       "description": "Predicted Wi-Fi coverage of each access point on a floor plan, band by band, with wall losses.",
       "url": "https://grafana.com/grafana/plugins/kentrow-wificoverage-panel/",
       "repository": "https://github.com/Kentrow/grafana-wificoverage-panel",
       "created_at": "2026-11-04T13:20:16.000Z",
-      "updated_at": "2026-11-04T16:48:55.000Z"
+      "updated_at": "2026-12-01T11:49:19.000Z"
     },
     "retrodaredevil-wildgraphql-datasource": {
       "name": "Wild GraphQL Data Source",
@@ -3803,13 +3813,13 @@
     },
     "grafana-yugabyte-datasource": {
       "name": "Yugabyte",
-      "version": "2.1.8",
+      "version": "2.1.9",
       "type": "Data Source",
       "description": "Yugabyte datasource plugin for grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-yugabyte-datasource/",
       "repository": "https://github.com/grafana/yugabyte-datasource",
       "created_at": "2024-07-01T16:39:41.000Z",
-      "updated_at": "2026-11-02T15:23:59.000Z"
+      "updated_at": "2026-12-02T11:01:56.000Z"
     },
     "alexanderzobnin-zabbix-app": {
       "name": "Zabbix",
