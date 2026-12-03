@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:51:44.963702+00:00",
+  "generated_at": "2026-12-03T15:55:54.105698+00:00",
   "plugins": {
     "startree-pinot-datasource": {
       "name": "StarTree Pinot",
@@ -13,13 +13,13 @@
     },
     "grafana-assistant-app": {
       "name": "Grafana Assistant",
-      "version": "2.1.20",
+      "version": "2.1.21",
       "type": "Application",
       "description": "AI assistant for Grafana that helps teams troubleshoot issues, query telemetry, manage dashboards, and navigate Grafana in Cloud or connected self-managed deployments.",
       "url": "https://grafana.com/grafana/plugins/grafana-assistant-app/",
       "repository": "https://github.com/grafana/grafana-assistant-app",
       "created_at": "2025-05-20T15:22:03.000Z",
-      "updated_at": "2026-12-01T11:10:08.000Z"
+      "updated_at": "2026-12-03T10:36:12.000Z"
     },
     "yesoreyeram-infinity-datasource": {
       "name": "Infinity",
@@ -513,7 +513,7 @@
     },
     "grafana-x-ray-datasource": {
       "name": "AWS Application Signals",
-      "version": "2.17.8",
+      "version": "2.17.9",
       "type": "Data Source",
       "description": "Data source for AWS Application Signals",
       "url": "https://grafana.com/grafana/plugins/grafana-x-ray-datasource/",
@@ -583,7 +583,7 @@
     },
     "grafana-azurecosmosdb-datasource": {
       "name": "Azure Cosmos DB",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "type": "Data Source",
       "description": "A data source for Azure Cosmos DB",
       "url": "https://grafana.com/grafana/plugins/grafana-azurecosmosdb-datasource/",
@@ -593,7 +593,7 @@
     },
     "grafana-azure-data-explorer-datasource": {
       "name": "Azure Data Explorer Datasource",
-      "version": "8.0.0",
+      "version": "8.0.1",
       "type": "Data Source",
       "description": "Grafana data source for Azure Data Explorer",
       "url": "https://grafana.com/grafana/plugins/grafana-azure-data-explorer-datasource/",
@@ -923,13 +923,13 @@
     },
     "grafana-clickhouse-datasource": {
       "name": "ClickHouse",
-      "version": "4.24.0",
+      "version": "4.25.0",
       "type": "Data Source",
       "description": "ClickHouse datasource plugin for Grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-clickhouse-datasource/",
       "repository": "https://github.com/grafana/clickhouse-datasource",
       "created_at": "2021-12-09T19:18:13.000Z",
-      "updated_at": "2026-11-24T17:46:49.000Z"
+      "updated_at": "2026-12-02T13:03:04.000Z"
     },
     "grafana-clock-panel": {
       "name": "Clock",
@@ -1503,7 +1503,7 @@
     },
     "grafana-bigquery-datasource": {
       "name": "Google BigQuery",
-      "version": "3.4.8",
+      "version": "3.6.0",
       "type": "Data Source",
       "description": "Google BigQuery datasource for Grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-bigquery-datasource/",
@@ -1560,6 +1560,16 @@
       "repository": "https://github.com/grafana/grafana-advisor-app",
       "created_at": "2025-02-21T11:31:30.000Z",
       "updated_at": "2026-11-17T10:51:55.000Z"
+    },
+    "grafana-assistantonboarding-app": {
+      "name": "Grafana Assistant Onboarding",
+      "version": "2.1.21",
+      "type": "Application",
+      "description": "Lightweight onboarding components for Grafana Assistant.",
+      "url": "https://grafana.com/grafana/plugins/grafana-assistantonboarding-app/",
+      "repository": "https://github.com/grafana/grafana-assistant-onboarding-app",
+      "created_at": "2026-11-25T12:53:04.000Z",
+      "updated_at": "2026-12-03T15:26:44.000Z"
     },
     "digitalrcs-currentviewexporter-app": {
       "name": "Grafana Current View Exporter",
@@ -1643,7 +1653,7 @@
     },
     "grafana-pyroscope-datasource": {
       "name": "Grafana Pyroscope",
-      "version": "13.0.10",
+      "version": "13.0.11",
       "type": "Data Source",
       "description": "Data source for Grafana Pyroscope, horizontally-scalable, highly-available, multi-tenant continuous profiling aggregation system.",
       "url": "https://grafana.com/grafana/plugins/grafana-pyroscope-datasource/",
@@ -1913,13 +1923,13 @@
     },
     "grafana-pathfinder-app": {
       "name": "Interactive learning",
-      "version": "3.0.0",
+      "version": "3.1.0",
       "type": "Application",
       "description": "Get help exactly when and where you need it. Interactive learning brings contextual documentation and interactive guides directly into Grafana, so you can learn and build without leaving your workflow.",
       "url": "https://grafana.com/grafana/plugins/grafana-pathfinder-app/",
       "repository": "https://github.com/grafana/grafana-pathfinder-app",
       "created_at": "2025-10-13T11:29:42.000Z",
-      "updated_at": "2026-12-01T18:57:46.000Z"
+      "updated_at": "2026-12-02T15:54:13.000Z"
     },
     "equansdatahub-tree-panel": {
       "name": "Interactive Tree Panel",
@@ -1983,13 +1993,13 @@
     },
     "marcusolsson-json-datasource": {
       "name": "JSON API",
-      "version": "1.4.5",
+      "version": "1.4.6",
       "type": "Data Source",
       "description": "A data source plugin for loading JSON APIs into Grafana.",
       "url": "https://grafana.com/grafana/plugins/marcusolsson-json-datasource/",
       "repository": "https://github.com/grafana/grafana-json-datasource",
       "created_at": "2020-09-22T08:26:30.000Z",
-      "updated_at": "2026-11-18T21:35:31.000Z"
+      "updated_at": "2026-12-02T12:15:49.000Z"
     },
     "nagasudhirpulla-api-datasource": {
       "name": "JSON Fetcher",
@@ -2213,7 +2223,7 @@
     },
     "mssql": {
       "name": "Microsoft SQL Server",
-      "version": "13.0.10",
+      "version": "13.1.0",
       "type": "Data Source",
       "description": "Data source for Microsoft SQL Server compatible databases",
       "url": "https://grafana.com/grafana/plugins/mssql/",
@@ -2293,7 +2303,7 @@
     },
     "mysql": {
       "name": "MySQL",
-      "version": "13.1.4",
+      "version": "13.1.8",
       "type": "Data Source",
       "description": "Data source for MySQL databases",
       "url": "https://grafana.com/grafana/plugins/mysql/",
@@ -2493,7 +2503,7 @@
     },
     "grafana-opensearch-datasource": {
       "name": "OpenSearch",
-      "version": "2.34.7",
+      "version": "2.34.8",
       "type": "Data Source",
       "description": "Query OpenSearch to visualize logs or metrics.",
       "url": "https://grafana.com/grafana/plugins/grafana-opensearch-datasource/",
@@ -2503,7 +2513,7 @@
     },
     "opentsdb": {
       "name": "OpenTSDB",
-      "version": "13.0.8",
+      "version": "13.0.9",
       "type": "Data Source",
       "description": "Open source time series database",
       "url": "https://grafana.com/grafana/plugins/opentsdb/",
@@ -2553,13 +2563,13 @@
     },
     "grafana-oracle-datasource": {
       "name": "Oracle Database",
-      "version": "3.5.10",
+      "version": "3.5.12",
       "type": "Data Source",
       "description": "Oracle datasource plugin for Grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-oracle-datasource/",
       "repository": "https://github.com/grafana/plugins-private",
       "created_at": "2018-04-17T19:40:16.000Z",
-      "updated_at": "2026-11-19T17:39:28.000Z"
+      "updated_at": "2026-12-02T15:59:24.000Z"
     },
     "orchestracities-iconstat-panel": {
       "name": "Orchestra Cities Icon Stat Panel",
@@ -2793,13 +2803,13 @@
     },
     "prometheus": {
       "name": "Prometheus",
-      "version": "13.3.0",
+      "version": "13.3.2",
       "type": "Data Source",
       "description": "Open source time series database & alerting",
       "url": "https://grafana.com/grafana/plugins/prometheus/",
       "repository": "https://github.com/grafana/grafana-prometheus-datasource",
       "created_at": "2016-03-31T13:10:24.000Z",
-      "updated_at": "2026-12-02T10:14:46.000Z"
+      "updated_at": "2026-12-02T20:50:00.000Z"
     },
     "grafana-prometheusalerting-app": {
       "name": "Prometheus Alerting",
@@ -3239,7 +3249,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-snowflake-datasource/",
       "repository": "https://github.com/grafana/plugins-private",
       "created_at": "2020-09-25T16:55:24.000Z",
-      "updated_at": "2026-11-19T17:42:58.000Z"
+      "updated_at": "2026-12-02T18:06:13.000Z"
     },
     "lehmannch-flow-panel": {
       "name": "Solar Flow",
@@ -3473,13 +3483,13 @@
     },
     "grafana-synthetic-monitoring-app": {
       "name": "Synthetics",
-      "version": "1.71.0",
+      "version": "1.72.0",
       "type": "Application",
       "description": "Worldwide black box monitoring for services and applications",
       "url": "https://grafana.com/grafana/plugins/grafana-synthetic-monitoring-app/",
       "repository": "https://github.com/grafana/synthetic-monitoring-app",
       "created_at": "2020-07-01T17:00:12.000Z",
-      "updated_at": "2026-12-02T11:37:20.000Z"
+      "updated_at": "2026-12-03T10:37:26.000Z"
     },
     "smelentyev-tablecolumngrouping-panel": {
       "name": "Table with Column Grouping",
@@ -3523,7 +3533,7 @@
     },
     "tempo": {
       "name": "Tempo",
-      "version": "13.5.0",
+      "version": "13.5.1",
       "type": "Data Source",
       "description": "High volume, minimal dependency trace storage. OSS tracing solution from Grafana Labs.",
       "url": "https://grafana.com/grafana/plugins/tempo/",
