@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:01:32.417561+00:00",
+  "generated_at": "2026-12-09T00:08:37.740519+00:00",
   "plugins": {
     "startree-pinot-datasource": {
       "name": "StarTree Pinot",
@@ -13,23 +13,23 @@
     },
     "grafana-assistant-app": {
       "name": "Grafana Assistant",
-      "version": "2.1.24",
+      "version": "2.1.25",
       "type": "Application",
       "description": "AI assistant for Grafana that helps teams troubleshoot issues, query telemetry, manage dashboards, and navigate Grafana in Cloud or connected self-managed deployments.",
       "url": "https://grafana.com/grafana/plugins/grafana-assistant-app/",
       "repository": "https://github.com/grafana/grafana-assistant-app",
       "created_at": "2025-05-20T15:22:03.000Z",
-      "updated_at": "2026-12-07T16:20:28.000Z"
+      "updated_at": "2026-12-08T19:15:45.000Z"
     },
     "yesoreyeram-infinity-datasource": {
       "name": "Infinity",
-      "version": "4.1.8",
+      "version": "4.1.9",
       "type": "Data Source",
       "description": "JSON API, CSV, TSV, XML, GraphQL, HTML, Google Sheets and HTTP/REST API datasource for Grafana. Do infinite things with Grafana. Transform data with UQL/GROQ. Visualize data from many apis including Amazon AWS, Microsoft Azure, Google Cloud / GCP and RSS/ATOM feeds directly. Also support visualizing logs and traces.",
       "url": "https://grafana.com/grafana/plugins/yesoreyeram-infinity-datasource/",
       "repository": "https://github.com/grafana/grafana-infinity-datasource",
       "created_at": "2020-11-19T17:14:10.000Z",
-      "updated_at": "2026-11-19T01:30:56.000Z"
+      "updated_at": "2026-12-08T23:04:25.000Z"
     },
     "grafana-vercel-datasource": {
       "name": "Vercel",
@@ -73,13 +73,13 @@
     },
     "grafana-github-datasource": {
       "name": "GitHub",
-      "version": "2.11.1",
+      "version": "2.12.0",
       "type": "Data Source",
       "description": "The GitHub data source plugin for Grafana lets you to query the GitHub API in Grafana so you can visualize your GitHub repositories and projects.",
       "url": "https://grafana.com/grafana/plugins/grafana-github-datasource/",
       "repository": "https://github.com/grafana/github-datasource",
       "created_at": "2020-09-11T04:02:59.000Z",
-      "updated_at": "2026-12-01T14:59:42.000Z"
+      "updated_at": "2026-12-08T23:27:58.000Z"
     },
     "kensobi-spcboxplot-panel": {
       "name": "SPC Box Plot",
@@ -383,7 +383,7 @@
     },
     "grafana-aurora-datasource": {
       "name": "Amazon Aurora",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "type": "Data Source",
       "description": "Query and visualize AWS Aurora data with grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-aurora-datasource/",
@@ -403,7 +403,7 @@
     },
     "grafana-redshift-datasource": {
       "name": "Amazon Redshift",
-      "version": "2.5.9",
+      "version": "2.5.10",
       "type": "Data Source",
       "description": "Use Amazon Redshift in Grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-redshift-datasource/",
@@ -413,7 +413,7 @@
     },
     "grafana-timestream-datasource": {
       "name": "Amazon Timestream",
-      "version": "2.15.0",
+      "version": "2.15.1",
       "type": "Data Source",
       "description": "Managed timeseries database from amazon",
       "url": "https://grafana.com/grafana/plugins/grafana-timestream-datasource/",
@@ -543,7 +543,7 @@
     },
     "grafana-iot-sitewise-datasource": {
       "name": "AWS IoT SiteWise",
-      "version": "2.6.9",
+      "version": "2.6.10",
       "type": "Data Source",
       "description": "A managed service to collect, store, organize and monitor data from industrial equipment",
       "url": "https://grafana.com/grafana/plugins/grafana-iot-sitewise-datasource/",
@@ -1243,7 +1243,7 @@
     },
     "grafana-dynamodb-datasource": {
       "name": "DynamoDB",
-      "version": "2.5.5",
+      "version": "2.5.6",
       "type": "Data Source",
       "description": "DynamoDB datasource plugin for Grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-dynamodb-datasource/",
@@ -1623,13 +1623,13 @@
     },
     "grafana-lokiexplore-app": {
       "name": "Grafana Logs Drilldown",
-      "version": "3.2.0",
+      "version": "3.3.0",
       "type": "Application",
       "description": "Visualize log volumes to easily detect anomalies or significant changes over time, without needing to compose LogQL queries.",
       "url": "https://grafana.com/grafana/plugins/grafana-lokiexplore-app/",
       "repository": "https://github.com/grafana/logs-drilldown",
       "created_at": "2024-04-02T12:08:58.000Z",
-      "updated_at": "2026-11-12T15:45:39.000Z"
+      "updated_at": "2026-12-08T16:23:49.000Z"
     },
     "grafana-metricsdrilldown-app": {
       "name": "Grafana Metrics Drilldown",
@@ -1643,13 +1643,13 @@
     },
     "grafana-pyroscope-app": {
       "name": "Grafana Profiles Drilldown",
-      "version": "3.2.0",
+      "version": "3.2.1",
       "type": "Application",
       "description": "View and analyze high-level service performance, identify problem processes for optimization, and diagnose issues to determine root causes.",
       "url": "https://grafana.com/grafana/plugins/grafana-pyroscope-app/",
       "repository": "https://github.com/grafana/profiles-drilldown",
       "created_at": "2024-06-21T21:49:00.000Z",
-      "updated_at": "2026-11-12T19:47:13.000Z"
+      "updated_at": "2026-12-08T06:24:21.000Z"
     },
     "grafana-pyroscope-datasource": {
       "name": "Grafana Pyroscope",
@@ -1663,13 +1663,13 @@
     },
     "grafana-exploretraces-app": {
       "name": "Grafana Traces Drilldown",
-      "version": "3.2.0",
+      "version": "3.2.1",
       "type": "Application",
       "description": "Use Rate, Errors, and Duration (RED) metrics derived from traces to investigate errors within complex distributed systems.",
       "url": "https://grafana.com/grafana/plugins/grafana-exploretraces-app/",
       "repository": "https://github.com/grafana/traces-drilldown",
       "created_at": "2024-09-20T14:04:16.000Z",
-      "updated_at": "2026-11-03T12:39:39.000Z"
+      "updated_at": "2026-12-08T06:19:09.000Z"
     },
     "jaops-yamcs-app": {
       "name": "Grafana Yamcs JAOPS",
@@ -2259,7 +2259,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-mongodb-datasource/",
       "repository": "https://github.com/grafana/plugins-private",
       "created_at": "2020-10-08T01:27:00.000Z",
-      "updated_at": "2026-11-16T09:18:44.000Z"
+      "updated_at": "2026-12-08T19:56:10.000Z"
     },
     "moogsoft-aiops-app": {
       "name": "Moogsoft AIOps",
@@ -2773,13 +2773,13 @@
     },
     "grafana-postgresql-datasource": {
       "name": "PostgreSQL",
-      "version": "14.0.0",
+      "version": "14.1.0",
       "type": "Data Source",
       "description": "Data source for PostgreSQL and compatible databases",
       "url": "https://grafana.com/grafana/plugins/grafana-postgresql-datasource/",
       "repository": "https://github.com/grafana/grafana-postgresql-datasource",
       "created_at": "2024-12-18T11:37:34.000Z",
-      "updated_at": "2026-12-03T16:02:43.000Z"
+      "updated_at": "2026-12-08T21:16:36.000Z"
     },
     "crestdata-prismacompute-datasource": {
       "name": "Prisma Compute",
@@ -3243,7 +3243,7 @@
     },
     "grafana-snowflake-datasource": {
       "name": "Snowflake",
-      "version": "1.17.9",
+      "version": "1.17.10",
       "type": "Data Source",
       "description": "Snowflake datasource plugin for Grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-snowflake-datasource/",

@@ -4025,10 +4025,10 @@
       "category": "",
       "subcategory": ""
     },
-    "openchoreo": {
-      "name": "OpenChoreo",
+    "openriti (formerly openchoreo)": {
+      "name": "OpenRiti (formerly OpenChoreo)",
       "url": "https://github.com/openchoreo/openchoreo",
-      "description": "A developer platform for Kubernetes that delivers higher-level abstractions with a Backstage-powered portal, CI/CD, GitOps, and built-in observability.",
+      "description": "OpenRiti is an open-source, self-hostable internal developer platform to run your apps, infrastructure resources and AI agents on Kubernetes.",
       "category": "",
       "subcategory": ""
     },
@@ -7113,7 +7113,7 @@
       "url": "https://github.com/watchlog-light/watchlog",
       "description": "Open-source monitoring for Kubernetes, Docker and Linux servers. One agent finds your databases, queues and web servers, says in one sentence why something broke, and alerts from day one. Self-hosted or Cloud.",
       "created_at": "2026-11-05T08:59:05Z",
-      "pushed_at": "2026-12-07T23:36:00Z",
+      "pushed_at": "2026-12-08T22:49:09Z",
       "stars": 8,
       "topics": [
         "alerting",
@@ -7278,7 +7278,7 @@
       "url": "https://github.com/temet-ai/mike",
       "description": "A tool to know what claude is doing and remember what you did when you did it.",
       "created_at": "2026-11-06T09:11:20Z",
-      "pushed_at": "2026-12-08T02:37:02Z",
+      "pushed_at": "2026-12-08T21:51:23Z",
       "stars": 3,
       "topics": [
         "agent-observability",
@@ -7452,7 +7452,7 @@
       "url": "https://github.com/UmTioAii/ASTRO-Harness",
       "description": "Multi-agent coding harness for AI agents. Features deterministic model routing, append-only audit ledgers, cost governance, and durable handoffs. Built with Bun & TypeScript.",
       "created_at": "2026-10-23T15:54:38Z",
-      "pushed_at": "2026-12-08T02:54:20Z",
+      "pushed_at": "2026-12-08T22:16:46Z",
       "stars": 5,
       "topics": [
         "agent-harness",
@@ -7709,7 +7709,7 @@
       "url": "https://github.com/selimaytac/awesome-agent-observability",
       "description": "A neutral list of resources for observing AI agents: standards, instrumentation, platforms, evaluation, cost, safety signals, and on-chain agents and payments, with an OpenTelemetry focus.",
       "created_at": "2026-10-20T21:03:39Z",
-      "pushed_at": "2026-12-07T13:33:33Z",
+      "pushed_at": "2026-12-08T14:30:42Z",
       "stars": 3,
       "topics": [
         "agent-observability",
@@ -7750,7 +7750,7 @@
       "url": "https://github.com/Eljot19/runic",
       "description": "Runic macOS Menu Bar App for AI Usage Cost and Token Tracking",
       "created_at": "2026-10-22T20:09:30Z",
-      "pushed_at": "2026-12-08T00:07:57Z",
+      "pushed_at": "2026-12-08T22:43:11Z",
       "stars": 58,
       "topics": [
         "ai",
@@ -7867,7 +7867,7 @@
       "url": "https://github.com/Plexito-de/spantruth",
       "description": "Does your LLM telemetry tell the truth? uvx spantruth doctor checks what your instrumentation reports against what the provider sent: ghost spans, double spans, wrong token counts and costs.",
       "created_at": "2026-10-10T09:02:21Z",
-      "pushed_at": "2026-12-07T15:30:36Z",
+      "pushed_at": "2026-12-08T18:35:56Z",
       "stars": 5,
       "topics": [
         "ai-agents",
@@ -8145,7 +8145,7 @@
       "url": "https://github.com/glitchless-gg/glitchless",
       "description": "Coding agents can build a game. They don't know how anyone plays it. Glitchless tells them. Game observability for Unity, Godot, Unreal, Three.js, Roblox and more: your agent reads where players stop, what crashes or lags and what reviews say, over MCP, and fixes the next build. Free plan, open source (MIT).",
       "created_at": "2026-10-21T05:41:06Z",
-      "pushed_at": "2026-12-08T00:16:46Z",
+      "pushed_at": "2026-12-08T21:28:22Z",
       "stars": 19,
       "topics": [
         "ai-agents",
@@ -8176,7 +8176,7 @@
       "url": "https://github.com/querdian-dev/querdian",
       "description": "Multi-tenant, label-based access proxy for Prometheus/Thanos, Loki and Tempo",
       "created_at": "2026-10-14T10:20:51Z",
-      "pushed_at": "2026-12-07T22:14:56Z",
+      "pushed_at": "2026-12-08T21:13:01Z",
       "stars": 7,
       "topics": [
         "loki",
@@ -8828,7 +8828,7 @@
       "url": "https://github.com/livesport/homer",
       "description": "Homer watches your agents, so you don't have to: run Claude Code, Codex, LangGraph and shell scripts as background jobs, with queues, locks, spend caps and a human on call when it matters.",
       "created_at": "2026-10-20T12:08:16Z",
-      "pushed_at": "2026-12-07T21:03:51Z",
+      "pushed_at": "2026-12-08T23:59:37Z",
       "stars": 4,
       "topics": [
         "agent-orchestration",
@@ -9102,7 +9102,7 @@
       "url": "https://github.com/triageagent-dev/ego",
       "description": "ego: agents' evaluations on the go - pure go",
       "created_at": "2026-10-20T11:13:52Z",
-      "pushed_at": "2026-12-06T15:15:52Z",
+      "pushed_at": "2026-12-08T23:44:40Z",
       "stars": 10,
       "topics": [
         "agent-evaluation",
@@ -9176,7 +9176,7 @@
       "url": "https://github.com/bangunindo/patrolli",
       "description": "Monitoring and telemetry platform. Collects SNMP, syslog, NetFlow/sFlow, and OTLP from network devices and services, converts it to OpenTelemetry (Arrow end to end), and delivers it to files, Kafka, ClickHouse, or any OTLP endpoint. Written in Rust.",
       "created_at": "2026-10-14T08:14:05Z",
-      "pushed_at": "2026-12-08T01:56:38Z",
+      "pushed_at": "2026-12-08T12:18:12Z",
       "stars": 16,
       "topics": [
         "network-monitoring",
@@ -9231,7 +9231,7 @@
       "url": "https://github.com/Rangow4562/ThreadForge",
       "description": "Local-first agent memory, task continuity, calibrated typed decisions, and regularized harness evolution across 25+ AI coding harnesses (Go + SQLite + MCP + OTLP + Python + TypeScript).",
       "created_at": "2026-10-20T10:41:01Z",
-      "pushed_at": "2026-12-07T14:39:06Z",
+      "pushed_at": "2026-12-08T15:06:44Z",
       "stars": 4,
       "topics": [
         "agent-memory",
@@ -9668,7 +9668,7 @@
       "url": "https://github.com/kalaspuff/dynamoxy",
       "description": "🗄️ DynamoDB ODM / ORM for Python with a Rust core. Typed + Async. Declare models with type hints or pydantic and get repositories, cursor queries, transactions with readable failures, unique constraints, optimistic locking and single-table design.",
       "created_at": "2026-10-12T21:19:26Z",
-      "pushed_at": "2026-12-05T22:27:12Z",
+      "pushed_at": "2026-12-08T07:36:11Z",
       "stars": 3,
       "topics": [
         "asyncio",
@@ -9851,7 +9851,7 @@
       "url": "https://github.com/gigaverse-app/ci-esta",
       "description": "GitHub Actions optimization and CI observability: reuse proven validation, measure latency and runner cost, keep merge gates honest.",
       "created_at": "2026-10-22T19:21:58Z",
-      "pushed_at": "2026-12-04T09:49:04Z",
+      "pushed_at": "2026-12-08T23:46:31Z",
       "stars": 2,
       "topics": [
         "ci-cd",
@@ -10119,7 +10119,7 @@
       "url": "https://github.com/headlesshq/hmc-prometheus",
       "description": "A prometheus exporter for the Minecraft client",
       "created_at": "2026-10-15T13:19:58Z",
-      "pushed_at": "2026-12-01T12:59:35Z",
+      "pushed_at": "2026-12-08T19:46:33Z",
       "stars": 4,
       "topics": [
         "grafana",
@@ -10401,7 +10401,7 @@
       "url": "https://github.com/Hazmi35/turnfleet",
       "description": "TURN relay fleet operator for Kubernetes",
       "created_at": "2026-10-13T05:14:07Z",
-      "pushed_at": "2026-12-07T01:56:18Z",
+      "pushed_at": "2026-12-08T15:59:16Z",
       "stars": 2,
       "topics": [
         "autoscaling",
@@ -11110,8 +11110,8 @@
       "url": "https://github.com/bnlqn/overlook",
       "description": "Your whole homelab on one page, laid out for you.",
       "created_at": "2026-10-28T14:13:46Z",
-      "pushed_at": "2026-12-03T03:03:59Z",
-      "stars": 368,
+      "pushed_at": "2026-12-08T17:37:21Z",
+      "stars": 377,
       "topics": [
         "dashboard",
         "go",
@@ -11155,8 +11155,8 @@
       "url": "https://github.com/Nikolai752/nightfall-openwrt",
       "description": "Тема в стиле Windows 11 / Liquid Glass и монитор ресурсов для LuCI на OpenWrt 25.12",
       "created_at": "2026-11-01T21:25:18Z",
-      "pushed_at": "2026-12-07T21:26:14Z",
-      "stars": 38,
+      "pushed_at": "2026-12-08T20:46:44Z",
+      "stars": 39,
       "topics": [
         "dark-theme",
         "luci",
@@ -11275,7 +11275,7 @@
       "url": "https://github.com/nicolasrodetr-cmyk/py-firewall-network-monitor",
       "description": "PyFirewall: Python Personal Firewall and Network Monitor for Windows",
       "created_at": "2026-10-22T20:59:28Z",
-      "pushed_at": "2026-12-07T14:20:40Z",
+      "pushed_at": "2026-12-08T14:58:48Z",
       "stars": 59,
       "topics": [
         "firewall",
@@ -11319,7 +11319,7 @@
       "url": "https://github.com/mostaffa201044/rainy-osgi-activator",
       "description": "OSGi activator bundle for integrating rainy into modular runtime environments",
       "created_at": "2026-11-06T14:31:42Z",
-      "pushed_at": "2026-12-08T00:08:02Z",
+      "pushed_at": "2026-12-08T22:43:21Z",
       "stars": 111,
       "topics": [
         "activator",
@@ -11484,7 +11484,7 @@
       "url": "https://github.com/Atoll92/agent-standup",
       "description": "Your Claude Code, Codex and Mistral Vibe sessions as a live, animated team call: who is working, who waits on whom, who needs you. VS Code extension, terminal command, desktop app. Runs locally, zero tokens.",
       "created_at": "2026-10-10T07:48:17Z",
-      "pushed_at": "2026-12-06T19:07:59Z",
+      "pushed_at": "2026-12-08T16:22:43Z",
       "stars": 476,
       "topics": [
         "ai-agents",
@@ -11507,8 +11507,8 @@
       "url": "https://github.com/manasseh-fikadu/bield",
       "description": "A simple, self-hosted control plane for every machine on your tailnet.",
       "created_at": "2026-10-20T17:02:48Z",
-      "pushed_at": "2026-12-07T21:12:11Z",
-      "stars": 132,
+      "pushed_at": "2026-12-08T14:44:25Z",
+      "stars": 140,
       "topics": [
         "dashboard",
         "docker",
@@ -11528,7 +11528,7 @@
       "url": "https://github.com/akya-dev/AyMON",
       "description": "Industrial monitoring and automation engine (SCADA / IIoT) for Windows, Linux and Raspberry Pi: Modbus, OPC UA, MQTT, SNMP, SQL, web pages, clustering and an MCP endpoint for AI assistants. Runnable examples - no licence, no hardware needed.",
       "created_at": "2026-10-10T12:49:44Z",
-      "pushed_at": "2026-11-30T05:12:01Z",
+      "pushed_at": "2026-12-08T05:20:41Z",
       "stars": 15,
       "topics": [
         "edge-computing",
@@ -11559,7 +11559,7 @@
       "url": "https://github.com/Quat3rnion/halogen-dashboard",
       "description": "Realtime dashboard for the Halogen LLM inference server",
       "created_at": "2026-10-10T02:02:27Z",
-      "pushed_at": "2026-12-07T10:13:43Z",
+      "pushed_at": "2026-12-08T04:41:40Z",
       "stars": 40,
       "topics": [
         "dashboard",
@@ -12338,7 +12338,7 @@
       "description": "把任意 USB Gadget 小设备（随身WiFi/树莓派/电视盒子）变成特斯拉虚拟哨兵U盘 + Web 查看器：四/六路同步回放、SEI 行车遥测 HUD、水印导出；x86/NAS 也能跑纯网页模式",
       "created_at": "2026-11-04T04:34:47Z",
       "pushed_at": "2026-12-05T16:37:43Z",
-      "stars": 64,
+      "stars": 66,
       "topics": [
         "dashcam",
         "dashcam-viewer",
@@ -12622,7 +12622,7 @@
       "description": "手机隐私审计：用 adb 扫出 Android 应用的权限、上报端点与数据流向，并给出可回滚的处置。Desktop Android leak audit: permissions, endpoints, data flows, reversible fixes.",
       "created_at": "2026-10-31T21:34:39Z",
       "pushed_at": "2026-12-05T17:07:24Z",
-      "stars": 3829,
+      "stars": 3841,
       "topics": [
         "adb",
         "android",
@@ -13556,8 +13556,8 @@
       "url": "https://github.com/jackulau/coding.sh",
       "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
       "created_at": "2026-11-07T02:57:14Z",
-      "pushed_at": "2026-12-08T03:01:53Z",
-      "stars": 483,
+      "pushed_at": "2026-12-08T23:57:24Z",
+      "stars": 484,
       "topics": [
         "agent-evals",
         "agent-observability",
@@ -14025,12 +14025,13 @@
       "name": "agentest",
       "full_name": "srpadmanabhuni/agentest",
       "url": "https://github.com/srpadmanabhuni/agentest",
-      "description": "pytest for AI Agents: run 165 deterministic tests against AI agent traces. No LLM judge required, CI/CD ready. AiEnsured agentest, an Agentic AI Testing platform. pip install agentest-ai",
+      "description": "pytest for AI agents: deterministic checks on recorded traces, no LLM judge. Offline, no API key. Catches unearned \"Done\" claims, unauthorized tool calls, prompt injection and PII leaks. CI/CD ready. pip install agentest-ai",
       "created_at": "2026-10-23T16:40:52Z",
-      "pushed_at": "2026-12-08T00:07:14Z",
-      "stars": 64,
+      "pushed_at": "2026-12-08T18:06:23Z",
+      "stars": 68,
       "topics": [
         "a2a",
+        "agent-evaluation",
         "agent-testing",
         "agentic-ai",
         "agentic-evals",
@@ -14039,7 +14040,6 @@
         "ci-cd",
         "crewai",
         "evals",
-        "good-first-issue",
         "langgraph",
         "llm-evaluation",
         "llm-testing",
@@ -14456,7 +14456,7 @@
       "url": "https://github.com/JorgeCostaMacia/serilog-dotnet",
       "description": "Extensions for Serilog: a logging baseline as one LoggerConfiguration call — log context, thread, process and exception-detail enrichers plus the entry assembly's version and name. NuGet package JorgeCostaMacia.Serilog.",
       "created_at": "2026-11-08T17:14:38Z",
-      "pushed_at": "2026-12-06T00:13:56Z",
+      "pushed_at": "2026-12-08T11:47:50Z",
       "stars": 2,
       "topics": [
         "csharp",
@@ -14476,7 +14476,7 @@
       "url": "https://github.com/JorgeCostaMacia/quartz-dotnet",
       "description": "Extensions for Quartz.NET: job-execution trace correlation, clustered Postgres store defaults and Serilog job and trigger listeners. NuGet packages JorgeCostaMacia.Quartz and JorgeCostaMacia.Quartz.Serilog.",
       "created_at": "2026-11-08T17:14:33Z",
-      "pushed_at": "2026-12-06T00:13:53Z",
+      "pushed_at": "2026-12-08T13:53:38Z",
       "stars": 2,
       "topics": [
         "correlation",
@@ -14580,7 +14580,7 @@
       "url": "https://github.com/ThinkFlowLab/nullius",
       "description": "An evaluation framework for AI agents. Bring any benchmark, agent or capability, run it on your machines, and inspect the evidence behind every score.",
       "created_at": "2026-11-05T12:46:20Z",
-      "pushed_at": "2026-12-08T00:55:51Z",
+      "pushed_at": "2026-12-08T16:52:26Z",
       "stars": 11,
       "topics": [
         "agentic-ai",
@@ -14695,8 +14695,8 @@
       "url": "https://github.com/StaysUp/agentbus",
       "description": "Cross-vendor middleware for coding agents: every model call, its cost and the full conversation, through one gateway.",
       "created_at": "2026-11-06T20:23:23Z",
-      "pushed_at": "2026-12-08T01:27:43Z",
-      "stars": 271,
+      "pushed_at": "2026-12-08T23:30:37Z",
+      "stars": 274,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -14713,7 +14713,7 @@
       "url": "https://github.com/StaysUp/agentbus-cockpit",
       "description": "A reference cockpit for AgentBus: turns, model calls, costs and the full conversation.",
       "created_at": "2026-11-06T21:03:04Z",
-      "pushed_at": "2026-12-06T18:38:36Z",
+      "pushed_at": "2026-12-08T15:52:57Z",
       "stars": 22,
       "topics": [
         "ai-agents",
@@ -14927,7 +14927,7 @@
       "url": "https://github.com/hzerrad/themis",
       "description": "Governance engine for AI-proposed fixes to Kubernetes incidents and workloads",
       "created_at": "2026-11-02T22:39:24Z",
-      "pushed_at": "2026-12-07T12:21:23Z",
+      "pushed_at": "2026-12-08T23:06:51Z",
       "stars": 4,
       "topics": [
         "ai",
@@ -15136,7 +15136,7 @@
       "url": "https://github.com/ApexRadio/apex-radio",
       "description": "🎙️ Free voice race engineer for Le Mans Ultimate and Assetto Corsa EVO – strategy, fuel, pit menu, spotter, setup advice. FR/EN..",
       "created_at": "2026-11-02T12:34:29Z",
-      "pushed_at": "2026-12-07T17:18:05Z",
+      "pushed_at": "2026-12-08T09:05:40Z",
       "stars": 5,
       "topics": [
         "assetto-corsa-evo",
@@ -15789,7 +15789,7 @@
       "description": "See, answer and trace your coding agents and your own LLM apps, on every machine, in one live view.",
       "created_at": "2026-11-12T09:34:39Z",
       "pushed_at": "2026-12-07T19:35:12Z",
-      "stars": 96,
+      "stars": 97,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -16193,8 +16193,8 @@
       "url": "https://github.com/levi-xy/vantage",
       "description": "Self-hosted, security-first dashboard for homelabs: live network maps, hardware-shaped cards, Telegram alerts.",
       "created_at": "2026-10-26T14:31:40Z",
-      "pushed_at": "2026-12-06T21:39:53Z",
-      "stars": 121,
+      "pushed_at": "2026-12-08T16:42:05Z",
+      "stars": 124,
       "topics": [
         "dashboard",
         "fastapi",
@@ -16285,8 +16285,8 @@
       "url": "https://github.com/sourpatchdad/patchboard",
       "description": "Self-hosted homelab dashboard and start page. Finds your Docker apps, shows what needs you, and puts the fix one click away: containers, Sonarr, Radarr, downloads, Home Assistant, wall tablets and e-ink.",
       "created_at": "2026-11-04T18:39:52Z",
-      "pushed_at": "2026-12-08T02:42:01Z",
-      "stars": 52,
+      "pushed_at": "2026-12-08T22:32:22Z",
+      "stars": 53,
       "topics": [
         "dashboard",
         "docker",
@@ -16412,7 +16412,7 @@
       "url": "https://github.com/DavidAlpert11/SignalViewer",
       "description": "Offline engineering data analysis & validation workbench for any time-series data – compare runs, find what changed, check limits in CI, sweep parameters, report. CSV, Parquet, HDF5, MATLAB, ROS 2, CAN, PX4, ArduPilot.",
       "created_at": "2026-10-11T19:22:58Z",
-      "pushed_at": "2026-12-08T02:56:55Z",
+      "pushed_at": "2026-12-08T23:58:06Z",
       "stars": 4,
       "topics": [
         "ardupilot",
@@ -16705,9 +16705,10 @@
       "url": "https://github.com/B2ZO0/netcockpit",
       "description": "Network monitoring cockpit for IT teams. One command installs Prometheus, Grafana, Loki and Zabbix, then shows a live map of your network, servers, VMware and Proxmox, alerts and a TV wall screen. Self-hosted, read-only, secure by default. EN/FR.",
       "created_at": "2026-11-04T10:02:26Z",
-      "pushed_at": "2026-12-07T19:34:58Z",
+      "pushed_at": "2026-12-08T17:05:01Z",
       "stars": 16,
       "topics": [
+        "dashboard",
         "grafana",
         "homelab",
         "loki",
@@ -16725,7 +16726,7 @@
         "sysadmin",
         "sysadmin-tool",
         "topology",
-        "vmware-labs",
+        "vmware",
         "zabbix"
       ]
     },
@@ -16735,7 +16736,7 @@
       "url": "https://github.com/svrnm/balatro-otel",
       "description": "OpenTelemetry for Balatro: a Steamodded mod exporting traces, logs and metrics, plus test tooling (unofficial)",
       "created_at": "2026-10-30T07:41:54Z",
-      "pushed_at": "2026-12-07T14:07:25Z",
+      "pushed_at": "2026-12-08T09:22:15Z",
       "stars": 2,
       "topics": [
         "balatro",
@@ -16930,8 +16931,8 @@
       "url": "https://github.com/mswdev/orca-fleet-monitor",
       "description": "Orca plugin that shows the live performance of every machine your Orca reaches (this computer and each paired Orca server) in one sidebar panel. Basic stats need nothing on the remote; install the plugin there too for per-core CPU and full detail. Runs over Orca's own pairing, no SSH.",
       "created_at": "2026-11-12T00:42:03Z",
-      "pushed_at": "2026-11-25T06:48:04Z",
-      "stars": 47,
+      "pushed_at": "2026-12-08T21:55:29Z",
+      "stars": 72,
       "topics": [
         "activity-monitor",
         "cpu",
@@ -17059,7 +17060,7 @@
       "url": "https://github.com/USAREUR-AF/goatstuff",
       "description": "goat peripheral surfaces and demos: panoscope, stethoscope, flashlight, netvis, microscope, trashgoat, gym, example apps.",
       "created_at": "2026-11-03T08:16:52Z",
-      "pushed_at": "2026-12-05T21:48:55Z",
+      "pushed_at": "2026-12-08T17:30:49Z",
       "stars": 3,
       "topics": [
         "dashboard",
@@ -17758,8 +17759,8 @@
       "url": "https://github.com/gengwg/g5a",
       "description": "Read-only Grafana dashboard TUI with responsive grids, variables, transformations, and live queries",
       "created_at": "2026-11-15T16:29:02Z",
-      "pushed_at": "2026-11-21T17:56:23Z",
-      "stars": 25,
+      "pushed_at": "2026-12-03T10:35:26Z",
+      "stars": 26,
       "topics": [
         "cli",
         "devops",
@@ -17809,9 +17810,9 @@
       "name": "queuehunter-free",
       "full_name": "herbalydigital/queuehunter-free",
       "url": "https://github.com/herbalydigital/queuehunter-free",
-      "description": "Self-hosted RabbitMQ and Kafka message inspection — QueueHunter Free 30-day trial",
+      "description": "Self-hosted RabbitMQ and Kafka message inspection — QueueHunter Free, read-only, free annual license",
       "created_at": "2026-11-14T18:56:29Z",
-      "pushed_at": "2026-12-07T16:15:58Z",
+      "pushed_at": "2026-12-08T12:46:33Z",
       "stars": 2,
       "topics": [
         "docker",
@@ -18156,7 +18157,7 @@
       "description": "RD Panel: self-hosted API server + admin panel for RustDesk (Go + React). Drop-in replacement for lejianwen/rustdesk-api: OIDC, passkeys, 2FA, address books, live device presence, hbbs/hbbr control. One container with hbbs/hbbr.",
       "created_at": "2026-10-15T18:30:09Z",
       "pushed_at": "2026-12-04T22:36:12Z",
-      "stars": 17,
+      "stars": 18,
       "topics": [
         "2fa",
         "admin-panel",
@@ -18429,7 +18430,7 @@
       "url": "https://github.com/lapilli-project/lapilli",
       "description": "Which of your alerts are worth their page? Lapilli replays alert rules against what actually went wrong: a weekly verdict, or every hour in a ledger with a dashboard.",
       "created_at": "2026-11-02T06:22:25Z",
-      "pushed_at": "2026-12-07T15:29:54Z",
+      "pushed_at": "2026-12-08T23:18:27Z",
       "stars": 12,
       "topics": [
         "alert-fatigue",
@@ -18478,7 +18479,7 @@
       "url": "https://github.com/shahvatsalofficial/IncidentSutra-AI",
       "description": "Offline, read-only incident investigation CLI: auditable UTC timelines, competing hypotheses, MD/HTML/JSON reports, 20 agent skills for Claude Code, Cursor, Codex, Gemini CLI and Copilot.",
       "created_at": "2026-11-15T18:56:18Z",
-      "pushed_at": "2026-12-03T16:59:35Z",
+      "pushed_at": "2026-12-08T19:43:13Z",
       "stars": 6,
       "topics": [
         "agent-skills",
@@ -18597,7 +18598,7 @@
       "url": "https://github.com/Sievehouse/gpu-lens",
       "description": "Self-hosted, read-only GPU fleet reliability & capacity intelligence for Kubernetes. Correlates DCGM/Prometheus telemetry with K8s state into deterministic incident reports.",
       "created_at": "2026-10-22T20:30:26Z",
-      "pushed_at": "2026-11-24T11:26:58Z",
+      "pushed_at": "2026-12-08T23:13:17Z",
       "stars": 6,
       "topics": [
         "dcgm",
@@ -18900,7 +18901,7 @@
       "url": "https://github.com/radekwojpl2/session-observer",
       "description": "Live dashboard for AI coding agents: Claude Code, Codex, OpenCode, pi and omp. Every prompt, tool call, subagent and token, on your machine or a remote one.",
       "created_at": "2026-11-13T14:04:26Z",
-      "pushed_at": "2026-12-07T18:38:02Z",
+      "pushed_at": "2026-12-09T00:08:40Z",
       "stars": 14,
       "topics": [
         "agent-observability",
@@ -18972,7 +18973,7 @@
       "description": "Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data.",
       "created_at": "2026-11-17T02:51:06Z",
       "pushed_at": "2026-12-06T22:03:15Z",
-      "stars": 713,
+      "stars": 721,
       "topics": [
         "alerting",
         "apm",
@@ -19571,8 +19572,8 @@
       "url": "https://github.com/ankit-kumar-khandelwal/tracernest-logger",
       "description": "TracerNest-Logger – A Node.js logging and telemetry package for centralized application logging, HTTP request/response monitoring, server health diagnostics, and real-time log visualization with SQLite/MySQL storage support.",
       "created_at": "2026-11-17T06:46:04Z",
-      "pushed_at": "2026-12-07T15:27:11Z",
-      "stars": 7,
+      "pushed_at": "2026-12-08T13:22:12Z",
+      "stars": 8,
       "topics": [
         "backend",
         "dashboard",
@@ -19687,9 +19688,9 @@
       "name": "clifr",
       "full_name": "jlruedab/clifr",
       "url": "https://github.com/jlruedab/clifr",
-      "description": "clifr is a Linux System Flight Recorder (SFR) that continuously captures processes, connections, open files and system counters, then shows accurate ps, ss, lsof, top (and 30+ other) tools' full-output for any past moment; tamper-proof and with very low-overhead.",
+      "description": "clifr is a Linux System Flight Recorder (SFR) that continuously captures processes, connections, open files and system counters, then shows accurate ps, ss, lsof, top (and 30+ other) tools' full-output for any point in the past; tamper-proof and with very low-overhead.",
       "created_at": "2026-11-10T00:55:42Z",
-      "pushed_at": "2026-12-07T11:26:35Z",
+      "pushed_at": "2026-12-08T10:29:32Z",
       "stars": 36,
       "topics": [
         "audit",
@@ -19889,8 +19890,8 @@
       "url": "https://github.com/XingLingQAQ/UptimePolaris",
       "description": "Self-hosted status page and uptime monitoring on Cloudflare Workers or Go, with a Rust agent for host metrics and private-network probes.",
       "created_at": "2026-11-01T15:45:07Z",
-      "pushed_at": "2026-12-07T01:15:42Z",
-      "stars": 112,
+      "pushed_at": "2026-12-08T15:28:19Z",
+      "stars": 115,
       "topics": [
         "cloudflare",
         "cloudflare-workers",
@@ -19913,7 +19914,7 @@
       "url": "https://github.com/ShreyamMaity/hwcast",
       "description": "Tiny Windows service that serves a live hardware dashboard (CPU, every NVIDIA GPU, RAM, temperatures, fans) to any browser on your network, with an MCP server for AI agents and mod support",
       "created_at": "2026-10-10T19:17:36Z",
-      "pushed_at": "2026-12-06T16:18:41Z",
+      "pushed_at": "2026-12-08T13:18:54Z",
       "stars": 4,
       "topics": [
         "ai-agents",
@@ -20279,7 +20280,7 @@
       "url": "https://github.com/heptapodwatch/heptapod",
       "description": "Self-hosted website monitoring for freelancers and agencies: uptime, certificates, DNS, broken links, Lighthouse and cron checks.",
       "created_at": "2026-10-25T22:03:51Z",
-      "pushed_at": "2026-12-07T02:41:30Z",
+      "pushed_at": "2026-12-08T23:39:04Z",
       "stars": 19,
       "topics": [
         "docker",
@@ -20325,8 +20326,8 @@
       "url": "https://github.com/WhiteBr1ck/agy-powertools",
       "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
       "created_at": "2026-11-16T21:35:31Z",
-      "pushed_at": "2026-12-07T14:37:17Z",
-      "stars": 5235,
+      "pushed_at": "2026-12-08T22:01:49Z",
+      "stars": 5484,
       "topics": [
         "antigravity",
         "antigravity-plugin",
@@ -20607,7 +20608,7 @@
       "url": "https://github.com/DMUSER15/SC-Motion-Haptic-Bridge",
       "description": "Plugin and data bridge to get native DBox motion telemetry into Simhub through a plugin. Includes all 6DOF, and (almost) all motion haptic and bass shaker outputs present in the Dbox telemetry. Including weapons fire, missiles, turret fire, explosions, landing Gear, suspension effects, atmospheric drag, and even some fps vibration channels. Alpha",
       "created_at": "2026-10-23T17:46:29Z",
-      "pushed_at": "2026-12-07T21:27:18Z",
+      "pushed_at": "2026-12-08T21:46:35Z",
       "stars": 3,
       "topics": [
         "game",
@@ -20694,7 +20695,7 @@
       "url": "https://github.com/GoogleCloudPlatform/BQ-OTEL-Exporter",
       "description": "High-throughput OpenTelemetry Collector exporter for Google Cloud BigQuery. Stream OTLP traces, logs, and metrics at scale via the Storage Write API.",
       "created_at": "2026-10-29T18:07:59Z",
-      "pushed_at": "2026-12-07T18:55:42Z",
+      "pushed_at": "2026-12-08T19:45:18Z",
       "stars": 2,
       "topics": [
         "bigquery",
@@ -20748,7 +20749,7 @@
       "url": "https://github.com/anhle9x/ai-worker",
       "description": "Measure AI cost and speed, from your whole team to every AI product you build; keep AI from leaking passwords or API keys; turn your team's SOPs into Claude skills. Claude Code plugin + self-hosted Python/SQLite server.",
       "created_at": "2026-11-09T17:04:14Z",
-      "pushed_at": "2026-12-06T15:38:35Z",
+      "pushed_at": "2026-12-08T14:28:59Z",
       "stars": 5,
       "topics": [
         "ai-agents",
@@ -20796,7 +20797,7 @@
       "url": "https://github.com/YunusEmreAlps/Geko",
       "description": "A local-first OpenTelemetry trace debugger. Find failures, inspect exceptions, and follow requests across services in a single binary.",
       "created_at": "2026-11-10T14:30:18Z",
-      "pushed_at": "2026-12-07T18:38:40Z",
+      "pushed_at": "2026-12-08T20:41:20Z",
       "stars": 5,
       "topics": [
         "debugging",
@@ -21389,8 +21390,8 @@
       "url": "https://github.com/shirudo-dev/shirudo",
       "description": "eBPF-based security platform",
       "created_at": "2026-10-13T16:06:37Z",
-      "pushed_at": "2026-12-08T02:41:41Z",
-      "stars": 2746,
+      "pushed_at": "2026-12-08T22:38:33Z",
+      "stars": 2767,
       "topics": [
         "bpf",
         "kernel",
@@ -21406,8 +21407,8 @@
       "url": "https://github.com/antgroup/ai-vision",
       "description": "Open-source, self-hosted observability and diagnostics for AI agents. Trace sessions, model usage, and memory with OpenTelemetry.",
       "created_at": "2026-11-13T06:01:02Z",
-      "pushed_at": "2026-12-08T02:57:01Z",
-      "stars": 38,
+      "pushed_at": "2026-12-08T22:01:30Z",
+      "stars": 53,
       "topics": [
         "agent-observability",
         "agentic-ai",
@@ -21492,7 +21493,7 @@
       "url": "https://github.com/kguzek/beacon",
       "description": "A public status page that puts your existing Prometheus and Blackbox Exporter checks to work. See what’s up, what’s down, and how it’s been from every location.",
       "created_at": "2026-10-22T01:07:40Z",
-      "pushed_at": "2026-12-08T02:13:32Z",
+      "pushed_at": "2026-12-08T22:11:11Z",
       "stars": 2,
       "topics": [
         "android",
@@ -21623,7 +21624,7 @@
       "url": "https://github.com/nertwork/nxtflow",
       "description": "Nxtflow — Multi-protocol NetFlow v5/v9, IPFIX & sFlow v5 Kubernetes observability platform with Loki, Prometheus, Grafana, Helm chart, CLI & AI MCP server",
       "created_at": "2026-11-17T23:06:12Z",
-      "pushed_at": "2026-12-04T22:09:01Z",
+      "pushed_at": "2026-12-08T18:45:27Z",
       "stars": 3,
       "topics": [
         "ai-ops",
@@ -21679,7 +21680,7 @@
       "description": "Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Codex and Google Antigravity together. Every agent and subagent live, history, API-equivalent spend, weekly limits per project, worktrees, a login vault. Local only, read-only, one static binary.",
       "created_at": "2026-11-22T14:16:23Z",
       "pushed_at": "2026-12-06T09:12:16Z",
-      "stars": 114,
+      "stars": 115,
       "topics": [
         "ai-agents",
         "analytics",
@@ -21765,8 +21766,8 @@
       "url": "https://github.com/xukp20/agy-lens",
       "description": "Local-first Antigravity Desktop telemetry sidecar: live context, prompt cache observatory, long-context API cost analytics, calendar heatmap, and 2-decimal quota alignment.",
       "created_at": "2026-11-20T09:58:20Z",
-      "pushed_at": "2026-12-07T10:15:02Z",
-      "stars": 21,
+      "pushed_at": "2026-12-08T12:06:30Z",
+      "stars": 22,
       "topics": [
         "antigravity",
         "claude",
@@ -21810,7 +21811,7 @@
       "url": "https://github.com/TheBanjolorian/7hills-link",
       "description": "Desktop client that sends Star Citizen's local game telemetry to 7Net (7hills.space). Windows exe; Linux via Wine/Proton from source.",
       "created_at": "2026-11-21T14:04:35Z",
-      "pushed_at": "2026-12-08T00:14:53Z",
+      "pushed_at": "2026-12-08T23:48:14Z",
       "stars": 5,
       "topics": [
         "grpc",
@@ -21886,7 +21887,7 @@
       "description": "Ethos widget for gliders and electric gliders on FrSky radios: vario, altitude, release height, thermals, batteries, flight list (DE/EN)",
       "created_at": "2026-11-19T12:45:38Z",
       "pushed_at": "2026-12-05T15:46:11Z",
-      "stars": 3,
+      "stars": 4,
       "topics": [
         "ethos",
         "frsky",
@@ -22117,7 +22118,7 @@
       "url": "https://github.com/slashobserve/slashobserve",
       "description": "Type what you want to see and get a live, Grafana-style dashboard on your Prometheus and ClickHouse. Open source, self-hosted.",
       "created_at": "2026-10-17T10:36:34Z",
-      "pushed_at": "2026-12-07T11:44:20Z",
+      "pushed_at": "2026-12-08T20:52:56Z",
       "stars": 2,
       "topics": [
         "clickhouse",
@@ -22167,7 +22168,7 @@
       "url": "https://github.com/orenlion1/investigation-skills",
       "description": "Agent-driven root-cause investigation: correlate signals across Grafana, AWS, Slack, and Atlassian on one timeline, then publish an evidence-pinned report the team and the next lifecycle step build on.",
       "created_at": "2026-11-04T19:36:44Z",
-      "pushed_at": "2026-12-07T20:54:24Z",
+      "pushed_at": "2026-12-08T20:10:15Z",
       "stars": 5,
       "topics": [
         "agent-skills",
@@ -22380,7 +22381,7 @@
       "url": "https://github.com/th-yong/agent-run-inspector",
       "description": "Live run inspector for Claude Code and Codex agent sessions (local-only)",
       "created_at": "2026-11-13T07:50:12Z",
-      "pushed_at": "2026-12-08T02:22:52Z",
+      "pushed_at": "2026-12-09T00:07:25Z",
       "stars": 3,
       "topics": [
         "agent-observability",
@@ -22392,7 +22393,8 @@
         "developer-tools",
         "macos",
         "menubar-app",
-        "observability"
+        "observability",
+        "orca-plugin"
       ]
     },
     "shsingh/agentpcap": {
@@ -22634,7 +22636,7 @@
       "url": "https://github.com/Horikita-9-Suzune-Max-Ultrafast/antigravity-hub",
       "description": "专为 Google Antigravity 打造的模块化零依赖原生控制中心（MCP App）：集上下文监控与累计用量统计、本地代码审查、生态治理与场景预设、本地壁纸引擎、界面汉化于一体",
       "created_at": "2026-11-22T05:15:06Z",
-      "pushed_at": "2026-12-05T08:56:35Z",
+      "pushed_at": "2026-12-08T10:31:53Z",
       "stars": 14,
       "topics": [
         "ai-agent",
@@ -22710,7 +22712,7 @@
       "url": "https://github.com/yinoni/verilays",
       "description": "Catch agent actions that report success but didn't happen",
       "created_at": "2026-11-19T11:30:40Z",
-      "pushed_at": "2026-12-07T18:54:40Z",
+      "pushed_at": "2026-12-08T19:59:23Z",
       "stars": 11,
       "topics": [
         "agent-reliability",
@@ -22921,7 +22923,7 @@
       "url": "https://github.com/TxPKev/NovaFly_Theme_EdgeTX",
       "description": "NovaFly theme for the Rotorflight dashboard (EdgeTX, TX16S)",
       "created_at": "2026-11-17T13:31:02Z",
-      "pushed_at": "2026-12-01T20:28:33Z",
+      "pushed_at": "2026-12-09T00:06:32Z",
       "stars": 5,
       "topics": [
         "dashboard-theme",
@@ -22959,7 +22961,7 @@
       "url": "https://github.com/hatam-abolghasemi/nginx-prometheus-module",
       "description": "Prometheus metrics in stock nginx: one load_module line, /metrics on :9145. Sanitized routes, latency, upstream timing, caller identity and outbound calls, in a native C module; images for every nginx tag, prebuilt .so files, and an OpenResty sidecar.",
       "created_at": "2026-10-21T06:10:27Z",
-      "pushed_at": "2026-12-06T10:15:44Z",
+      "pushed_at": "2026-12-08T08:05:07Z",
       "stars": 6,
       "topics": [
         "c",
@@ -23039,8 +23041,8 @@
       "url": "https://github.com/tartini-ai/agent-traffic-analytics",
       "description": "AgentCake: self-hosted session replay that shows whether your website visits come from humans or AI agents.",
       "created_at": "2026-11-13T15:38:27Z",
-      "pushed_at": "2026-12-08T02:55:35Z",
-      "stars": 232,
+      "pushed_at": "2026-12-08T18:27:09Z",
+      "stars": 235,
       "topics": [
         "agent-traffic-analytics",
         "agentcake",
@@ -23087,7 +23089,7 @@
       "url": "https://github.com/Max-Zit/watchzit",
       "description": "Free open-source self-hosted network monitoring: network map like The Dude, SNMP and traps, syslog, NetFlow/sFlow, agent, database and hypervisor metrics, device config backups, alerts and dashboards — Zabbix/PRTG alternative",
       "created_at": "2026-10-27T14:04:51Z",
-      "pushed_at": "2026-12-07T17:55:30Z",
+      "pushed_at": "2026-12-08T23:24:00Z",
       "stars": 5,
       "topics": [
         "fortigate",
@@ -23138,7 +23140,7 @@
       "description": "MeterVanta — AI Cost Intelligence & Usage-Based Billing Platform. Track what every AI API call costs, control budgets, bill customers for their usage, and compare each customer's revenue with its AI cost. Open source and self-hosted.",
       "created_at": "2026-10-27T10:35:32Z",
       "pushed_at": "2026-12-05T00:01:23Z",
-      "stars": 14,
+      "stars": 13,
       "topics": [
         "ai",
         "ai-cost-management",
@@ -23194,7 +23196,7 @@
       "url": "https://github.com/Heek1/prooffit",
       "description": "Compares a resume with a job posting and backs every verdict with evidence from the resume and GitHub. ASP.NET Core, React, PostgreSQL, Gemini.",
       "created_at": "2026-11-12T03:13:00Z",
-      "pushed_at": "2026-12-06T22:55:48Z",
+      "pushed_at": "2026-12-08T20:42:06Z",
       "stars": 3,
       "topics": [
         "aspnet-core",
@@ -23215,8 +23217,8 @@
       "url": "https://github.com/telflo/telflo",
       "description": "Telflo: build, test and roll out OpenTelemetry Collector configurations",
       "created_at": "2026-11-18T13:27:06Z",
-      "pushed_at": "2026-12-07T12:46:23Z",
-      "stars": 39,
+      "pushed_at": "2026-12-08T04:35:35Z",
+      "stars": 40,
       "topics": [
         "configuration-management",
         "fleet-management",
@@ -23393,8 +23395,8 @@
       "url": "https://github.com/12dora/hyper-privacy",
       "description": "HyperPrivacy 隐私卫士：适用于 HyperOS 的隐私上报与广告拦截 LSPosed 模块（同时支持Shizuku模式），不影响厂商服务 | Privacy & ad blocker for HyperOS",
       "created_at": "2026-11-26T12:04:04Z",
-      "pushed_at": "2026-12-06T14:53:50Z",
-      "stars": 31,
+      "pushed_at": "2026-12-08T15:30:07Z",
+      "stars": 34,
       "topics": [
         "adblock",
         "android",
@@ -23620,7 +23622,7 @@
       "url": "https://github.com/larkxai/larkx",
       "description": "Open-source SDK for durable on-device AI agents. Local inference, native tools, offline execution, crash recovery, and A2A remote delegation.",
       "created_at": "2026-11-17T13:16:08Z",
-      "pushed_at": "2026-12-07T15:45:36Z",
+      "pushed_at": "2026-12-08T17:15:07Z",
       "stars": 3,
       "topics": [
         "a2a",
@@ -23651,7 +23653,7 @@
       "url": "https://github.com/alemarrulli-svg/jet-reports-skill",
       "description": "Jet Reports Skill: Describe Workbook Requirements, Generate Ready-to-Run XLSX for NAV and Business C",
       "created_at": "2026-11-26T22:02:40Z",
-      "pushed_at": "2026-12-07T23:30:42Z",
+      "pushed_at": "2026-12-08T21:41:22Z",
       "stars": 166,
       "topics": [
         "architecture-diagram",
@@ -23677,7 +23679,7 @@
       "url": "https://github.com/OwnHaus/davy",
       "description": "One self-hosted binary that replaces Sentry and Better Stack",
       "created_at": "2026-11-23T12:06:14Z",
-      "pushed_at": "2026-12-07T18:44:43Z",
+      "pushed_at": "2026-12-08T23:05:51Z",
       "stars": 3,
       "topics": [
         "agpl",
@@ -23743,7 +23745,7 @@
       "url": "https://github.com/openagentix/openagentix",
       "description": "Open-source, Kubernetes-native control plane for AI agent governance: per-agent model keys and token budgets, MCP tool profiles, egress control, an A2A gate and an audit trail.",
       "created_at": "2026-11-24T11:10:03Z",
-      "pushed_at": "2026-12-03T04:18:27Z",
+      "pushed_at": "2026-12-08T22:01:07Z",
       "stars": 2,
       "topics": [
         "a2a",
@@ -23826,8 +23828,8 @@
       "url": "https://github.com/warpnet/kubescape-findings-exporter",
       "description": "Prometheus exporter for Kubescape scan results: per-CVE series with runtime relevancy, EPSS, KEV and exposure, and configuration posture",
       "created_at": "2026-11-26T10:24:23Z",
-      "pushed_at": "2026-12-07T18:37:55Z",
-      "stars": 3,
+      "pushed_at": "2026-12-08T10:26:25Z",
+      "stars": 4,
       "topics": [
         "grafana-dashboard",
         "kubernetes",
@@ -23874,7 +23876,7 @@
       "url": "https://github.com/whwnsgur5383-lgtm/frametweak-windows-optimizer",
       "description": "FrameTweak Windows Optimizer: Gaming Performance Tuning and System Debloat Utility",
       "created_at": "2026-11-26T21:51:58Z",
-      "pushed_at": "2026-12-07T23:38:41Z",
+      "pushed_at": "2026-12-08T22:14:15Z",
       "stars": 164,
       "topics": [
         "app",
@@ -23904,7 +23906,7 @@
       "url": "https://github.com/Violiate/Omnipush",
       "description": "开源自托管全渠道推送中枢、免公网双向 IM、无代码监控与编程 AI 审批安全锁",
       "created_at": "2026-11-27T10:57:29Z",
-      "pushed_at": "2026-12-04T09:06:16Z",
+      "pushed_at": "2026-12-08T09:04:17Z",
       "stars": 10,
       "topics": [
         "ai-agents",
@@ -23954,7 +23956,7 @@
       "url": "https://github.com/erert8865-rgb/purewin-optimizer",
       "description": "PureWin Optimizer: Portable One-Click System Tuning, Privacy and Cleanup for Windows 10/11 with Turk",
       "created_at": "2026-11-26T23:28:18Z",
-      "pushed_at": "2026-12-07T21:38:45Z",
+      "pushed_at": "2026-12-08T20:11:46Z",
       "stars": 163,
       "topics": [
         "debloat-tool",
@@ -23973,8 +23975,8 @@
       "url": "https://github.com/brauliobo/zensmu",
       "description": "Rust CLI, live TUI, and unprivileged GUI for AMD Ryzen SMU control and telemetry on Linux",
       "created_at": "2026-11-26T22:13:46Z",
-      "pushed_at": "2026-12-08T00:03:24Z",
-      "stars": 137,
+      "pushed_at": "2026-12-08T22:36:16Z",
+      "stars": 141,
       "topics": [
         "amd",
         "curve-optimizer",
@@ -23997,7 +23999,7 @@
       "url": "https://github.com/abderrahmanefrih51-sys/ai-ide-system-utilities-cursor-pro-v0-47-cebalin",
       "description": "Modular utility toolkit for AI-assisted IDE workflows and Cursor Pro environments.",
       "created_at": "2026-11-27T16:08:51Z",
-      "pushed_at": "2026-12-07T21:39:42Z",
+      "pushed_at": "2026-12-08T20:12:24Z",
       "stars": 174,
       "topics": [
         "ai-cursor",
@@ -24055,7 +24057,7 @@
       "url": "https://github.com/kurabachewkebede12-eng/mgu-apps-store",
       "description": "MGU Apps Store: Modular Desktop Application Manager with Integrated Package Catalog",
       "created_at": "2026-11-26T22:36:47Z",
-      "pushed_at": "2026-12-08T00:25:11Z",
+      "pushed_at": "2026-12-08T23:05:27Z",
       "stars": 170,
       "topics": [
         "bmw",
@@ -24076,8 +24078,8 @@
       "url": "https://github.com/MrManny/drone-path",
       "description": "Render your DJI drone's actual flight path on a 2D map video, ready to overlay on your footage.",
       "created_at": "2026-10-27T15:19:40Z",
-      "pushed_at": "2026-12-07T18:42:58Z",
-      "stars": 4,
+      "pushed_at": "2026-12-08T20:17:33Z",
+      "stars": 5,
       "topics": [
         "davinci-resolve",
         "dji",
@@ -24160,7 +24162,7 @@
       "url": "https://github.com/awap-platform/ai-native-workflow-automation-platform",
       "description": "AI-native, multi-tenant workflow automation platform: visual no-code designer, tasks & approvals, event-driven engine, and a LangGraph copilot.",
       "created_at": "2026-10-14T12:25:30Z",
-      "pushed_at": "2026-12-07T17:19:53Z",
+      "pushed_at": "2026-12-08T17:12:54Z",
       "stars": 3,
       "topics": [
         "agentic-ai",
@@ -24332,16 +24334,26 @@
       "name": "miru",
       "full_name": "hononeko/miru",
       "url": "https://github.com/hononeko/miru",
-      "description": "Lightweight media server telemetry, live stream monitor, playback history tracker, and library stats engine (Kotlin/Ktor backend with Arrow-kt, SQLite & PostgreSQL support, and a future Svelte/Astro frontend)",
+      "description": "Fast, security-hardened media server monitor, live stream tracker, playback history & library analytics for Plex, Jellyfin, and Silo (Tautulli alternative) — Kotlin/Ktor + SvelteKit PWA",
       "created_at": "2026-11-18T23:17:21Z",
-      "pushed_at": "2026-12-08T03:01:57Z",
+      "pushed_at": "2026-12-08T22:16:04Z",
       "stars": 9,
       "topics": [
+        "analytics",
+        "docker",
+        "helm",
+        "homelab",
+        "jellyfin",
         "kotlin",
         "ktor",
+        "kubernetes",
         "media-server",
         "plex",
+        "prometheus",
         "self-hosted",
+        "silo",
+        "sveltekit",
+        "tautulli-alternative",
         "telemetry"
       ]
     },
@@ -24498,7 +24510,7 @@
       "url": "https://github.com/bradennapier/intellagents",
       "description": "Self-hosted deep analytics and exploration of your AI Agent Sessions across providers",
       "created_at": "2026-11-20T10:05:18Z",
-      "pushed_at": "2026-12-08T02:58:53Z",
+      "pushed_at": "2026-12-08T23:10:12Z",
       "stars": 2,
       "topics": [
         "ai-analytics",
@@ -24565,7 +24577,7 @@
       "url": "https://github.com/vxxqv/model-cost-replay",
       "description": "Replay AI model costs offline. Separate token usage from price changes and gate cost overruns in CI.",
       "created_at": "2026-11-28T20:06:41Z",
-      "pushed_at": "2026-11-29T17:51:19Z",
+      "pushed_at": "2026-12-08T15:07:42Z",
       "stars": 4,
       "topics": [
         "ai",
@@ -24724,7 +24736,7 @@
       "url": "https://github.com/Hoaiduc195/rhinotape",
       "description": "Deterministic record, replay, and assertion toolkit for LLM HTTP & SSE calls — in Python, pytest, and any framework (zero API cost in CI)",
       "created_at": "2026-11-25T13:34:01Z",
-      "pushed_at": "2026-12-07T19:13:42Z",
+      "pushed_at": "2026-12-08T08:47:25Z",
       "stars": 6,
       "topics": [
         "ai-agents",
@@ -24771,7 +24783,7 @@
       "url": "https://github.com/TickerNet/TickerNet",
       "description": "An open-source background job scheduler for .NET. Fork of TickerQ's last MIT OR Apache-2.0 code, sponsored by Omniscient AI.",
       "created_at": "2026-11-23T14:49:43Z",
-      "pushed_at": "2026-12-04T16:48:24Z",
+      "pushed_at": "2026-12-08T10:15:56Z",
       "stars": 2,
       "topics": [
         "aspnetcore",
@@ -24943,7 +24955,7 @@
       "url": "https://github.com/cetra-ai/cetra",
       "description": "Open-source LLM & AI agent observability in one Rust binary. Traces, evals, SQL, coding agents & alerts on OpenTelemetry.",
       "created_at": "2026-11-09T14:22:03Z",
-      "pushed_at": "2026-12-08T00:36:31Z",
+      "pushed_at": "2026-12-08T23:12:00Z",
       "stars": 3,
       "topics": [
         "agent-observability",
@@ -24974,7 +24986,7 @@
       "url": "https://github.com/interfere-inc/sdks",
       "description": "Interfere SDKs and CLI: the public @interfere/* npm packages",
       "created_at": "2026-11-13T22:22:32Z",
-      "pushed_at": "2026-12-08T02:38:32Z",
+      "pushed_at": "2026-12-08T22:44:09Z",
       "stars": 2,
       "topics": [
         "observability",
@@ -25121,7 +25133,7 @@
       "url": "https://github.com/LofiSu/LofiBot",
       "description": "A personal AI agent that runs locally, remembers context, handles scheduled work, and includes a native desktop app.",
       "created_at": "2026-10-31T15:22:14Z",
-      "pushed_at": "2026-12-07T20:12:58Z",
+      "pushed_at": "2026-12-08T21:41:45Z",
       "stars": 169,
       "topics": [
         "agent-framework",
@@ -25146,7 +25158,7 @@
       "url": "https://github.com/bxljoy/permitnav",
       "description": "RAG assistant for Swedish work-permit rules: cited, dated answers from law, Migrationsverket and court rulings. Evaluation-first, deployed with CI eval gates.",
       "created_at": "2026-11-20T09:45:25Z",
-      "pushed_at": "2026-12-07T10:31:14Z",
+      "pushed_at": "2026-12-08T19:28:28Z",
       "stars": 2,
       "topics": [
         "evals",
@@ -25238,7 +25250,7 @@
       "url": "https://github.com/mansgaming712-hue/NexusNOC",
       "description": "",
       "created_at": "2026-11-29T10:30:54Z",
-      "pushed_at": "2026-12-08T02:57:48Z",
+      "pushed_at": "2026-12-08T09:40:50Z",
       "stars": 2,
       "topics": [
         "devops",
@@ -25516,7 +25528,7 @@
       "url": "https://github.com/qdevmahesh/chakshu",
       "description": "Local-first AI agent observability, tool-call tracing, memory analytics, and security monitoring for Codex, Claude Code, Gemini CLI, and Cursor.",
       "created_at": "2026-11-29T06:28:12Z",
-      "pushed_at": "2026-12-07T15:37:59Z",
+      "pushed_at": "2026-12-08T15:31:36Z",
       "stars": 7,
       "topics": [
         "ai-agents",
@@ -25642,7 +25654,7 @@
       "url": "https://github.com/openhusky-ai/openhusky",
       "description": "The durable, embeddable Agent Runtime foundation for Java.",
       "created_at": "2026-11-28T05:51:26Z",
-      "pushed_at": "2026-12-07T10:09:49Z",
+      "pushed_at": "2026-12-08T16:25:37Z",
       "stars": 2,
       "topics": [
         "ag-ui",
@@ -25958,7 +25970,7 @@
       "url": "https://github.com/kazuru-chidumbwe/klp-watch",
       "description": "Monitoring for Linux kernel livepatch: stalled transitions, blocking tasks, failed enables. Alerts, Prometheus metrics, Nagios checks; eBPF optional",
       "created_at": "2026-11-07T08:29:16Z",
-      "pushed_at": "2026-12-07T22:05:07Z",
+      "pushed_at": "2026-12-08T21:36:14Z",
       "stars": 2,
       "topics": [
         "aya",
@@ -25979,7 +25991,7 @@
       "url": "https://github.com/kometolabs/mcp-analytics",
       "description": "Self-hosted, metadata-only usage analytics for MCP servers: one observe() call, one Grafana page",
       "created_at": "2026-11-30T22:50:06Z",
-      "pushed_at": "2026-12-03T19:44:09Z",
+      "pushed_at": "2026-12-08T05:31:27Z",
       "stars": 3,
       "topics": [
         "analytics",
@@ -26186,16 +26198,18 @@
       "name": "mt12-pitbox",
       "full_name": "Silberkorn/mt12-pitbox",
       "url": "https://github.com/Silberkorn/mt12-pitbox",
-      "description": "MT12 PitBox: EdgeTX dashboard, drive aids and setup wizard for RC race cars on the RadioMaster MT12 (ExpressLRS)",
+      "description": "MT12 PitBox: EdgeTX dashboard, drive aids and setup wizard for RC race cars on the RadioMaster MT12 (ExpressLRS or 4in1 module)",
       "created_at": "2026-12-02T10:23:05Z",
-      "pushed_at": "2026-12-03T09:09:28Z",
-      "stars": 4,
+      "pushed_at": "2026-12-08T10:49:17Z",
+      "stars": 5,
       "topics": [
+        "4in1",
         "edgetx",
         "elrs",
         "expresslrs",
         "lua",
         "mt12",
+        "multiprotocol",
         "radiomaster",
         "rc-car",
         "telemetry"
@@ -26309,7 +26323,7 @@
       "url": "https://github.com/fulminegit/glitchmuseum",
       "description": "Open-source regression testing for AI agents. Turn recorded traces into deterministic checks with a browser lab, CLI, JSON fixtures, and GitHub Actions.",
       "created_at": "2026-12-02T13:41:13Z",
-      "pushed_at": "2026-12-07T20:22:36Z",
+      "pushed_at": "2026-12-08T15:32:04Z",
       "stars": 2,
       "topics": [
         "agent-evaluation",
@@ -26340,7 +26354,7 @@
       "url": "https://github.com/hugobatista/opencode-usage-insights",
       "description": "OpenCode V2 plugin that puts per-turn and per-session cost back in the TUI and OpenCode Desktop — charged cost, list-price estimates, tokens, prompt-cache reuse, latency and local history in a live line, sidebar, header badge and /usage panel.",
       "created_at": "2026-10-17T15:13:11Z",
-      "pushed_at": "2026-12-07T15:52:19Z",
+      "pushed_at": "2026-12-08T14:35:52Z",
       "stars": 3,
       "topics": [
         "bun",
@@ -26422,7 +26436,7 @@
       "url": "https://github.com/23Step/23step",
       "description": "Open-source local replay server, CLI, Desktop Overlay, and OTLP hooks for AI coding agents (Claude Code, Cursor, Codex, Gemini, Vertex AI).",
       "created_at": "2026-11-30T13:21:31Z",
-      "pushed_at": "2026-12-08T01:52:11Z",
+      "pushed_at": "2026-12-08T22:39:01Z",
       "stars": 4,
       "topics": [
         "23step",
@@ -26539,7 +26553,7 @@
       "url": "https://github.com/m-jovanovic/modular-monolith",
       "description": "Production-grade Modular Monolith & AI Software Factory across .NET, Rust, Go, TypeScript, Python & Java — PostgreSQL 18 schema isolation, Traefik v3, Grafana OpenTelemetry, and npx create-modular-monolith CLI.",
       "created_at": "2026-11-24T11:50:45Z",
-      "pushed_at": "2026-12-07T13:46:30Z",
+      "pushed_at": "2026-12-09T00:00:53Z",
       "stars": 5,
       "topics": [
         "ai-agents",
@@ -26624,7 +26638,7 @@
       "description": "Home lab dashboard in a single Python file. No dependencies, no Docker. Runs on x86 and ARM.",
       "created_at": "2026-11-18T04:34:02Z",
       "pushed_at": "2026-12-04T06:24:27Z",
-      "stars": 25,
+      "stars": 26,
       "topics": [
         "arm",
         "dashboard",
@@ -26666,7 +26680,7 @@
       "description": "Sim-racing telemetry, coaching and lap analysis for Assetto Corsa, ACC and AC EVO — Linux (Proton) and Windows",
       "created_at": "2026-12-03T16:24:14Z",
       "pushed_at": "2026-12-08T01:43:26Z",
-      "stars": 11,
+      "stars": 12,
       "topics": [
         "acc",
         "assetto-corsa",
@@ -26783,8 +26797,8 @@
       "url": "https://github.com/YanZhiwei/spawn-join",
       "description": "Python infrastructure monorepo scaffold for LLM providers and observability, with spec-driven development (SDD), harness engineering, and strict quality gates.",
       "created_at": "2026-10-24T14:58:47Z",
-      "pushed_at": "2026-12-07T17:45:49Z",
-      "stars": 11,
+      "pushed_at": "2026-12-08T15:19:23Z",
+      "stars": 24,
       "topics": [
         "code-quality",
         "github-actions",
@@ -26982,7 +26996,7 @@
       "url": "https://github.com/Sjoerd305/tlswatch",
       "description": "Self-hosted TLS/SSL certificate expiry monitoring with alerts, any port, every address",
       "created_at": "2026-10-14T13:52:00Z",
-      "pushed_at": "2026-12-07T17:56:47Z",
+      "pushed_at": "2026-12-08T20:53:44Z",
       "stars": 5,
       "topics": [
         "certificate",
@@ -27072,7 +27086,7 @@
       "url": "https://github.com/gyq901545-rgb/antigravity-studio",
       "description": "Self-hosted AI Studio, Multi-Model Relay Gateway, Live AG-UI Council Room & Xiaoguo TPS Telemetry Panel",
       "created_at": "2026-12-04T15:44:31Z",
-      "pushed_at": "2026-12-05T15:55:32Z",
+      "pushed_at": "2026-12-08T07:20:29Z",
       "stars": 2,
       "topics": [
         "ag-ui",
@@ -27115,7 +27129,7 @@
       "description": "Lightweight Rust + GPU Liquid Glass control panel for Clevo laptops (InsydeDCHU / ACPI / Win32)",
       "created_at": "2026-11-13T14:05:24Z",
       "pushed_at": "2026-12-07T11:57:36Z",
-      "stars": 7,
+      "stars": 8,
       "topics": [
         "acrylic",
         "clevo",
@@ -27252,7 +27266,7 @@
       "url": "https://github.com/sudoitir/openbroker",
       "description": "JDBC-style drivers for message brokers: one framework-free Java API to inspect, operate and move messages on Apache Kafka, RabbitMQ and Apache ActiveMQ Artemis. Operations are previewed before they run, partial results name every node, and a conformance kit (TCK) tests each driver against a real broker. On Maven Central.",
       "created_at": "2026-10-20T12:22:47Z",
-      "pushed_at": "2026-12-07T05:31:19Z",
+      "pushed_at": "2026-12-08T08:39:54Z",
       "stars": 8,
       "topics": [
         "activemq",
@@ -27282,7 +27296,7 @@
       "description": "Unit tests for OpenTelemetry Collector pipeline configs, with the cost of every change on the pull request.",
       "created_at": "2026-12-02T19:45:21Z",
       "pushed_at": "2026-12-07T19:27:44Z",
-      "stars": 11,
+      "stars": 13,
       "topics": [
         "ci",
         "finops",
@@ -27301,7 +27315,7 @@
       "url": "https://github.com/awlx/llm-router",
       "description": "Transparent OpenAI-compatible router with exact-model discovery, streaming, Prometheus metrics, and Grafana dashboards.",
       "created_at": "2026-10-25T09:53:28Z",
-      "pushed_at": "2026-12-06T09:49:21Z",
+      "pushed_at": "2026-12-08T12:40:13Z",
       "stars": 8,
       "topics": [
         "golang",
@@ -27335,7 +27349,7 @@
       "url": "https://github.com/PelleNybe/qentropyd",
       "description": "⚛️ Zero-trust, self-verifying quantum entropy daemon for Linux. XOR-mixes QRNG, Qiskit & /dev/hwrng sources gated by NIST SP 800-90B & SP 800-22 tests with fail-closed protection & Prometheus metrics.",
       "created_at": "2026-11-23T12:21:02Z",
-      "pushed_at": "2026-12-03T02:02:58Z",
+      "pushed_at": "2026-12-08T18:33:25Z",
       "stars": 2,
       "topics": [
         "cryptography",
@@ -27423,8 +27437,8 @@
       "url": "https://github.com/btwN1/ClashRoyale-AI",
       "description": "Clash Royale AI bot for MuMu Player: one-click autoplay, opponent-deck intel, battle telemetry and top-ladder meta analysis (English + Russian docs).",
       "created_at": "2026-12-06T16:24:10Z",
-      "pushed_at": "2026-12-06T17:45:41Z",
-      "stars": 4,
+      "pushed_at": "2026-12-08T17:07:54Z",
+      "stars": 6,
       "topics": [
         "adb",
         "clash-royale",
@@ -27471,7 +27485,7 @@
       "url": "https://github.com/infinitex233/AGY-Monitor",
       "description": "Zero-dependency local telemetry & token analytics plugin for Google Antigravity: real-time speed, TTFT, cache hit, 10-channel context, and usage heatmaps.",
       "created_at": "2026-11-26T06:19:48Z",
-      "pushed_at": "2026-12-08T02:19:27Z",
+      "pushed_at": "2026-12-08T03:31:38Z",
       "stars": 29,
       "topics": [
         "ai-coding",
@@ -27554,7 +27568,7 @@
       "url": "https://github.com/xumengoliver/AgentDeck",
       "description": "AgentDeck — 本地优先的多 Agent 控制台。一个窗口查看 Claude Code / Codex / DSH / OpenCode / ZCode / Gemini CLI 的状态、任务、审批、额度、缓存命中率与账号池；支持贴边浮窗、菜单栏限额、ZCode 重置卡、订阅到期自动读取与更新检查。Local-first control deck for AI coding agents.",
       "created_at": "2026-11-29T09:37:24Z",
-      "pushed_at": "2026-12-08T02:39:24Z",
+      "pushed_at": "2026-12-08T15:14:30Z",
       "stars": 3,
       "topics": [
         "agent-monitoring",
@@ -27607,10 +27621,10 @@
       "name": "Kalzit",
       "full_name": "MouseWerk/Kalzit",
       "url": "https://github.com/MouseWerk/Kalzit",
-      "description": "Self-hosted platform for visualizing and analyzing data: dashboards, Explore and alerting, with SQL, metrics, documents, graphs and traces in their native shapes.",
+      "description": "The self-hosted dashboard for SQL, documents and graphs: Explore, alerting, metrics and traces in their native shapes.",
       "created_at": "2026-10-20T15:48:06Z",
-      "pushed_at": "2026-12-08T00:57:28Z",
-      "stars": 2,
+      "pushed_at": "2026-12-08T23:57:00Z",
+      "stars": 3,
       "topics": [
         "agpl",
         "alerting",
@@ -27652,9 +27666,9 @@
       "name": "k9w",
       "full_name": "QuanBlue/k9w",
       "url": "https://github.com/QuanBlue/k9w",
-      "description": "k9s-style web UI for Kubernetes: browse, logs, shell, Helm, RBAC per cluster, 2FA and an AI assistant. Self-hosted.",
+      "description": "k9s-style web UI for Kubernetes: browse, logs, shell, Helm, RBAC per cluster, 2FA and an AI assistant.",
       "created_at": "2026-11-27T13:54:02Z",
-      "pushed_at": "2026-12-07T20:30:20Z",
+      "pushed_at": "2026-12-08T18:53:41Z",
       "stars": 4,
       "topics": [
         "ai-assistant",
@@ -27808,7 +27822,7 @@
       "url": "https://github.com/chizy7/tether",
       "description": "Tether, a harness for AI agents: policy, sandbox, and a trace you can replay, diff and eval. Run agents you don't trust on infrastructure you do.",
       "created_at": "2026-11-17T20:24:39Z",
-      "pushed_at": "2026-12-07T14:31:48Z",
+      "pushed_at": "2026-12-08T04:39:35Z",
       "stars": 2,
       "topics": [
         "agent-harness",
@@ -27890,9 +27904,9 @@
       "name": "uu_iotdb",
       "full_name": "liusw144/uu_iotdb",
       "url": "https://github.com/liusw144/uu_iotdb",
-      "description": "UU-IoTDB: An independent, zero-JRE Rust implementation compatible with Apache IoTDB 2.0.12 (TsFile 2.5, Table & Tree models, DataFusion, Raft, MQTT/REST, x86_64/ARM64/RISC-V 64). 兼容 IoTDB 2.0.12 的纯 Rust 零 JRE 时序数据库。",
+      "description": "uu_iotdb: An independent, zero-JRE Rust implementation compatible with Apache IoTDB 2.0.x(TsFile 2.5, Table & Tree models, DataFusion, Raft, MQTT/REST, x86_64/ARM64/RISC-V 64). 兼容 IoTDB 的纯 Rust 零 JRE 时序数据库",
       "created_at": "2026-12-07T13:36:06Z",
-      "pushed_at": "2026-12-08T02:52:31Z",
+      "pushed_at": "2026-12-08T10:41:01Z",
       "stars": 2,
       "topics": [
         "iot",
@@ -27993,7 +28007,7 @@
       "url": "https://github.com/uppybase/uppybase",
       "description": "Open-source uptime monitoring that runs on your own server: checks, alerts and public status pages. In beta.",
       "created_at": "2026-12-02T13:31:41Z",
-      "pushed_at": "2026-12-07T22:39:35Z",
+      "pushed_at": "2026-12-08T20:22:42Z",
       "stars": 7,
       "topics": [
         "alerting",
@@ -28037,7 +28051,7 @@
       "url": "https://github.com/FelipeStipp0/JunoBridge",
       "description": "Juno Bridge: a mod for Juno: New Origins that streams vehicle telemetry over UDP and applies your commands, so your own program can fly the rocket. Windows and macOS.",
       "created_at": "2026-12-07T15:54:24Z",
-      "pushed_at": "2026-12-08T00:15:09Z",
+      "pushed_at": "2026-12-08T17:20:37Z",
       "stars": 2,
       "topics": [
         "juno-new-origins",
@@ -28053,7 +28067,7 @@
       "url": "https://github.com/kittors/agy-keel",
       "description": "Featherweight single-process microkernel plugin for Antigravity 2.0: 4-level session process manager, memory & FD leak guard, live session spotlight, and incremental SQLite telemetry.",
       "created_at": "2026-12-04T02:38:29Z",
-      "pushed_at": "2026-12-07T18:00:01Z",
+      "pushed_at": "2026-12-08T15:34:11Z",
       "stars": 2,
       "topics": [
         "antigravity",
@@ -28094,7 +28108,7 @@
       "description": "ETOL · Sim racing telemetry on Linux: game detection, SimHub/CrewChief setup with Proton/Bottles, HF8, CSL DD, support and one-click launch.",
       "created_at": "2026-10-31T22:33:37Z",
       "pushed_at": "2026-12-06T10:59:54Z",
-      "stars": 2,
+      "stars": 4,
       "topics": [
         "appimage",
         "assetto-corsa",
@@ -28133,6 +28147,397 @@
         "dsp",
         "embedded",
         "neurotech",
+        "telemetry"
+      ]
+    },
+    "roanbrasil/sinew": {
+      "name": "sinew",
+      "full_name": "roanbrasil/sinew",
+      "url": "https://github.com/roanbrasil/sinew",
+      "description": "LLM chains, agent graphs and tracing in Rust — LangChain, LangGraph and LangSmith as one typed async workspace",
+      "created_at": "2026-11-15T15:42:36Z",
+      "pushed_at": "2026-12-08T23:10:29Z",
+      "stars": 3,
+      "topics": [
+        "agents",
+        "langchain",
+        "langgraph",
+        "llm",
+        "mcp",
+        "observability",
+        "rust"
+      ]
+    },
+    "a-h-i/autark8s": {
+      "name": "autark8s",
+      "full_name": "a-h-i/autark8s",
+      "url": "https://github.com/a-h-i/autark8s",
+      "description": "GitOps for Kubernetes on your own bare-metal servers: Talos VMs on libvirt hosts, built with Ansible and OpenTofu, run by Flux. Cloud independence you can maintain.",
+      "created_at": "2026-11-29T13:07:09Z",
+      "pushed_at": "2026-12-09T00:06:17Z",
+      "stars": 3,
+      "topics": [
+        "ansible",
+        "bare-metal",
+        "cilium",
+        "devops",
+        "fluxcd",
+        "gitops",
+        "grafana",
+        "hetzner",
+        "homelab",
+        "infrastructure-as-code",
+        "k8s",
+        "kubernetes",
+        "kvm",
+        "libvirt",
+        "observability",
+        "opentofu",
+        "platform-engineering",
+        "self-hosted",
+        "talos",
+        "talos-linux"
+      ]
+    },
+    "nicknaso/heimdall": {
+      "name": "heimdall",
+      "full_name": "NickNaso/heimdall",
+      "url": "https://github.com/NickNaso/heimdall",
+      "description": "An AI-assisted observer for the Linux kernel.",
+      "created_at": "2026-12-08T09:01:32Z",
+      "pushed_at": "2026-12-08T19:28:00Z",
+      "stars": 2,
+      "topics": [
+        "ai",
+        "cybersecurity",
+        "ebpf",
+        "go",
+        "linux",
+        "linux-kernel",
+        "llm",
+        "observability"
+      ]
+    },
+    "somama12/hostlight": {
+      "name": "hostlight",
+      "full_name": "Somama12/hostlight",
+      "url": "https://github.com/Somama12/hostlight",
+      "description": "Self-hosted, open-source observability for small teams: metrics, logs and alerts in minutes, built on OpenTelemetry.",
+      "created_at": "2026-12-05T04:20:04Z",
+      "pushed_at": "2026-12-08T17:20:46Z",
+      "stars": 2,
+      "topics": [
+        "apm",
+        "clickhouse",
+        "datadog-alternative",
+        "dotnet",
+        "logs",
+        "metrics",
+        "monitoring",
+        "observability",
+        "opentelemetry",
+        "self-hosted",
+        "tracing"
+      ]
+    },
+    "linq-team/specter": {
+      "name": "specter",
+      "full_name": "linq-team/specter",
+      "url": "https://github.com/linq-team/specter",
+      "description": "Live map of HTTP traffic arcs from clients through Cloudflare edge locations to your origin, for wall displays and dashboards.",
+      "created_at": "2026-12-07T00:47:21Z",
+      "pushed_at": "2026-12-08T17:09:01Z",
+      "stars": 2,
+      "topics": [
+        "cloudflare",
+        "dashboard",
+        "go",
+        "helm",
+        "kiosk",
+        "kubernetes",
+        "logpush",
+        "maplibre",
+        "observability",
+        "traffic-map"
+      ]
+    },
+    "vikasshah8218/universal-service-manager": {
+      "name": "Universal-Service-Manager",
+      "full_name": "VikasShah8218/Universal-Service-Manager",
+      "url": "https://github.com/VikasShah8218/Universal-Service-Manager",
+      "description": "One control plane to deploy, run and monitor every service on every server you own, from Docker images to plain project folders, on Windows and Linux. Self-hosted.",
+      "created_at": "2026-11-05T09:08:22Z",
+      "pushed_at": "2026-12-08T18:10:29Z",
+      "stars": 3,
+      "topics": [
+        "agent",
+        "deployment-automation",
+        "docker",
+        "monitoring",
+        "monitoring-tool",
+        "observability",
+        "self-hosted",
+        "systemd",
+        "windows-services"
+      ]
+    },
+    "ishandutta2007/awesome-system-platform-health-monitoring": {
+      "name": "Awesome-System-Platform-Health-Monitoring",
+      "full_name": "ishandutta2007/Awesome-System-Platform-Health-Monitoring",
+      "url": "https://github.com/ishandutta2007/Awesome-System-Platform-Health-Monitoring",
+      "description": "Top System Platform Health Monitoring (Opensource) Star if you like it!",
+      "created_at": "2026-12-07T05:15:54Z",
+      "pushed_at": "2026-12-08T11:21:25Z",
+      "stars": 2,
+      "topics": [
+        "awesome-list",
+        "curated-list",
+        "observability",
+        "system-monitoring",
+        "uptime-monitoring"
+      ]
+    },
+    "tokamakhq/tokamak": {
+      "name": "tokamak",
+      "full_name": "tokamakhq/tokamak",
+      "url": "https://github.com/tokamakhq/tokamak",
+      "description": "AI API router with the token economics built in: one metered endpoint in front of every model provider. Self-hosted gateway with RBAC, budgets, billing, guardrails and data capture.",
+      "created_at": "2026-11-29T07:57:57Z",
+      "pushed_at": "2026-12-08T10:54:03Z",
+      "stars": 2,
+      "topics": [
+        "ai-gateway",
+        "anthropic",
+        "api-gateway",
+        "golang",
+        "llm-router",
+        "observability",
+        "openai-compatible",
+        "react",
+        "rust",
+        "self-hosted"
+      ]
+    },
+    "jul6art/apiprofiler": {
+      "name": "apiprofiler",
+      "full_name": "jul6art/apiprofiler",
+      "url": "https://github.com/jul6art/apiprofiler",
+      "description": "A per-request profiler for JavaScript backends, with a toolbar, a web UI and an MCP server. Work in progress.",
+      "created_at": "2026-12-08T11:44:12Z",
+      "pushed_at": "2026-12-08T23:47:00Z",
+      "stars": 2,
+      "topics": [
+        "debug-toolbar",
+        "express",
+        "fastify",
+        "hono",
+        "mcp",
+        "nestjs",
+        "nodejs",
+        "opentelemetry",
+        "profiler"
+      ]
+    },
+    "aijacob/agentpulse": {
+      "name": "agentpulse",
+      "full_name": "aijacob/agentpulse",
+      "url": "https://github.com/aijacob/agentpulse",
+      "description": "Open-source, self-hosted observability for AI agents and LLM apps. Trace agent runs, LLM and tool calls, tokens and costs; group errors; get alerts. TypeScript and Python SDKs, OpenTelemetry, LangChain and LangGraph.",
+      "created_at": "2026-12-08T07:10:51Z",
+      "pushed_at": "2026-12-08T07:19:27Z",
+      "stars": 2,
+      "topics": [
+        "agent-monitoring",
+        "ai-agents",
+        "ai-observability",
+        "anthropic",
+        "debugging",
+        "developer-tools",
+        "langchain",
+        "langgraph",
+        "llm",
+        "llm-monitoring",
+        "llm-observability",
+        "llmops",
+        "observability",
+        "open-source",
+        "openai",
+        "opentelemetry",
+        "python",
+        "self-hosted",
+        "tracing",
+        "typescript"
+      ]
+    },
+    "himanshu5trpth/log-and-disorder": {
+      "name": "log-and-disorder",
+      "full_name": "himanshu5trpth/log-and-disorder",
+      "url": "https://github.com/himanshu5trpth/log-and-disorder",
+      "description": "Correlate interleaved JSONL, OpenTelemetry records, syslog/uvicorn/nginx logs, and Python tracebacks without mixing requests, flag timezone uncertainty, scrub secrets locally, and rank root causes ahead of 502 cascades.",
+      "created_at": "2026-12-08T07:03:38Z",
+      "pushed_at": "2026-12-08T07:03:45Z",
+      "stars": 3,
+      "topics": [
+        "ai-agent-skill",
+        "antigravity-plugin",
+        "claude-plugin",
+        "codex-skill",
+        "incident-response",
+        "log-analysis",
+        "opentelemetry",
+        "pii-redaction",
+        "python-cli",
+        "root-cause-analysis"
+      ]
+    },
+    "zuhalsicim/release-gate": {
+      "name": "release-gate",
+      "full_name": "zuhalsicim/release-gate",
+      "url": "https://github.com/zuhalsicim/release-gate",
+      "description": "Statistical CI release gate for paired LLM benchmarks: ship, hold, or cannot tell with exact sign test & Tango intervals",
+      "created_at": "2026-11-25T10:43:32Z",
+      "pushed_at": "2026-12-08T18:19:18Z",
+      "stars": 2,
+      "topics": [
+        "docker",
+        "evaluation",
+        "fastapi",
+        "llm-evaluation",
+        "mlops",
+        "model-deployment",
+        "prometheus",
+        "python",
+        "quantization",
+        "react",
+        "release-engineering",
+        "release-management",
+        "statistics",
+        "typescript"
+      ]
+    },
+    "sumant1122/nanopulse": {
+      "name": "nanopulse",
+      "full_name": "sumant1122/nanopulse",
+      "url": "https://github.com/sumant1122/nanopulse",
+      "description": "Unified Node & Container Telemetry Agent in Rust (~3.2MB RAM, 1-RTT X25519 + ChaCha20-Poly1305)",
+      "created_at": "2026-12-08T06:31:28Z",
+      "pushed_at": "2026-12-08T14:39:37Z",
+      "stars": 2,
+      "topics": [
+        "cgroups",
+        "chacha20-poly1305",
+        "cli",
+        "containers",
+        "devops",
+        "monitoring",
+        "prometheus",
+        "rust",
+        "telemetry"
+      ]
+    },
+    "okami111/zimablade-homelab-status-screen": {
+      "name": "ZimaBlade-homelab-status-screen",
+      "full_name": "Okami111/ZimaBlade-homelab-status-screen",
+      "url": "https://github.com/Okami111/ZimaBlade-homelab-status-screen",
+      "description": "Turn a ZimaBoard SE (ZimaBlade) into an always on monitor and status screen for your ZimaOS homelab, with Prometheus, Grafana, Uptime Kuma, and Discord and phone alerts.",
+      "created_at": "2026-12-05T20:24:06Z",
+      "pushed_at": "2026-12-06T04:55:18Z",
+      "stars": 2,
+      "topics": [
+        "cadvisor",
+        "docker-compose",
+        "grafana",
+        "homelab",
+        "homelab-monitoring",
+        "kiosk",
+        "monitoring",
+        "nfty",
+        "node-exporter",
+        "opnsense",
+        "prometheus",
+        "selh-hosted",
+        "status-dashboard",
+        "uptime-kuma",
+        "zimablade",
+        "zimaboard",
+        "zimaboard-se",
+        "zimaos"
+      ]
+    },
+    "acfufu/zcode-prism": {
+      "name": "zcode-prism",
+      "full_name": "Acfufu/zcode-prism",
+      "url": "https://github.com/Acfufu/zcode-prism",
+      "description": "Clean-room enhancement suite for ZCode Desktop (macOS / Linux / Windows): dual-scope optical themes, read-only quota & cache telemetry, WebGL2 1M context vial, /compact diagnostics, Omni file workbench, and bilingual thought subtitles — built on CDP with zero npm deps & zero disk patching.",
+      "created_at": "2026-11-24T21:14:58Z",
+      "pushed_at": "2026-12-08T23:39:27Z",
+      "stars": 5,
+      "topics": [
+        "apple-silicon",
+        "cdp",
+        "chinese",
+        "chrome-devtools-protocol",
+        "context-window",
+        "electron",
+        "file-viewer",
+        "linux",
+        "macos",
+        "nodejs",
+        "quota-monitor",
+        "telemetry",
+        "theme-engine",
+        "webgl2",
+        "windows",
+        "workbench",
+        "zcode",
+        "zcode-plugin",
+        "zero-dependencies"
+      ]
+    },
+    "pellenybe/pq-edge-bridge": {
+      "name": "pq-edge-bridge",
+      "full_name": "PelleNybe/pq-edge-bridge",
+      "url": "https://github.com/PelleNybe/pq-edge-bridge",
+      "description": "🔐 Post-Quantum Cryptography (PQC) telemetry bridge for Edge, IoT & Robotics. Drop-in MQTT & ROS 2/DDS sidecar with ML-KEM-768, ML-DSA-65, AES-256-GCM & offline SQLite store-and-forward.",
+      "created_at": "2026-11-23T12:13:22Z",
+      "pushed_at": "2026-12-08T18:42:41Z",
+      "stars": 2,
+      "topics": [
+        "cryptography",
+        "dds",
+        "edge-computing",
+        "iiot",
+        "iot",
+        "liboqs",
+        "ml-dsa",
+        "ml-kem",
+        "mqtt",
+        "nist-pqc",
+        "post-quantum-cryptography",
+        "pqc",
+        "python",
+        "quantum-safe",
+        "robotics",
+        "ros2",
+        "security",
+        "sqlite",
+        "telemetry",
+        "zero-trust"
+      ]
+    },
+    "ultraman-xiaoxin/agy-telemetry-monitor": {
+      "name": "agy-telemetry-monitor",
+      "full_name": "ultraman-xiaoxin/agy-telemetry-monitor",
+      "url": "https://github.com/ultraman-xiaoxin/agy-telemetry-monitor",
+      "description": "Official-compliant local read-only MCP server, telemetry monitor, and Non-TUN proxy assistant for Google Antigravity (AGY).",
+      "created_at": "2026-12-04T13:46:35Z",
+      "pushed_at": "2026-12-08T07:10:59Z",
+      "stars": 2,
+      "topics": [
+        "antigravity",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
         "telemetry"
       ]
     }
