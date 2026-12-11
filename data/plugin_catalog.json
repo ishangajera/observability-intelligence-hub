@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:16:31.485458+00:00",
+  "generated_at": "2026-12-11T06:39:04.637525+00:00",
   "plugins": {
     "startree-pinot-datasource": {
       "name": "StarTree Pinot",
@@ -13,13 +13,13 @@
     },
     "grafana-assistant-app": {
       "name": "Grafana Assistant",
-      "version": "2.1.25",
+      "version": "2.1.26",
       "type": "Application",
       "description": "AI assistant for Grafana that helps teams troubleshoot issues, query telemetry, manage dashboards, and navigate Grafana in Cloud or connected self-managed deployments.",
       "url": "https://grafana.com/grafana/plugins/grafana-assistant-app/",
       "repository": "https://github.com/grafana/grafana-assistant-app",
       "created_at": "2025-05-20T15:22:03.000Z",
-      "updated_at": "2026-12-08T19:15:45.000Z"
+      "updated_at": "2026-12-10T08:42:32.000Z"
     },
     "yesoreyeram-infinity-datasource": {
       "name": "Infinity",
@@ -1623,23 +1623,23 @@
     },
     "grafana-lokiexplore-app": {
       "name": "Grafana Logs Drilldown",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "type": "Application",
       "description": "Visualize log volumes to easily detect anomalies or significant changes over time, without needing to compose LogQL queries.",
       "url": "https://grafana.com/grafana/plugins/grafana-lokiexplore-app/",
       "repository": "https://github.com/grafana/logs-drilldown",
       "created_at": "2024-04-02T12:08:58.000Z",
-      "updated_at": "2026-12-08T16:23:49.000Z"
+      "updated_at": "2026-12-10T16:19:42.000Z"
     },
     "grafana-metricsdrilldown-app": {
       "name": "Grafana Metrics Drilldown",
-      "version": "3.2.0",
+      "version": "3.3.0",
       "type": "Application",
       "description": "Quickly find related metrics with a few clicks, without needing to write PromQL queries to retrieve metrics.",
       "url": "https://grafana.com/grafana/plugins/grafana-metricsdrilldown-app/",
       "repository": "https://github.com/grafana/metrics-drilldown",
       "created_at": "2025-02-20T10:51:44.000Z",
-      "updated_at": "2026-11-12T21:58:27.000Z"
+      "updated_at": "2026-12-10T22:44:28.000Z"
     },
     "grafana-pyroscope-app": {
       "name": "Grafana Profiles Drilldown",
@@ -2503,7 +2503,7 @@
     },
     "grafana-opensearch-datasource": {
       "name": "OpenSearch",
-      "version": "2.34.8",
+      "version": "2.34.9",
       "type": "Data Source",
       "description": "Query OpenSearch to visualize logs or metrics.",
       "url": "https://grafana.com/grafana/plugins/grafana-opensearch-datasource/",
@@ -3833,13 +3833,13 @@
     },
     "alexanderzobnin-zabbix-app": {
       "name": "Zabbix",
-      "version": "6.12.0",
+      "version": "6.13.0",
       "type": "Application",
       "description": "Zabbix plugin for Grafana",
       "url": "https://grafana.com/grafana/plugins/alexanderzobnin-zabbix-app/",
       "repository": "https://github.com/grafana/grafana-zabbix",
       "created_at": "2016-04-06T20:23:41.000Z",
-      "updated_at": "2026-11-23T12:56:17.000Z"
+      "updated_at": "2026-12-10T14:07:15.000Z"
     },
     "grafana-zendesk-datasource": {
       "name": "Zendesk",
