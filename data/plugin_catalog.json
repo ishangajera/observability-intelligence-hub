@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:39:04.637525+00:00",
+  "generated_at": "2026-12-12T06:35:55.198389+00:00",
   "plugins": {
     "startree-pinot-datasource": {
       "name": "StarTree Pinot",
@@ -13,13 +13,13 @@
     },
     "grafana-assistant-app": {
       "name": "Grafana Assistant",
-      "version": "2.1.26",
+      "version": "2.1.27",
       "type": "Application",
       "description": "AI assistant for Grafana that helps teams troubleshoot issues, query telemetry, manage dashboards, and navigate Grafana in Cloud or connected self-managed deployments.",
       "url": "https://grafana.com/grafana/plugins/grafana-assistant-app/",
       "repository": "https://github.com/grafana/grafana-assistant-app",
       "created_at": "2025-05-20T15:22:03.000Z",
-      "updated_at": "2026-12-10T08:42:32.000Z"
+      "updated_at": "2026-12-11T11:55:38.000Z"
     },
     "yesoreyeram-infinity-datasource": {
       "name": "Infinity",
@@ -893,13 +893,13 @@
     },
     "crestdata-citrixcloud-datasource": {
       "name": "Citrix Cloud",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "type": "Data Source",
       "description": "Query Citrix Cloud platform data — system logs, administrators, Cloud Connectors, licensing, notifications, and resource locations.",
       "url": "https://grafana.com/grafana/plugins/crestdata-citrixcloud-datasource/",
       "repository": "",
       "created_at": "2026-09-14T11:00:57.000Z",
-      "updated_at": "2026-12-01T12:50:08.000Z"
+      "updated_at": "2026-12-11T18:44:28.000Z"
     },
     "crestdata-citrixdaas-datasource": {
       "name": "Citrix DaaS",
@@ -1183,13 +1183,13 @@
     },
     "digitalrcs-timeoverlay-panel": {
       "name": "DigitalRCS-TimeOverlay-Panel",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "type": "Panel",
       "description": "Interactive time-series panel with printable duration selections and movable notes.",
       "url": "https://grafana.com/grafana/plugins/digitalrcs-timeoverlay-panel/",
       "repository": "https://github.com/digitalrcs/DigitalRCS-TimeOverlay-Panel",
       "created_at": "2026-09-18T13:55:05.000Z",
-      "updated_at": "2026-10-15T14:08:05.000Z"
+      "updated_at": "2026-12-11T17:44:41.000Z"
     },
     "doitintl-doitcloudintelligence-datasource": {
       "name": "DoiT Cloud Intelligence",
@@ -1583,33 +1583,33 @@
     },
     "grafana-enterprise-logs-app": {
       "name": "Grafana Enterprise Logs",
-      "version": "7.1.0",
+      "version": "7.1.1",
       "type": "Application",
       "description": "Manage Grafana Enterprise Logs (GEL) - a commercial offering for highly-scalable, simple and reliable logs clusters based on Loki (OSS).",
       "url": "https://grafana.com/grafana/plugins/grafana-enterprise-logs-app/",
       "repository": "https://github.com/grafana/gex-plugins/",
       "created_at": "2021-02-17T14:15:16.000Z",
-      "updated_at": "2026-10-26T18:47:49.000Z"
+      "updated_at": "2026-12-11T20:52:49.000Z"
     },
     "grafana-metrics-enterprise-app": {
       "name": "Grafana Enterprise Metrics",
-      "version": "7.1.0",
+      "version": "7.1.1",
       "type": "Application",
       "description": "Manage Grafana Enterprise Metrics (GEM) - a commercial offering for highly-scalable, simple and reliable traces clusters based on Mimir (OSS).",
       "url": "https://grafana.com/grafana/plugins/grafana-metrics-enterprise-app/",
       "repository": "https://github.com/grafana/gex-plugins/",
       "created_at": "2020-09-21T20:30:41.000Z",
-      "updated_at": "2026-10-26T18:47:42.000Z"
+      "updated_at": "2026-12-11T20:52:45.000Z"
     },
     "grafana-enterprise-traces-app": {
       "name": "Grafana Enterprise Traces",
-      "version": "7.1.0",
+      "version": "7.1.1",
       "type": "Application",
       "description": "Manage Grafana Enterprise Traces (GET) - a commercial offering for highly-scalable, simple and reliable traces clusters based on Tempo (OSS).",
       "url": "https://grafana.com/grafana/plugins/grafana-enterprise-traces-app/",
       "repository": "https://github.com/grafana/gex-plugins/",
       "created_at": "2021-11-09T14:53:07.000Z",
-      "updated_at": "2026-10-26T18:47:55.000Z"
+      "updated_at": "2026-12-11T20:52:56.000Z"
     },
     "digitalrcs-intelligencegateway-panel": {
       "name": "Grafana Intelligence Gateway",
@@ -1643,13 +1643,13 @@
     },
     "grafana-pyroscope-app": {
       "name": "Grafana Profiles Drilldown",
-      "version": "3.2.1",
+      "version": "3.2.2",
       "type": "Application",
       "description": "View and analyze high-level service performance, identify problem processes for optimization, and diagnose issues to determine root causes.",
       "url": "https://grafana.com/grafana/plugins/grafana-pyroscope-app/",
       "repository": "https://github.com/grafana/profiles-drilldown",
       "created_at": "2024-06-21T21:49:00.000Z",
-      "updated_at": "2026-12-08T06:24:21.000Z"
+      "updated_at": "2026-12-11T07:57:23.000Z"
     },
     "grafana-pyroscope-datasource": {
       "name": "Grafana Pyroscope",
@@ -2023,13 +2023,13 @@
     },
     "keneth80-kchart-panel": {
       "name": "KChart Panel",
-      "version": "1.0.9",
+      "version": "1.1.2",
       "type": "Panel",
       "description": "Hybrid SVG, Canvas, and WebGL time-series panel powered by KChart.",
       "url": "https://grafana.com/grafana/plugins/keneth80-kchart-panel/",
       "repository": "https://github.com/keneth80/k-chart-grafana-panel",
       "created_at": "2026-09-23T09:06:20.000Z",
-      "updated_at": "2026-12-01T11:59:55.000Z"
+      "updated_at": "2026-12-11T17:01:12.000Z"
     },
     "aquaqanalytics-kdbbackend-datasource": {
       "name": "kdb+",
@@ -2153,13 +2153,13 @@
     },
     "vaduga-mapgl-panel": {
       "name": "Mapgl",
-      "version": "2.13.3",
+      "version": "2.13.5",
       "type": "Panel",
       "description": "Node Graph and Network Geomap",
       "url": "https://grafana.com/grafana/plugins/vaduga-mapgl-panel/",
       "repository": "https://github.com/vaduga/mapgl",
       "created_at": "2023-03-15T16:26:25.000Z",
-      "updated_at": "2026-12-01T13:18:38.000Z"
+      "updated_at": "2026-12-11T15:53:02.000Z"
     },
     "flaminggoat-maptrack3d-panel": {
       "name": "MapTrack3D",
@@ -2343,13 +2343,13 @@
     },
     "netboxlabs-netbox-datasource": {
       "name": "NetBox Labs",
-      "version": "1.0.3",
+      "version": "1.1.1",
       "type": "Data Source",
       "description": "Enrich your observability data with infrastructure context from NetBox — devices, interfaces, IPs, sites, tenants and topology — as joinable tables, template variables, annotations and deep links.",
       "url": "https://grafana.com/grafana/plugins/netboxlabs-netbox-datasource/",
       "repository": "",
       "created_at": "2026-09-30T17:53:03.000Z",
-      "updated_at": "2026-10-08T07:28:42.000Z"
+      "updated_at": "2026-12-11T11:19:22.000Z"
     },
     "netdatacloud-netdata-datasource": {
       "name": "netdata",
@@ -2383,13 +2383,13 @@
     },
     "tamirsuliman-weathermap-panel": {
       "name": "Network Weathermap NG",
-      "version": "1.6.24",
+      "version": "1.7.0",
       "type": "Panel",
-      "description": "Next-generation, actively maintained network weathermap by Tamir Suliman. A continuation and fork of the deprecated Network Weathermap plugin, updated for modern Grafana.",
+      "description": "Next-generation, actively maintained network weathermap by Tamir Suliman, for Grafana 11 and later.",
       "url": "https://grafana.com/grafana/plugins/tamirsuliman-weathermap-panel/",
       "repository": "https://github.com/allamiro/grafana-network-weathermap-ng",
       "created_at": "2026-07-03T12:19:52.000Z",
-      "updated_at": "2026-11-20T10:28:45.000Z"
+      "updated_at": "2026-12-11T15:52:43.000Z"
     },
     "radensolutions-netxms-datasource": {
       "name": "NetXMS",
@@ -2433,13 +2433,13 @@
     },
     "integrationplumbers-nutanix-datasource": {
       "name": "Nutanix",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "type": "Data Source",
       "description": "Health, capacity and performance of Nutanix clusters, hosts, VMs and storage containers from Prism Central",
       "url": "https://grafana.com/grafana/plugins/integrationplumbers-nutanix-datasource/",
       "repository": "",
       "created_at": "2026-10-15T10:01:58.000Z",
-      "updated_at": "2026-10-16T08:34:32.000Z"
+      "updated_at": "2026-12-11T11:10:53.000Z"
     },
     "integrationplumbers-nvidiadcgm-app": {
       "name": "NVIDIA DCGM",
@@ -2943,13 +2943,13 @@
     },
     "kentrow-rackelevation-panel": {
       "name": "Rack elevation",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "type": "Panel",
       "description": "Front and rear view of server racks, U by U, placed from your inventory data and coloured by device state or metric.",
       "url": "https://grafana.com/grafana/plugins/kentrow-rackelevation-panel/",
       "repository": "https://github.com/Kentrow/grafana-rackelevation-panel",
       "created_at": "2026-11-04T15:00:05.000Z",
-      "updated_at": "2026-12-01T11:52:13.000Z"
+      "updated_at": "2026-12-11T15:51:58.000Z"
     },
     "teuwsenservices-radio-panel": {
       "name": "Radio Panel",
@@ -3383,13 +3383,13 @@
     },
     "frser-sqlite-datasource": {
       "name": "SQLite",
-      "version": "4.0.10",
+      "version": "4.1.3",
       "type": "Data Source",
       "description": "SQLite as a (Backend) Datasource",
       "url": "https://grafana.com/grafana/plugins/frser-sqlite-datasource/",
       "repository": "https://github.com/fr-ser/grafana-sqlite-datasource",
       "created_at": "2020-11-20T14:52:28.000Z",
-      "updated_at": "2026-12-01T12:15:37.000Z"
+      "updated_at": "2026-12-11T15:51:38.000Z"
     },
     "grafana-odbc-datasource": {
       "name": "Sqlyze Datasource",
@@ -3573,13 +3573,13 @@
     },
     "dmkskd-tracehouse-app": {
       "name": "TraceHouse",
-      "version": "0.23.0",
+      "version": "0.23.2",
       "type": "Application",
       "description": "Comprehensive ClickHouse monitoring with 3D visualizations, merge tracking, query analysis, and time travel",
       "url": "https://grafana.com/grafana/plugins/dmkskd-tracehouse-app/",
       "repository": "https://github.com/dmkskd/tracehouse",
       "created_at": "2026-07-14T13:13:43.000Z",
-      "updated_at": "2026-12-01T12:19:50.000Z"
+      "updated_at": "2026-12-11T15:43:55.000Z"
     },
     "pr0ps-trackmap-panel": {
       "name": "TrackMap",
@@ -3633,13 +3633,13 @@
     },
     "trino-datasource": {
       "name": "Trino",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "type": "Data Source",
       "description": "The Trino datasource allows to query and visualize Trino data from within Grafana.",
       "url": "https://grafana.com/grafana/plugins/trino-datasource/",
       "repository": "https://github.com/trinodb/grafana-trino",
       "created_at": "2023-02-22T16:08:10.000Z",
-      "updated_at": "2026-12-01T12:29:18.000Z"
+      "updated_at": "2026-12-11T11:37:05.000Z"
     },
     "factry-untimely-panel": {
       "name": "Untimely",
@@ -3673,13 +3673,13 @@
     },
     "victoriametrics-logs-datasource": {
       "name": "VictoriaLogs",
-      "version": "0.34.0",
+      "version": "0.36.1",
       "type": "Data Source",
       "description": "VictoriaLogs datasource plugin for Grafana",
       "url": "https://grafana.com/grafana/plugins/victoriametrics-logs-datasource/",
       "repository": "https://github.com/VictoriaMetrics/victorialogs-datasource",
       "created_at": "2025-01-23T15:49:38.000Z",
-      "updated_at": "2026-11-10T12:46:38.000Z"
+      "updated_at": "2026-12-11T18:48:34.000Z"
     },
     "victoriametrics-metrics-datasource": {
       "name": "VictoriaMetrics",
@@ -3763,13 +3763,13 @@
     },
     "kentrow-wificoverage-panel": {
       "name": "Wi-Fi coverage",
-      "version": "0.1.3",
+      "version": "0.2.0",
       "type": "Panel",
       "description": "Predicted Wi-Fi coverage of each access point on a floor plan, band by band, with wall losses.",
       "url": "https://grafana.com/grafana/plugins/kentrow-wificoverage-panel/",
       "repository": "https://github.com/Kentrow/grafana-wificoverage-panel",
       "created_at": "2026-11-04T13:20:16.000Z",
-      "updated_at": "2026-12-01T11:49:19.000Z"
+      "updated_at": "2026-12-11T15:52:21.000Z"
     },
     "retrodaredevil-wildgraphql-datasource": {
       "name": "Wild GraphQL Data Source",
