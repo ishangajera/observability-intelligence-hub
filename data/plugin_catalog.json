@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:52:19.606352+00:00",
+  "generated_at": "2026-12-16T06:37:44.058367+00:00",
   "plugins": {
     "startree-pinot-datasource": {
       "name": "StarTree Pinot",
@@ -1583,33 +1583,33 @@
     },
     "grafana-enterprise-logs-app": {
       "name": "Grafana Enterprise Logs",
-      "version": "7.1.1",
+      "version": "7.1.2",
       "type": "Application",
       "description": "Manage Grafana Enterprise Logs (GEL) - a commercial offering for highly-scalable, simple and reliable logs clusters based on Loki (OSS).",
       "url": "https://grafana.com/grafana/plugins/grafana-enterprise-logs-app/",
       "repository": "https://github.com/grafana/gex-plugins/",
       "created_at": "2021-02-17T14:15:16.000Z",
-      "updated_at": "2026-12-11T20:52:49.000Z"
+      "updated_at": "2026-12-16T02:53:28.000Z"
     },
     "grafana-metrics-enterprise-app": {
       "name": "Grafana Enterprise Metrics",
-      "version": "7.1.1",
+      "version": "7.1.2",
       "type": "Application",
       "description": "Manage Grafana Enterprise Metrics (GEM) - a commercial offering for highly-scalable, simple and reliable traces clusters based on Mimir (OSS).",
       "url": "https://grafana.com/grafana/plugins/grafana-metrics-enterprise-app/",
       "repository": "https://github.com/grafana/gex-plugins/",
       "created_at": "2020-09-21T20:30:41.000Z",
-      "updated_at": "2026-12-11T20:52:45.000Z"
+      "updated_at": "2026-12-16T02:53:23.000Z"
     },
     "grafana-enterprise-traces-app": {
       "name": "Grafana Enterprise Traces",
-      "version": "7.1.1",
+      "version": "7.1.2",
       "type": "Application",
       "description": "Manage Grafana Enterprise Traces (GET) - a commercial offering for highly-scalable, simple and reliable traces clusters based on Tempo (OSS).",
       "url": "https://grafana.com/grafana/plugins/grafana-enterprise-traces-app/",
       "repository": "https://github.com/grafana/gex-plugins/",
       "created_at": "2021-11-09T14:53:07.000Z",
-      "updated_at": "2026-12-11T20:52:56.000Z"
+      "updated_at": "2026-12-16T02:53:35.000Z"
     },
     "digitalrcs-intelligencegateway-panel": {
       "name": "Grafana Intelligence Gateway",
@@ -1633,13 +1633,13 @@
     },
     "grafana-metricsdrilldown-app": {
       "name": "Grafana Metrics Drilldown",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "type": "Application",
       "description": "Quickly find related metrics with a few clicks, without needing to write PromQL queries to retrieve metrics.",
       "url": "https://grafana.com/grafana/plugins/grafana-metricsdrilldown-app/",
       "repository": "https://github.com/grafana/metrics-drilldown",
       "created_at": "2025-02-20T10:51:44.000Z",
-      "updated_at": "2026-12-10T22:44:28.000Z"
+      "updated_at": "2026-12-15T20:54:05.000Z"
     },
     "grafana-pyroscope-app": {
       "name": "Grafana Profiles Drilldown",
@@ -2093,13 +2093,13 @@
     },
     "grafana-llm-app": {
       "name": "LLM",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "type": "Application",
       "description": "Plugin to easily allow LLM based extensions to grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-llm-app/",
       "repository": "https://github.com/grafana/grafana-llm-app",
       "created_at": "2023-09-05T12:04:49.000Z",
-      "updated_at": "2026-10-19T14:44:53.000Z"
+      "updated_at": "2026-12-15T12:13:57.000Z"
     },
     "grafana-logicmonitor-datasource": {
       "name": "LogicMonitor Devices",
