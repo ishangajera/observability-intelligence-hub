@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:48:33.957274+00:00",
+  "generated_at": "2026-12-17T18:29:04.001345+00:00",
   "plugins": {
     "startree-pinot-datasource": {
       "name": "StarTree Pinot",
@@ -13,13 +13,13 @@
     },
     "grafana-assistant-app": {
       "name": "Grafana Assistant",
-      "version": "2.2.3",
+      "version": "2.2.4",
       "type": "Application",
       "description": "AI assistant for Grafana that helps teams troubleshoot issues, query telemetry, manage dashboards, and navigate Grafana in Cloud or connected self-managed deployments.",
       "url": "https://grafana.com/grafana/plugins/grafana-assistant-app/",
       "repository": "https://github.com/grafana/grafana-assistant-app",
       "created_at": "2025-05-20T15:22:03.000Z",
-      "updated_at": "2026-12-16T17:28:52.000Z"
+      "updated_at": "2026-12-17T09:13:18.000Z"
     },
     "yesoreyeram-infinity-datasource": {
       "name": "Infinity",
@@ -613,7 +613,7 @@
     },
     "grafana-azure-monitor-datasource": {
       "name": "Azure Monitor",
-      "version": "13.1.1",
+      "version": "13.2.0",
       "type": "Data Source",
       "description": "Data source for Microsoft Azure Monitor & Application Insights",
       "url": "https://grafana.com/grafana/plugins/grafana-azure-monitor-datasource/",
@@ -1139,7 +1139,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-datadog-datasource/",
       "repository": "https://github.com/grafana/plugins-private",
       "created_at": "2017-04-11T21:18:38.000Z",
-      "updated_at": "2026-11-19T17:31:36.000Z"
+      "updated_at": "2026-12-17T13:20:41.000Z"
     },
     "sentinelone-dataset-datasource": {
       "name": "Dataset",
@@ -1273,13 +1273,13 @@
     },
     "elasticsearch": {
       "name": "Elasticsearch",
-      "version": "12.9.7",
+      "version": "12.10.0",
       "type": "Data Source",
       "description": "Open source logging & analytics database",
       "url": "https://grafana.com/grafana/plugins/elasticsearch/",
       "repository": "https://github.com/grafana/grafana-elasticsearch-datasource",
       "created_at": "2016-03-31T13:10:24.000Z",
-      "updated_at": "2026-11-18T21:26:40.000Z"
+      "updated_at": "2026-12-16T23:09:45.000Z"
     },
     "embraceio-metric-app": {
       "name": "Embrace",
@@ -1529,7 +1529,7 @@
       "url": "https://grafana.com/grafana/plugins/stackdriver/",
       "repository": "https://github.com/grafana/grafana-cloudmonitoring-datasource",
       "created_at": "2018-10-10T22:45:43.000Z",
-      "updated_at": "2026-11-11T13:03:34.000Z"
+      "updated_at": "2026-12-17T16:44:31.000Z"
     },
     "googlecloud-trace-datasource": {
       "name": "Google Cloud Trace",
@@ -1923,13 +1923,13 @@
     },
     "grafana-pathfinder-app": {
       "name": "Interactive learning",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "type": "Application",
       "description": "Get help exactly when and where you need it. Interactive learning brings contextual documentation and interactive guides directly into Grafana, so you can learn and build without leaving your workflow.",
       "url": "https://grafana.com/grafana/plugins/grafana-pathfinder-app/",
       "repository": "https://github.com/grafana/grafana-pathfinder-app",
       "created_at": "2025-10-13T11:29:42.000Z",
-      "updated_at": "2026-12-14T18:16:16.000Z"
+      "updated_at": "2026-12-17T17:32:00.000Z"
     },
     "equansdatahub-tree-panel": {
       "name": "Interactive Tree Panel",
@@ -1973,13 +1973,13 @@
     },
     "grafana-jenkins-datasource": {
       "name": "Jenkins",
-      "version": "1.1.3-preview",
+      "version": "1.1.4-preview",
       "type": "Data Source",
       "description": "Jenkins datasource plugin for Grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-jenkins-datasource/",
       "repository": "https://github.com/grafana/jenkins-datasource",
       "created_at": "2025-06-25T17:00:21.000Z",
-      "updated_at": "2026-10-27T22:12:28.000Z"
+      "updated_at": "2026-12-17T13:27:22.000Z"
     },
     "grafana-jira-datasource": {
       "name": "Jira",
@@ -3103,13 +3103,13 @@
     },
     "grafana-sentry-datasource": {
       "name": "Sentry",
-      "version": "2.2.12",
+      "version": "2.2.13",
       "type": "Data Source",
       "description": "Grafana datasource plugin for Sentry",
       "url": "https://grafana.com/grafana/plugins/grafana-sentry-datasource/",
       "repository": "https://github.com/grafana/sentry-datasource",
       "created_at": "2021-11-08T15:37:34.000Z",
-      "updated_at": "2026-11-18T21:03:05.000Z"
+      "updated_at": "2026-12-16T22:37:41.000Z"
     },
     "novatec-sdg-panel": {
       "name": "Service Dependency Graph",
@@ -3249,7 +3249,7 @@
       "url": "https://grafana.com/grafana/plugins/grafana-snowflake-datasource/",
       "repository": "https://github.com/grafana/plugins-private",
       "created_at": "2020-09-25T16:55:24.000Z",
-      "updated_at": "2026-12-02T18:06:13.000Z"
+      "updated_at": "2026-12-17T13:20:31.000Z"
     },
     "lehmannch-flow-panel": {
       "name": "Solar Flow",
