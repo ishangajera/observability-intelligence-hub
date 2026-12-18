@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:29:04.001345+00:00",
+  "generated_at": "2026-12-18T18:10:09.894807+00:00",
   "plugins": {
     "startree-pinot-datasource": {
       "name": "StarTree Pinot",
@@ -13,13 +13,13 @@
     },
     "grafana-assistant-app": {
       "name": "Grafana Assistant",
-      "version": "2.2.4",
+      "version": "2.2.6",
       "type": "Application",
       "description": "AI assistant for Grafana that helps teams troubleshoot issues, query telemetry, manage dashboards, and navigate Grafana in Cloud or connected self-managed deployments.",
       "url": "https://grafana.com/grafana/plugins/grafana-assistant-app/",
       "repository": "https://github.com/grafana/grafana-assistant-app",
       "created_at": "2025-05-20T15:22:03.000Z",
-      "updated_at": "2026-12-17T09:13:18.000Z"
+      "updated_at": "2026-12-18T15:42:46.000Z"
     },
     "yesoreyeram-infinity-datasource": {
       "name": "Infinity",
@@ -693,13 +693,13 @@
     },
     "marcusolsson-static-datasource": {
       "name": "Business Input",
-      "version": "6.1.1",
+      "version": "6.1.2",
       "type": "Data Source",
       "description": "Simulates and manages data with JavaScript and LLM, offering flexible control",
       "url": "https://grafana.com/grafana/plugins/marcusolsson-static-datasource/",
       "repository": "https://github.com/grafana/business-input",
       "created_at": "2020-08-05T13:00:32.000Z",
-      "updated_at": "2026-04-27T09:10:14.000Z"
+      "updated_at": "2026-12-18T13:37:24.000Z"
     },
     "volkovlabs-links-panel": {
       "name": "Business Links",
@@ -923,13 +923,13 @@
     },
     "grafana-clickhouse-datasource": {
       "name": "ClickHouse",
-      "version": "4.25.0",
+      "version": "4.26.0",
       "type": "Data Source",
       "description": "ClickHouse datasource plugin for Grafana",
       "url": "https://grafana.com/grafana/plugins/grafana-clickhouse-datasource/",
       "repository": "https://github.com/grafana/clickhouse-datasource",
       "created_at": "2021-12-09T19:18:13.000Z",
-      "updated_at": "2026-12-02T13:03:04.000Z"
+      "updated_at": "2026-12-18T04:00:30.000Z"
     },
     "grafana-clock-panel": {
       "name": "Clock",
@@ -1523,7 +1523,7 @@
     },
     "stackdriver": {
       "name": "Google Cloud Monitoring",
-      "version": "12.6.7",
+      "version": "12.7.0",
       "type": "Data Source",
       "description": "Data source for Google's monitoring service (formerly named Stackdriver)",
       "url": "https://grafana.com/grafana/plugins/stackdriver/",
