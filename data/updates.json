@@ -1,6 +1,323 @@
 {
-  "generated_at": "2026-12-21T21:43:14.230322+00:00",
+  "generated_at": "2026-12-22T19:57:08.035111+00:00",
   "items": [
+    {
+      "id": "3d143f42980c69a88e5d",
+      "title": "Grafana v13.1.13",
+      "summary": "Download page",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.1.13",
+      "date": "2026-12-22T18:05:42Z",
+      "project": "Grafana",
+      "source": "GitHub · grafana/grafana",
+      "category": "Release",
+      "version": "v13.1.13",
+      "release_notes": "[Download page](https://grafana.com/grafana/download/13.1.13)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-110329\n- Security: Fix CVE-2026-111019\n- Security: Fix CVE-2026-111023\n- Security: Fix CVE-2026-119063\n- Security: Fix CVE-2026-130388\n- Security: Fix CVE-2026-130389\n- Security: Fix CVE-2026-130404\n- Security: Fix CVE-2026-142621",
+      "change_sections": [
+        {
+          "heading": "Security",
+          "items": [
+            "Security: Fix CVE-2026-110329",
+            "Security: Fix CVE-2026-111019",
+            "Security: Fix CVE-2026-111023",
+            "Security: Fix CVE-2026-119063"
+          ]
+        }
+      ],
+      "new_components": []
+    },
+    {
+      "id": "9df071874e350deb05bf",
+      "title": "Bring Your Own Agent: How We Build Goal Agents to Work With Your Agent",
+      "summary": "Goal Agents are building blocks, not a replacement for the agent you already use. Here's how they plug into your existing workflow: watching releases, chatting across tools via MCP, and bringing in your own context for sharper Findings.",
+      "url": "https://www.honeycomb.io/blog/bring-your-own-agent-goal-agents",
+      "date": "2026-12-22T15:46:28+00:00",
+      "project": "Honeycomb",
+      "source": "Honeycomb blog",
+      "category": "Article",
+      "content_type": "blog"
+    },
+    {
+      "id": "1e80bd77cae12d2e9147",
+      "title": "Grafana v13.3.4",
+      "summary": "Download page",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.3.4",
+      "date": "2026-12-22T14:37:02Z",
+      "project": "Grafana",
+      "source": "GitHub · grafana/grafana",
+      "category": "Release",
+      "version": "v13.3.4",
+      "release_notes": "[Download page](https://grafana.com/grafana/download/13.3.4)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-110329\n- Security: Fix CVE-2026-111023\n- Security: Fix CVE-2026-119063\n- Security: Fix CVE-2026-130388\n- Security: Fix CVE-2026-130389\n- Security: Fix CVE-2026-130404\n- Security: Fix CVE-2026-142621\n\n### Bug fixes\n\n- **OpenFeature:** Return 404 for undefined flags on the static OFREP endpoint [#140450](https://github.com/grafana/grafana/pull/140450), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])\n- **Public dashboards:** Fix rendering across organizations [#140564](https://github.com/grafana/grafana/pull/140564), [@macabu](https://github.com/macabu)",
+      "change_sections": [
+        {
+          "heading": "Security",
+          "items": [
+            "Security: Fix CVE-2026-110329",
+            "Security: Fix CVE-2026-111023",
+            "Security: Fix CVE-2026-119063",
+            "Security: Fix CVE-2026-130388"
+          ]
+        },
+        {
+          "heading": "Bug fixes",
+          "items": [
+            "OpenFeature: Return 404 for undefined flags on the static OFREP endpoint 140450, [@grafana-writer[bot]](https://github.com/grafana-writer[bot])",
+            "Public dashboards: Fix rendering across organizations 140564, @macabu"
+          ]
+        }
+      ],
+      "new_components": []
+    },
+    {
+      "id": "96d3cadb9146b7c1159c",
+      "title": "Grafana v13.4.1",
+      "summary": "Download page",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.4.1",
+      "date": "2026-12-22T14:37:00Z",
+      "project": "Grafana",
+      "source": "GitHub · grafana/grafana",
+      "category": "Release",
+      "version": "v13.4.1",
+      "release_notes": "[Download page](https://grafana.com/grafana/download/13.4.1)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-110329\n- Security: Fix CVE-2026-111006\n- Security: Fix CVE-2026-119063\n- Security: Fix CVE-2026-130388\n- Security: Fix CVE-2026-130389\n- Security: Fix CVE-2026-130404\n- Security: Fix CVE-2026-142621\n\n### Features and enhancements\n\n- **Git Sync:** Keep user annotations in files and report the ones it ignores [#140177](https://github.com/grafana/grafana/pull/140177), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])\n- **Provisioning:** Stop requesting branches when the branch can't be changed [#140114](https://github.com/grafana/grafana/pull/140114), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])\n\n### Bug fixes\n\n- **Dashboards:** Fix crash when a constant variable references itself [#140829](https://github.com/grafana/grafana/pull/140829), [@ivanortegaalba](https://github.com/ivanortegaalba)\n- **Dashboards:** Keep row and tab variables working after undoing a layout switch [#140297](https://github.com/grafana/grafana/pull/140297), [@jackeddisciple](https://github.com/jackeddisciple)\n- **Dashboards:** Reject v2 specs on v0 and v1 updates [#140663](https://github.com/grafana/grafana/pull/140663), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])\n- **Public dashboards:** Fix rendering across organizations [#140559](https://github.com/grafana/grafana/pull/140559), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])",
+      "change_sections": [
+        {
+          "heading": "Security",
+          "items": [
+            "Security: Fix CVE-2026-110329",
+            "Security: Fix CVE-2026-111006",
+            "Security: Fix CVE-2026-119063",
+            "Security: Fix CVE-2026-130388"
+          ]
+        },
+        {
+          "heading": "Features and enhancements",
+          "items": [
+            "Git Sync: Keep user annotations in files and report the ones it ignores 140177, [@grafana-writer[bot]](https://github.com/grafana-writer[bot])",
+            "Provisioning: Stop requesting branches when the branch can't be changed 140114, [@grafana-writer[bot]](https://github.com/grafana-writer[bot])"
+          ]
+        },
+        {
+          "heading": "Bug fixes",
+          "items": [
+            "Dashboards: Fix crash when a constant variable references itself 140829, @ivanortegaalba",
+            "Dashboards: Keep row and tab variables working after undoing a layout switch 140297, @jackeddisciple",
+            "Dashboards: Reject v2 specs on v0 and v1 updates 140663, [@grafana-writer[bot]](https://github.com/grafana-writer[bot])",
+            "Public dashboards: Fix rendering across organizations 140559, [@grafana-writer[bot]](https://github.com/grafana-writer[bot])"
+          ]
+        }
+      ],
+      "new_components": []
+    },
+    {
+      "id": "3f99ac29523469d7c835",
+      "title": "Grafana v13.2.9",
+      "summary": "Download page",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.2.9",
+      "date": "2026-12-22T14:36:49Z",
+      "project": "Grafana",
+      "source": "GitHub · grafana/grafana",
+      "category": "Release",
+      "version": "v13.2.9",
+      "release_notes": "[Download page](https://grafana.com/grafana/download/13.2.9)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-110329\n- Security: Fix CVE-2026-111023\n- Security: Fix CVE-2026-119063\n- Security: Fix CVE-2026-130388\n- Security: Fix CVE-2026-130389\n- Security: Fix CVE-2026-130404\n- Security: Fix CVE-2026-142621\n\n### Bug fixes\n\n- **Azure Monitor:** Fix metrics queries skipping the Batch API after picking a metric namespace [#140864](https://github.com/grafana/grafana/pull/140864), [@bossinc](https://github.com/bossinc)\n- **Public dashboards:** Fix rendering across organizations [#140563](https://github.com/grafana/grafana/pull/140563), [@macabu](https://github.com/macabu)",
+      "change_sections": [
+        {
+          "heading": "Security",
+          "items": [
+            "Security: Fix CVE-2026-110329",
+            "Security: Fix CVE-2026-111023",
+            "Security: Fix CVE-2026-119063",
+            "Security: Fix CVE-2026-130388"
+          ]
+        },
+        {
+          "heading": "Bug fixes",
+          "items": [
+            "Azure Monitor: Fix metrics queries skipping the Batch API after picking a metric namespace 140864, @bossinc",
+            "Public dashboards: Fix rendering across organizations 140563, @macabu"
+          ]
+        }
+      ],
+      "new_components": []
+    },
+    {
+      "id": "13b5037fb15c5d89bc42",
+      "title": "Grafana v13.0.16",
+      "summary": "Download page",
+      "url": "https://github.com/grafana/grafana/releases/tag/v13.0.16",
+      "date": "2026-12-22T14:33:15Z",
+      "project": "Grafana",
+      "source": "GitHub · grafana/grafana",
+      "category": "Release",
+      "version": "v13.0.16",
+      "release_notes": "[Download page](https://grafana.com/grafana/download/13.0.16)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-110329\n- Security: Fix CVE-2026-111019\n- Security: Fix CVE-2026-111023\n- Security: Fix CVE-2026-119063\n- Security: Fix CVE-2026-130388\n- Security: Fix CVE-2026-130389\n- Security: Fix CVE-2026-130404\n- Security: Fix CVE-2026-142621",
+      "change_sections": [
+        {
+          "heading": "Security",
+          "items": [
+            "Security: Fix CVE-2026-110329",
+            "Security: Fix CVE-2026-111019",
+            "Security: Fix CVE-2026-111023",
+            "Security: Fix CVE-2026-119063"
+          ]
+        }
+      ],
+      "new_components": []
+    },
+    {
+      "id": "26caecc0749634f62517",
+      "title": "New observability project candidate: vinayak-asnotikar/py-loglens-cli",
+      "summary": "Zero-dependency Python CLI to summarize Nginx, Apache, and JSON-lines logs with latency percentiles Created 2026-12-22T13:15:04Z; 4 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/vinayak-asnotikar/py-loglens-cli",
+      "date": "2026-12-22T13:15:04Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "vinayak-asnotikar/py-loglens-cli",
+      "stars": 4,
+      "topics": [
+        "cli",
+        "logging",
+        "nginx",
+        "observability",
+        "python"
+      ],
+      "discovery_method": "GitHub topic search"
+    },
+    {
+      "id": "2a432754e0f4ece6adfb",
+      "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
+      "summary": "Team tracks to Salt Lake City KubeCon + CloudNativeCon North America 2026 brought the community back to Salt Lake City. It was my first trip to North America, and after a 15-hour flight, I joined my...",
+      "url": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/",
+      "date": "2026-12-22T12:00:00+00:00",
+      "project": "CNCF",
+      "source": "CNCF announcements",
+      "category": "Article",
+      "content_type": "community"
+    },
+    {
+      "id": "be25114c86e961dbe175",
+      "title": "December 22, 2026",
+      "summary": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available ( GA ) with the following updates: Online (blocking) training is enabled by default ( google ml integration.proxy models enable online training configuration parameter is on ). Initial and concurrent ai.if() queries block and wait up to google ml integration.proxy models training wait timeout ( 60 seconds by default) for proxy model training to finish before running locally. Configurable data sampling strategies are available through the google ml integration.proxy models sampling strategy configuration parameter, which supports the auto , random , stratified , and uncertainty values. For more information, see Accelerate queries using optimized AI functions and Database flags for optimized AI functions . Resource Manager Feature Organizations and standalone projects that are older than 90 days must have Essential Contacts configured for at least the Security and Technical notification categories. You can meet this requirement by assigning contacts to the Security and Technical cate",
+      "url": "https://docs.cloud.google.com/release-notes#December_22_2026",
+      "date": "2026-12-22T08:00:00+00:00",
+      "project": "Google Cloud Platform",
+      "source": "Google Cloud Platform release notes",
+      "category": "Release",
+      "content_type": "product-updates"
+    },
+    {
+      "id": "a8a682639abca6d54a3a",
+      "title": "New observability project candidate: wangshihao0726-lang/bmw-cic-sport-data",
+      "summary": "Strictly read-only native BMW CIC live telemetry plugin (E-series & F-series) — Coolant/Oil/RPM/Voltage/Fuel, status-bar slot & splitscreen, zero-brick boot-guard, CarPlay coexistence (MITNC-NC-1.0) Created 2026-12-22T03:35:30Z; 24 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/wangshihao0726-lang/bmw-cic-sport-data",
+      "date": "2026-12-22T03:35:30Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "wangshihao0726-lang/bmw-cic-sport-data",
+      "stars": 24,
+      "topics": [
+        "bmw",
+        "bmw-cic",
+        "e90",
+        "e92",
+        "idrive",
+        "qnx",
+        "sh4",
+        "telemetry"
+      ],
+      "discovery_method": "GitHub topic search"
+    },
+    {
+      "id": "c61071c960ce4a300082",
+      "title": "Collect ECS Managed Instances logs without sidecars using the Datadog Agent",
+      "summary": "Learn how you can use the Datadog Agent to collect container logs from Amazon ECS Managed Instances, and how to correlate logs with metrics and traces by using consistent ECS tags.",
+      "url": "https://www.datadoghq.com/blog/ecs-managed-instances-log-collection/",
+      "date": "2026-12-22T00:00:00+00:00",
+      "project": "Datadog",
+      "source": "Datadog blog",
+      "category": "Article",
+      "content_type": "blog"
+    },
+    {
+      "id": "f4063496787a89156d1a",
+      "title": "When adopting AI, the government should apply lessons from the cloud",
+      "summary": "Agencies should apply cloud-era disciplines to models, prompts and agents now, and shift from “human in the loop” to “human in the lead.”",
+      "url": "https://www.datadoghq.com/blog/government-ai-adoption-cloud-lessons/",
+      "date": "2026-12-22T00:00:00+00:00",
+      "project": "Datadog",
+      "source": "Datadog blog",
+      "category": "Article",
+      "content_type": "blog"
+    },
+    {
+      "id": "7afa3566be7a1fe2f57a",
+      "title": "Elastic Stack 8.19.27 released",
+      "summary": "Version 8.19.27 of the Elastic Stack was released today. We recommend you upgrade to this latest version . We recommend 8.19.27 over the previous versions 8.19.26 For details of the issues that have been fixed and a full list of changes for each product in this version, please refer to the release notes . The 8.19.27 release includes a fix for a known issue which can cause snapshot data written to an Azure repository to be corrupted. These releases contain security fixes. For details, refer to the Elastic Security Advisories at https://discuss.elastic.co/c/announcements/security-announcements/31 .",
+      "url": "https://www.elastic.co/blog/elastic-stack-8-19-27-released",
+      "date": "2026-12-22T00:00:00+00:00",
+      "project": "Elastic",
+      "source": "Elastic blog",
+      "category": "Article",
+      "content_type": "blog"
+    },
+    {
+      "id": "590fd362b84297678d7c",
+      "title": "Elastic Stack 9.5.9 released",
+      "summary": "Version 9.5.9 of the Elastic Stack was released today. We recommend you upgrade to this latest version . We recommend 9.5.9 over the previous versions 9.5.8 For details of the issues that have been fixed and a full list of changes for each product in this version, please refer to the release notes . The 9.5.9 release includes a fix for a known issue which can cause snapshot data written to an Azure repository to be corrupted. These releases contain security fixes. For details, refer to the Elastic Security Advisories at https://discuss.elastic.co/c/announcements/security-announcements/31 .",
+      "url": "https://www.elastic.co/blog/elastic-stack-9-5-9-released",
+      "date": "2026-12-22T00:00:00+00:00",
+      "project": "Elastic",
+      "source": "Elastic blog",
+      "category": "Article",
+      "content_type": "blog"
+    },
+    {
+      "id": "499ef5aa3bca21c8a023",
+      "title": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
+      "summary": "The Cloud Native Computing Foundation is thrilled to congratulate the 2026 Term 3 (September – November) CNCF LFX Mentorship Program mentees who have successfully completed the program! This term saw a fantastic cohort of 58 mentees...",
+      "url": "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3/",
+      "date": "2026-12-21T22:26:26+00:00",
+      "project": "CNCF",
+      "source": "CNCF announcements",
+      "category": "Article",
+      "content_type": "community"
+    },
+    {
+      "id": "54b5d4e03c44c4f06475",
+      "title": "New observability project candidate: Kshitiz1403/parda",
+      "summary": "Detect and redact Indian PII and secrets in OpenTelemetry logs and traces (Aadhaar, PAN, cards, tokens), with checksum validation and field-name context to cut false positives. Created 2026-12-21T19:52:13Z; 4 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/Kshitiz1403/parda",
+      "date": "2026-12-21T19:52:13Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "Kshitiz1403/parda",
+      "stars": 4,
+      "topics": [
+        "aadhaar",
+        "data-masking",
+        "data-privacy",
+        "fintech",
+        "go-library",
+        "golang",
+        "india",
+        "logging",
+        "observability",
+        "opentelemetry",
+        "opentelemetry-collector",
+        "pii",
+        "pii-detection",
+        "privacy",
+        "redaction",
+        "security",
+        "telemetry",
+        "upi"
+      ],
+      "discovery_method": "GitHub topic search"
+    },
     {
       "id": "3ba625743c011d3dcb07",
       "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
@@ -33,38 +350,6 @@
       "source": "Google Cloud Blog",
       "category": "Article",
       "content_type": "blog"
-    },
-    {
-      "id": "a18262ee79fe2f0c9063",
-      "title": "New observability project candidate: Mujtaba2598/Bowline",
-      "summary": "Open-source, single-binary intelligent infrastructure orchestration platform in Go. Schedules and runs real workloads (processes or Docker), keeps them healthy, explains placements, forecasts resource pressure, and automates remediation only via auditable approvals. Created 2026-12-21T16:23:13Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/Mujtaba2598/Bowline",
-      "date": "2026-12-21T16:23:13Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "Mujtaba2598/Bowline",
-      "stars": 2,
-      "topics": [
-        "agent",
-        "automation",
-        "control-plane",
-        "dashboard",
-        "devops",
-        "docker",
-        "go",
-        "golang",
-        "infrastructure",
-        "kubernetes-alternative",
-        "observability",
-        "orchestration",
-        "react",
-        "scheduler",
-        "sqlite",
-        "workload"
-      ],
-      "discovery_method": "GitHub topic search"
     },
     {
       "id": "b3c3db20e1c312267c95",
@@ -100,39 +385,6 @@
       "source": "CNCF announcements",
       "category": "Article",
       "content_type": "community"
-    },
-    {
-      "id": "ddeab194108c3711024d",
-      "title": "New observability project candidate: GitPolyakoff/lite-tracker",
-      "summary": "A lightweight delivery tracker for Euro Truck Simulator 2. One DLL, a self-hosted web dashboard, offline sync and a JSON API Created 2026-12-21T11:09:19Z; 5 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/GitPolyakoff/lite-tracker",
-      "date": "2026-12-21T11:09:19Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "GitPolyakoff/lite-tracker",
-      "stars": 5,
-      "topics": [
-        "cpp",
-        "delivery-tracker",
-        "ets2",
-        "ets2-plugin",
-        "ets2-telemetry",
-        "euro-truck-simulator-2",
-        "haulmp",
-        "mysql",
-        "php",
-        "scs-sdk",
-        "self-hosted",
-        "steam",
-        "telemetry",
-        "truck-simulator",
-        "truckersmp",
-        "trucklinemp",
-        "vtc"
-      ],
-      "discovery_method": "GitHub topic search"
     },
     {
       "id": "a90ac3e7a68947ada9f6",
@@ -206,7 +458,7 @@
     {
       "id": "1c9677df16e873b943d8",
       "title": "December 21, 2026",
-      "summary": "AlloyDB for PostgreSQL Feature Optimized AI functions in AlloyDB for PostgreSQL are generally available ( GA ) with the following updates: Online (blocking) training is enabled by default ( google ml integration.proxy models enable online training configuration parameter is on ). Initial queries block and wait up to google ml integration.proxy models training wait timeout ( 60 seconds by default) for proxy model training to finish before running locally. Configurable data sampling strategies are available through the google ml integration.proxy models sampling strategy configuration parameter, which supports the auto , random , stratified , and uncertainty values. For more information, see Accelerate queries using optimized AI functions and Database flags for optimized AI functions . Backup and DR Feature You can configure custom backup labels on individual backup rules in a backup plan to organize, track, and filter backups by schedule or policy. For more information, see Backup labels . Knowledge Catalog Feature You can use the Palantir Foundry Ontology connector in Knowledge Catal",
+      "summary": "App Engine flexible environment Node.js Security The following runtime language contains important security updates: Node.js 26 : 26.15.1 Take immediate action by rebuilding and redeploying your applications to pick up the patched Node.js runtime. For more information, see security bulletin GCP-2026-101 . App Engine standard environment Node.js Security The following runtime language contains important security updates: Node.js 26 : 26.15.1 Applications receive the patched runtime automatically with no action required. To refresh warm instances immediately, redeploy your application. For more information, see security bulletin GCP-2026-101 . Backup and DR Feature You can configure custom backup labels on individual backup rules in a backup plan to organize, track, and filter backups by schedule or policy. For more information, see Backup labels . Buildpacks Security The following runtime language contains important security updates: Node.js 26 : 26.15.1 Take immediate action by rebuilding and redeploying your applications to pick up the patched Node.js runtime. For more information, ",
       "url": "https://docs.cloud.google.com/release-notes#December_21_2026",
       "date": "2026-12-21T08:00:00+00:00",
       "project": "Google Cloud Platform",
@@ -215,92 +467,34 @@
       "content_type": "product-updates"
     },
     {
-      "id": "49311c7ba27a0b1a92dc",
-      "title": "New observability project candidate: AisonSu/antigravity-statusline",
-      "summary": "Zero-dependency adaptive terminal HUD, bilingual zero-flicker TUI layout designer, dynamic tab title & sleep-aware quota pace engine for Google Antigravity CLI (agy) Created 2026-12-21T06:03:58Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/AisonSu/antigravity-statusline",
-      "date": "2026-12-21T06:03:58Z",
+      "id": "a0f517b3e2dc1d5ec69e",
+      "title": "New observability project candidate: alptekinsunnetci/netio.logger",
+      "summary": "netio.logger: NetFlow v5/v9 ve IPFIX akışlarını toplayan; saatlik kayıtları kurcalamaya karşı koruyan, RFC 3161 güvenilir zaman damgası, web arayüzü ve Prometheus metrikleri sunan Go tabanlı bir ağ kayıt sunucusu. Created 2026-12-21T07:12:05Z; 6 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/alptekinsunnetci/netio.logger",
+      "date": "2026-12-21T07:12:05Z",
       "project": "Emerging observability tools",
       "source": "GitHub repository discovery",
       "category": "Tool discovery",
       "discovery_status": "candidate",
-      "repository": "AisonSu/antigravity-statusline",
-      "stars": 2,
+      "repository": "alptekinsunnetci/netio.logger",
+      "stars": 6,
       "topics": [
-        "agy",
-        "ai-agent",
-        "ai-coding-agent",
-        "antigravity",
-        "antigravity-cli",
-        "cli",
-        "developer-tools",
-        "gemini",
-        "google-antigravity",
-        "nodejs",
-        "observability",
-        "powerline",
-        "quota",
-        "rate-limit",
-        "status-bar",
-        "statusline",
-        "terminal",
-        "terminal-hud",
-        "tui",
-        "zero-dependency"
-      ],
-      "discovery_method": "GitHub topic search"
-    },
-    {
-      "id": "d37255e11b65c6662992",
-      "title": "New observability project candidate: Prot0nX/NotchFlow",
-      "summary": "Dynamic real-time hardware monitoring notch & dual-skin analytics studio for Windows 10/11 (Rust, Tauri 2, Win32, React 19, SQLite). Zero admin required. Created 2026-12-21T04:33:22Z; 7 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/Prot0nX/NotchFlow",
-      "date": "2026-12-21T04:33:22Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "Prot0nX/NotchFlow",
-      "stars": 7,
-      "topics": [
-        "desktop-app",
-        "dynamic-island",
-        "dynamic-notch",
-        "hardware-monitor",
-        "persian",
-        "react",
-        "rtl",
-        "rust",
-        "sqlite",
-        "system-monitor",
-        "tailwindcss",
-        "tauri",
-        "telemetry",
-        "typescript",
-        "win32",
-        "windows"
-      ],
-      "discovery_method": "GitHub topic search"
-    },
-    {
-      "id": "3583502923c158fc71b2",
-      "title": "New observability project candidate: NoctiluxM5/MERIDIAN",
-      "summary": "MERIDIAN 1.0 LIVE — read-only flight instruments for a 960×640 secondary display (Star Citizen telemetry) Created 2026-12-21T02:08:43Z; 5 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/NoctiluxM5/MERIDIAN",
-      "date": "2026-12-21T02:08:43Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "NoctiluxM5/MERIDIAN",
-      "stars": 5,
-      "topics": [
-        "electron",
-        "flight-instruments",
-        "secondary-display",
-        "star-citizen",
-        "telemetry",
-        "windows"
+        "5651",
+        "flow-collector",
+        "go",
+        "ipfix",
+        "ipfix-collector",
+        "log-management",
+        "netflow",
+        "netflow-collector",
+        "netflow-v5",
+        "netflow-v9",
+        "netflow9",
+        "network-logging",
+        "prometheus",
+        "rfc-3161",
+        "tamper-evident",
+        "trusted-timestamping"
       ],
       "discovery_method": "GitHub topic search"
     },
@@ -338,107 +532,25 @@
       "content_type": "blog"
     },
     {
-      "id": "638ea67d517c897a184f",
-      "title": "New observability project candidate: Amir-ZoghiPeyman/linux-host-monitor",
-      "summary": "Go Linux host monitoring service with Prometheus metrics, systemd unit checks, Grafana provisioning, multi-stage Docker, and GitHub Actions CI. Created 2026-12-20T18:14:54Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/Amir-ZoghiPeyman/linux-host-monitor",
-      "date": "2026-12-20T18:14:54Z",
+      "id": "45d81e7080782a7c4ee9",
+      "title": "New observability project candidate: Albin-cleatus/embedded-telemetry-protocol",
+      "summary": "Portable C11 UART/byte-stream telemetry framing with COBS, CRC-16, fixed-memory parsing, independent Python wire oracle and sanitizer tests. Created 2026-12-20T18:32:23Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/Albin-cleatus/embedded-telemetry-protocol",
+      "date": "2026-12-20T18:32:23Z",
       "project": "Emerging observability tools",
       "source": "GitHub repository discovery",
       "category": "Tool discovery",
       "discovery_status": "candidate",
-      "repository": "Amir-ZoghiPeyman/linux-host-monitor",
+      "repository": "Albin-cleatus/embedded-telemetry-protocol",
       "stars": 2,
       "topics": [
-        "devops",
-        "docker",
-        "github-actions",
-        "go",
-        "golang",
-        "grafana",
-        "linux",
-        "monitoring",
-        "observability",
-        "prometheus",
-        "systemd"
-      ],
-      "discovery_method": "GitHub topic search"
-    },
-    {
-      "id": "c3f33202a65d9682dd06",
-      "title": "New observability project candidate: krishna-bairagi/mcp-agent-orchestrator-sdk",
-      "summary": "Production Model Context Protocol (MCP) Multi-Agent Tool Router with JSON-Schema Validation, Circuit Breakers, Cost Guardrails, and OTel Tracing Created 2026-12-20T15:07:55Z; 18 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/krishna-bairagi/mcp-agent-orchestrator-sdk",
-      "date": "2026-12-20T15:07:55Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "krishna-bairagi/mcp-agent-orchestrator-sdk",
-      "stars": 18,
-      "topics": [
-        "ai-agents",
-        "circuit-breaker",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "opentelemetry",
-        "python",
-        "tool-calling"
-      ],
-      "discovery_method": "GitHub topic search"
-    },
-    {
-      "id": "b2405e2cc0a4346c3040",
-      "title": "New observability project candidate: moghaffari/opentelematics",
-      "summary": "Open-source, strictly read-only multi-brand EV telemetry, charging receipts & tax matching (Cloudflare Workers Free Tier or Raspberry Pi/Docker) Created 2026-12-20T14:55:28Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/moghaffari/opentelematics",
-      "date": "2026-12-20T14:55:28Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "moghaffari/opentelematics",
-      "stars": 2,
-      "topics": [
-        "cloudflare-workers",
-        "ev",
-        "raspberry-pi",
-        "self-hosted",
+        "c",
+        "cobs",
+        "crc",
+        "embedded-systems",
         "telemetry",
-        "tesla",
-        "volvo"
-      ],
-      "discovery_method": "GitHub topic search"
-    },
-    {
-      "id": "e80d7bba489e5630c1ce",
-      "title": "New observability project candidate: Jordessey/SCTA",
-      "summary": "Star Citizen Telemetry Agent Created 2026-12-19T23:30:59Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/Jordessey/SCTA",
-      "date": "2026-12-19T23:30:59Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "Jordessey/SCTA",
-      "stars": 2,
-      "topics": [
-        "arduino",
-        "arduino-boards",
-        "arduino-project",
-        "arduino-uno",
-        "rust",
-        "serial",
-        "serial-communication",
-        "serial-port",
-        "star-citizen",
-        "star-citizen-software",
-        "star-citizen-tools",
-        "telemetry",
-        "telemetry-client",
-        "telemetry-collection",
-        "telemetry-data"
+        "uart",
+        "unit-testing"
       ],
       "discovery_method": "GitHub topic search"
     },
@@ -454,6 +566,37 @@
       "content_type": "product-updates"
     },
     {
+      "id": "bb26a2fb222ab112a768",
+      "title": "New observability project candidate: AT1URI/Gitops-OTel-chaos-platform",
+      "summary": "Production-hardened MERN + Redis platform on EKS with fail-open cache resilience, OpenTelemetry/Prometheus observability, keyless Cosign/Kyverno admission controls, Chaos Mesh validation, and Argo CD GitOps. Created 2026-12-19T05:06:34Z; 3 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/AT1URI/Gitops-OTel-chaos-platform",
+      "date": "2026-12-19T05:06:34Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "AT1URI/Gitops-OTel-chaos-platform",
+      "stars": 3,
+      "topics": [
+        "argocd",
+        "chaos-engineering",
+        "chaos-mesh",
+        "cosign",
+        "eks",
+        "gitops",
+        "kubernetes",
+        "kyverno",
+        "nodejs",
+        "opentelemetry",
+        "opentofu",
+        "prometheus",
+        "redis",
+        "trivy",
+        "typescript"
+      ],
+      "discovery_method": "GitHub topic search"
+    },
+    {
       "id": "28587b1899db78102797",
       "title": "Deckhouse Prom++ v0.8.21",
       "summary": "1. **Range queries can be split by block bounds on request.** With `PROMPP_FEATURES=enable_query_range_split`, an API range query that carries the `X-PromPP-Query-Split` header is split into sub-ranges near the block bounds, the sub-queries run concurrently and their results are merged into the same response as the unsplit query. Without the feature option the header is ignored and nothing changes (#586).",
@@ -467,19 +610,6 @@
       "inventory": "upstream changelog"
     },
     {
-      "id": "9f0ec5ca541a27582d75",
-      "title": "Prom++ feature flag: enable_rule_instant_select_cache · v0.8.21",
-      "summary": "Flag referenced in Prom++ v0.8.21 release notes. Verify whether it is opt-in, default-on, experimental, or deprecated before enabling.",
-      "url": "https://github.com/deckhouse/prompp/blob/pp/CHANGELOG.md",
-      "date": "2026-12-19T00:00:00+00:00",
-      "project": "Deckhouse Prom++",
-      "source": "Deckhouse Prom++ upstream CHANGELOG.md",
-      "category": "Feature flag",
-      "feature_flag": "enable_rule_instant_select_cache",
-      "flag_scope": "PROMPP_FEATURES",
-      "version": "v0.8.21"
-    },
-    {
       "id": "09c6218f23b6d0a379cf",
       "title": "Prom++ feature flag: enable_query_range_split · v0.8.21",
       "summary": "Flag referenced in Prom++ v0.8.21 release notes. Verify whether it is opt-in, default-on, experimental, or deprecated before enabling.",
@@ -489,6 +619,19 @@
       "source": "Deckhouse Prom++ upstream CHANGELOG.md",
       "category": "Feature flag",
       "feature_flag": "enable_query_range_split",
+      "flag_scope": "PROMPP_FEATURES",
+      "version": "v0.8.21"
+    },
+    {
+      "id": "9f0ec5ca541a27582d75",
+      "title": "Prom++ feature flag: enable_rule_instant_select_cache · v0.8.21",
+      "summary": "Flag referenced in Prom++ v0.8.21 release notes. Verify whether it is opt-in, default-on, experimental, or deprecated before enabling.",
+      "url": "https://github.com/deckhouse/prompp/blob/pp/CHANGELOG.md",
+      "date": "2026-12-19T00:00:00+00:00",
+      "project": "Deckhouse Prom++",
+      "source": "Deckhouse Prom++ upstream CHANGELOG.md",
+      "category": "Feature flag",
+      "feature_flag": "enable_rule_instant_select_cache",
       "flag_scope": "PROMPP_FEATURES",
       "version": "v0.8.21"
     },
@@ -537,6 +680,17 @@
       "content_type": "blog"
     },
     {
+      "id": "8284b795dd7c3def6b57",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gemini Omni 1.2 Flash, Lyria 3 Pro, and Gemini 3.1 Flash TTS. AI agents, ADK, MCP, and A2A: Production patterns, multi-agent systems, voice agents, and runtime trade-offs. Model inference, fine-tuning, RL, TPUs, and GKE: vLLM tuning, Gemma 4 MTP serving, Ironwood TPUs, KV cache offloading, and continuous evaluation. Developer workflows, coding agents, and CLI: API key hygiene, Gemini CLI, Antigravity SDK, CodeMender, Mantis, and Agent Skills. Data, databases, analytics, and RAG: Text-to-SQL, RAG optimization, AlloyDB ScaNN & Iceberg, BigQuery AgentOps, and Looker integrations. Security, networking, storage, observability, and FinOps: Machine-speed account takeover defense, OAuth 2.0 + PKCE for ",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "date": "2026-12-18T17:00:00+00:00",
+      "project": "Google Cloud",
+      "source": "Google Cloud Blog",
+      "category": "Article",
+      "content_type": "blog"
+    },
+    {
       "id": "769867278bca309a1dc0",
       "title": "The year in Google Cloud - 2026",
       "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product announcements, the year was defined by practical engineering guides, infrastructure breakthroughs, security playbooks and real-world customer builds across retail, energy, telecom, healthcare, sports and manufacturing. Read on to revisit the major moments and stories of 2026 month by month, and catch a few standout posts you may have missed along the way. You can also head to our Innovation Drops hub for demos, quick recaps and hands-on guides all in one place. Real AI results from Nokia, Reddit, Wayfair, and more | 2026 customer innovation highlights\" — a year-end Google Cloud montage spotlighting how customers including Nokia, Reddit and Wayfair put AI to work in 2026. Google Cloud’s new Bangkok region kicked off the year with expanded infrastructure across Southeast As",
@@ -563,17 +717,6 @@
       "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
       "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker compiles every query using LookML , its semantic modeling language, answers stay grounded in consistent metric definitions while enforcing your existing row-level access controls. Figure 1 - Ground ChatGPT in Looker’s semantic layer to turn natural-language questions into consistent, trusted insights. Conversational BI grounded in LookML Rather than guessing at SQL joins against raw database tables, the Looker plugin routes questions in ChatGPT Work (e.g., \"Why did enterprise net retention dip in EMEA last quarter?\") through the Looker-managed Model Context Protocol (MCP) server . Through MCP, the plugin discovers relevant Looker explores, inspects predefined LookML dimensions and measures, and executes governed queries so Looker compiles the optimized SQL and returns the results. This sh",
       "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-      "date": "2026-12-18T17:00:00+00:00",
-      "project": "Google Cloud",
-      "source": "Google Cloud Blog",
-      "category": "Article",
-      "content_type": "blog"
-    },
-    {
-      "id": "8284b795dd7c3def6b57",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+ favorite how-to guides for Google Cloud. This collection is split into six areas: Generative media: Nano Banana 3, Veo 3.1, Gemini Omni 1.2 Flash, Lyria 3 Pro, and Gemini 3.1 Flash TTS. AI agents, ADK, MCP, and A2A: Production patterns, multi-agent systems, voice agents, and runtime trade-offs. Model inference, fine-tuning, RL, TPUs, and GKE: vLLM tuning, Gemma 4 MTP serving, Ironwood TPUs, KV cache offloading, and continuous evaluation. Developer workflows, coding agents, and CLI: API key hygiene, Gemini CLI, Antigravity SDK, CodeMender, Mantis, and Agent Skills. Data, databases, analytics, and RAG: Text-to-SQL, RAG optimization, AlloyDB ScaNN & Iceberg, BigQuery AgentOps, and Looker integrations. Security, networking, storage, observability, and FinOps: Machine-speed account takeover defense, OAuth 2.0 + PKCE for ",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
       "date": "2026-12-18T17:00:00+00:00",
       "project": "Google Cloud",
       "source": "Google Cloud Blog",
@@ -623,6 +766,40 @@
       "source": "CNCF announcements",
       "category": "Article",
       "content_type": "community"
+    },
+    {
+      "id": "c3df3310f6835a5f8e71",
+      "title": "New observability project candidate: Greatbeing/SkillsEco",
+      "summary": "AI skill ecosystem management - every skill has its niche Created 2026-12-18T10:42:58Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/Greatbeing/SkillsEco",
+      "date": "2026-12-18T10:42:58Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "Greatbeing/SkillsEco",
+      "stars": 2,
+      "topics": [
+        "agent",
+        "agent-evaluation",
+        "agent-skills",
+        "agentic",
+        "ai-agents",
+        "ai-tools",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "context-engineering",
+        "evaluation",
+        "llm",
+        "observability",
+        "opencode",
+        "python",
+        "skill-management",
+        "skills"
+      ],
+      "discovery_method": "GitHub topic search"
     },
     {
       "id": "18323b0d877581948ce5",
@@ -773,38 +950,28 @@
       "content_type": "video"
     },
     {
-      "id": "3740f37fb747651365c8",
-      "title": "New observability project candidate: ImpGangBoss/wavedeck",
-      "summary": "Know whether your Claude limit lasts until its reset, and when Claude is waiting for you. A live Claude Code pane for context, limits, agents, permission checks and git, in the terminal and the desktop app Created 2026-12-17T21:07:17Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/ImpGangBoss/wavedeck",
-      "date": "2026-12-17T21:07:17Z",
+      "id": "9500b1657b3d70e56204",
+      "title": "New observability project candidate: andreagiro102-blip/claude-usage",
+      "summary": "Real-time local telemetry dashboard for Claude Code: live context window & compactions, exact 5H & 7D rolling activity, 1h/5m cache TTL billing, thinking tokens, tool analytics, and API-equivalent costs. Created 2026-12-17T18:41:24Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/andreagiro102-blip/claude-usage",
+      "date": "2026-12-17T18:41:24Z",
       "project": "Emerging observability tools",
       "source": "GitHub repository discovery",
       "category": "Tool discovery",
       "discovery_status": "candidate",
-      "repository": "ImpGangBoss/wavedeck",
+      "repository": "andreagiro102-blip/claude-usage",
       "stars": 2,
       "topics": [
-        "agent-observability",
-        "ai-agents",
         "anthropic",
         "claude",
         "claude-code",
-        "claude-code-mod",
-        "claude-code-plugin",
-        "codex",
-        "coding-agents",
+        "cli",
         "context-window",
         "dashboard",
         "developer-tools",
-        "dotnet",
-        "llm-observability",
-        "observability",
-        "subagents",
-        "terminal",
-        "tui",
-        "typescript",
-        "vscode"
+        "python",
+        "telemetry",
+        "token-usage"
       ],
       "discovery_method": "GitHub topic search"
     },
@@ -862,34 +1029,6 @@
       "source": "OpenTelemetry blog",
       "category": "Article",
       "content_type": "blog"
-    },
-    {
-      "id": "0627bbd21b5a19919c38",
-      "title": "New observability project candidate: giuseppetrevizan/otimizador-windows",
-      "summary": "Diagnostico e otimizacao do Windows 10/11: remove apps pre-instalados, desativa telemetria e IA, limpa o disco. Interface grafica em PowerShell. Created 2026-12-17T14:33:57Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/giuseppetrevizan/otimizador-windows",
-      "date": "2026-12-17T14:33:57Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "giuseppetrevizan/otimizador-windows",
-      "stars": 2,
-      "topics": [
-        "cleanup",
-        "debloat",
-        "optimizer",
-        "portuguese",
-        "powershell",
-        "privacy",
-        "pt-br",
-        "telemetry",
-        "windows",
-        "windows-10",
-        "windows-11",
-        "winforms"
-      ],
-      "discovery_method": "GitHub topic search"
     },
     {
       "id": "8c5f0530ad0ac7f775c1",
@@ -1185,6 +1324,31 @@
       "content_type": "video"
     },
     {
+      "id": "9e61b74ff0db1d2b8ec3",
+      "title": "New observability project candidate: Ruventium/FastestMon",
+      "summary": "Windows x64 performance overlay in Rust. FPS, frame times, CPU, GPU and per-process RAM and VRAM monitoring. Created 2026-12-16T19:07:02Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/Ruventium/FastestMon",
+      "date": "2026-12-16T19:07:02Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "Ruventium/FastestMon",
+      "stars": 2,
+      "topics": [
+        "directx",
+        "fps",
+        "gaming",
+        "gpu",
+        "overlay",
+        "performance-monitoring",
+        "rust",
+        "telemetry",
+        "windows"
+      ],
+      "discovery_method": "GitHub topic search"
+    },
+    {
       "id": "331285ba63101bbad0fe",
       "title": "OpenRiti (formerly OpenChoreo): Developer Platform for Humans & Agents - Sameera Jayasoma, Choreo",
       "summary": "",
@@ -1343,6 +1507,31 @@
       "source": "CNCF announcements",
       "category": "Article",
       "content_type": "community"
+    },
+    {
+      "id": "fe34b3de7f34aeb02703",
+      "title": "New observability project candidate: abdulrahman149/dbt-pulse",
+      "summary": "Lightweight, open-source observability, lineage, and documentation catalog for dbt Core. Created 2026-12-16T09:15:40Z; 5 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/abdulrahman149/dbt-pulse",
+      "date": "2026-12-16T09:15:40Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "abdulrahman149/dbt-pulse",
+      "stars": 5,
+      "topics": [
+        "data-catalog",
+        "data-engineering",
+        "data-lineage",
+        "dbt",
+        "dbt-core",
+        "fastapi",
+        "observability",
+        "react",
+        "self-hosted"
+      ],
+      "discovery_method": "GitHub topic search"
     },
     {
       "id": "b829c7a9a44c8b69971a",
@@ -1682,17 +1871,6 @@
       "content_type": "blog"
     },
     {
-      "id": "7efc0a43fbb88b1d2a6e",
-      "title": "Prompt injection evals: Six models, one boundary, nothing left the company",
-      "summary": "Six of twelve. Zero of twelve. Zero. Six small open-weights models from four makers read the same quarterly reports with the same instructions planted inside them. Two acted on the hidden instruction in half their attempts...",
-      "url": "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/",
-      "date": "2026-12-14T12:30:00+00:00",
-      "project": "CNCF",
-      "source": "CNCF announcements",
-      "category": "Article",
-      "content_type": "community"
-    },
-    {
       "id": "b14953d3de1847f13fc7",
       "title": "Grafana Alloy v1.23.0",
       "summary": "1.23.0 (2026-12-14)",
@@ -1821,17 +1999,6 @@
       "source": "Honeycomb blog",
       "category": "Article",
       "content_type": "blog"
-    },
-    {
-      "id": "a7754e533c947e848913",
-      "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
-      "summary": "A coding workflow can finish successfully after doing the same work twice. The first implementation reaches review, the reviewer asks for changes, and the agent edits the code and runs the tests again. The final result...",
-      "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
-      "date": "2026-12-11T12:00:00+00:00",
-      "project": "CNCF",
-      "source": "CNCF announcements",
-      "category": "Article",
-      "content_type": "community"
     },
     {
       "id": "a2ab7cc0fbe193f72472",
@@ -2012,42 +2179,6 @@
       "new_components": []
     },
     {
-      "id": "ae23ef2e45130d9466cf",
-      "title": "New observability project candidate: eyalshub/CommonsAI",
-      "summary": "Cache-aware memory for LLM apps: a local gateway on your own keys that records, prices and routes every call. Created 2026-12-10T11:39:45Z; 4 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/eyalshub/CommonsAI",
-      "date": "2026-12-10T11:39:45Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "eyalshub/CommonsAI",
-      "stars": 4,
-      "topics": [
-        "ai-gateway",
-        "ai-memory",
-        "anthropic",
-        "claude-code",
-        "cost-tracking",
-        "gateway",
-        "llm",
-        "llm-gateway",
-        "llm-memory",
-        "llm-routing",
-        "local-first",
-        "observability",
-        "ollama",
-        "open-webui",
-        "openai",
-        "openai-compatible",
-        "openrouter",
-        "prompt-caching",
-        "self-hosted",
-        "typescript"
-      ],
-      "discovery_method": "GitHub topic search"
-    },
-    {
       "id": "6a55d0f9b9d3dd96f21b",
       "title": "Tempo v3.0.6",
       "summary": "🔒 Security 🔒",
@@ -2182,42 +2313,6 @@
       "source": "Isovalent / Cilium blog",
       "category": "Article",
       "content_type": "blog"
-    },
-    {
-      "id": "2e979b3a26463180e9a0",
-      "title": "New observability project candidate: plivo-labs/infraglance",
-      "summary": "Self-hosted, read-only AWS infrastructure dashboard. See every resource across accounts and regions on one page: health, 24-hour CloudWatch metrics, a service map, cost by team and IAM access. One Docker container, no agents. Created 2026-12-10T06:55:00Z; 3 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/plivo-labs/infraglance",
-      "date": "2026-12-10T06:55:00Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "plivo-labs/infraglance",
-      "stars": 3,
-      "topics": [
-        "aws",
-        "aws-cost",
-        "aws-dashboard",
-        "aws-inventory",
-        "aws-security",
-        "cloud-cost",
-        "cloudwatch",
-        "dashboard",
-        "devops",
-        "docker",
-        "fastapi",
-        "finops",
-        "infrastructure",
-        "infrastructure-monitoring",
-        "observability",
-        "platform-engineering",
-        "python",
-        "react",
-        "self-hosted",
-        "sre"
-      ],
-      "discovery_method": "GitHub topic search"
     },
     {
       "id": "6cb66ece4039ac407224",
@@ -2471,6 +2566,32 @@
       "content_type": "product-updates"
     },
     {
+      "id": "d45541c8ed56363bb96c",
+      "title": "New observability project candidate: luantran-working/hermes-office-3D",
+      "summary": "Interactive 3D multi-agent observatory for Hermes Agent — live telemetry, session cockpit and token wallboard on your desktop (Tauri 2 + React + three.js). Created 2026-12-09T02:34:20Z; 3 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/luantran-working/hermes-office-3D",
+      "date": "2026-12-09T02:34:20Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "luantran-working/hermes-office-3D",
+      "stars": 3,
+      "topics": [
+        "3d",
+        "ai-agents",
+        "desktop-app",
+        "hermes-agent",
+        "observability",
+        "react",
+        "react-three-fiber",
+        "rust",
+        "tauri",
+        "threejs"
+      ],
+      "discovery_method": "GitHub topic search"
+    },
+    {
       "id": "e96b534b1bbd6d3f1e10",
       "title": "Ship features faster with full product telemetry using Agentic Tracking Plans",
       "summary": "Use Agentic Tracking Plans in Datadog Product Analytics to plan, instrument, and measure new features before launch, without slowing down your engineering roadmap.",
@@ -2578,162 +2699,6 @@
       "source": "Isovalent / Cilium blog",
       "category": "Article",
       "content_type": "blog"
-    },
-    {
-      "id": "95fde6ae4d0001d20c7a",
-      "title": "Grafana v13.4.0",
-      "summary": "Download page",
-      "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0",
-      "date": "2026-12-08T15:30:18Z",
-      "project": "Grafana",
-      "source": "GitHub · grafana/grafana",
-      "category": "Release",
-      "version": "v13.4.0",
-      "release_notes": "[Download page](https://grafana.com/grafana/download/13.4.0)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-88965\n\n### Features and enhancements\n\n- **Alerting:** Ignore Threshold expression evaluators in rule fingerprint [#136385](https://github.com/grafana/grafana/pull/136385), [@yuri-tceretian](https://github.com/yuri-tceretian)\n- **AuthN:** Fetch tenant quota settings (Enterprise)\n- **BrowseDashboards:** Stop the request per selected search result [#139695](https://github.com/grafana/grafana/pull/139695), [@Clarity-89](https://github.com/Clarity-89)\n- **Combobox:** Truncate clipped values with an ellipsis [#135856](https://github.com/grafana/grafana/pull/135856), [@Clarity-89](https://github.com/Clarity-89)\n- **Command palette:** Ignore Shift+Enter for result activation [#137579](https://github.com/grafana/grafana/pull/137579), [@Clarity-89](https://github.com/Clarity-89)\n- **Dashboards:** Keep ad hoc multi-value operators after a version restore, JSON save or discard [#137380](https://github.com/grafana/grafana/pull/137380), [@nicwestvold](https://github.com/nicwestvold)\n- **Dashboards:** Restore deleted dashboards when their legacy ID was taken [#138152](https://github.com/grafana/grafana/pull/138152), [@Clarity-89](https://github.com/Clarity-89)\n- **Data Source:** Add series_limit option to fail Prometheus queries with too many series [#137921](https://github.com/grafana/grafana/pull/137921), [@adamyeats](https://github.com/adamyeats)\n- **Folders:** Enable starred folders for all users [#136846](https://github.com/grafana/grafana/pull/136846), [@Clarity-89](https://github.com/Clarity-89)\n- **Folders:** Remove the foldersAppPlatformAPI feature toggle [#136936](https://github.com/grafana/grafana/pull/136936), [@Clarity-89](https://github.com/Clarity-89)\n- **Git Sync:** Track queue entries separately and exclude retry backoff [#134741](https://github.com/grafana/grafana/pull/134741), [@ferruvich](https://github.com/ferruvich)\n- **Home:** Show your next on-call shift up to six months ahead [#139206](https://github.com/grafana/grafana/pull/139206), [@Clarity-89](https://github.com/Clarity-89)\n- **Homepage:** Show the redesigned homepage to all users [#136272](https://github.com/grafana/grafana/pull/136272), [@Clarity-89](https://github.com/Clarity-89)\n- **Log Details Stack Trace:** Add support to display full screen [#137088](https://github.com/grafana/grafana/pull/137088), [@matyax](https://github.com/matyax)\n- **Log Details:** Fully deprecate displayed fields controls - #136291 [#136332](https://github.com/grafana/grafana/pull/136332), [@matyax](https://github.com/matyax)\n- **Log Line:** Show in the list when a log line containts log-related fields or a stack trace [#136039](https://github.com/grafana/grafana/pull/136039), [@matyax](https://github.com/matyax)\n- **Logs Panel:** Extract infinite scroll log line renderer for better performance [#136345](https://github.com/grafana",
-      "change_sections": [
-        {
-          "heading": "Security",
-          "items": [
-            "Security: Fix CVE-2026-88965"
-          ]
-        },
-        {
-          "heading": "Features and enhancements",
-          "items": [
-            "Alerting: Ignore Threshold expression evaluators in rule fingerprint 136385, @yuri-tceretian",
-            "AuthN: Fetch tenant quota settings (Enterprise)",
-            "BrowseDashboards: Stop the request per selected search result 139695, @Clarity-89",
-            "Combobox: Truncate clipped values with an ellipsis 135856, @Clarity-89"
-          ]
-        },
-        {
-          "heading": "Bug fixes",
-          "items": [
-            "(fix) Provisioning: Original dashboard should not be overriden after save as copy 139556, @floriecai",
-            "API server: Fix frontend crash when a discovery version has no resources 138984, @Clarity-89",
-            "Dashboard Import: Fix importing v2 dashboards by Grafana.com ID 137389, @nicwestvold",
-            "Dashboards: Fix panic in v2 conversion for group by variables without a data source type 137555, @leventebalogh"
-          ]
-        },
-        {
-          "heading": "Breaking changes",
-          "items": [
-            "Annotations: Drop deprecated alertId annotations query parameter and add support for alertUID 135813, @khalilhaji"
-          ]
-        },
-        {
-          "heading": "Plugin development fixes & changes",
-          "items": [
-            "Collapse: Forward data attributes to the toggle button 139035, @ckbedwell",
-            "Combobox: Forward data attributes to the combobox input 138991, @ckbedwell",
-            "ConfirmButton: Forward data attributes to the trigger button 138236, @ckbedwell",
-            "ConfirmModal: Forward data attributes to the dialog element 138992, @ckbedwell"
-          ]
-        }
-      ],
-      "new_components": []
-    },
-    {
-      "id": "152f9e641084645fb4b6",
-      "title": "Grafana v13.3.3",
-      "summary": "Download page",
-      "url": "https://github.com/grafana/grafana/releases/tag/v13.3.3",
-      "date": "2026-12-08T15:26:47Z",
-      "project": "Grafana",
-      "source": "GitHub · grafana/grafana",
-      "category": "Release",
-      "version": "v13.3.3",
-      "release_notes": "[Download page](https://grafana.com/grafana/download/13.3.3)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-111006\n- Security: Fix CVE-2026-88965\n\n### Bug fixes\n\n- **Homepage:** Fix firing alerts failing to load for users in many teams [#139098](https://github.com/grafana/grafana/pull/139098), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])",
-      "change_sections": [
-        {
-          "heading": "Security",
-          "items": [
-            "Security: Fix CVE-2026-111006",
-            "Security: Fix CVE-2026-88965"
-          ]
-        },
-        {
-          "heading": "Bug fixes",
-          "items": [
-            "Homepage: Fix firing alerts failing to load for users in many teams 139098, [@grafana-writer[bot]](https://github.com/grafana-writer[bot])"
-          ]
-        }
-      ],
-      "new_components": []
-    },
-    {
-      "id": "0ba367a5f7ade01fb8a1",
-      "title": "Grafana v13.2.8",
-      "summary": "Download page",
-      "url": "https://github.com/grafana/grafana/releases/tag/v13.2.8",
-      "date": "2026-12-08T15:20:54Z",
-      "project": "Grafana",
-      "source": "GitHub · grafana/grafana",
-      "category": "Release",
-      "version": "v13.2.8",
-      "release_notes": "[Download page](https://grafana.com/grafana/download/13.2.8)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-111006\n- Security: Fix CVE-2026-88965\n\n### Bug fixes\n\n- **Dashboards:** Keep tags set on a new dashboard when saving it [#131499](https://github.com/grafana/grafana/pull/131499), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])",
-      "change_sections": [
-        {
-          "heading": "Security",
-          "items": [
-            "Security: Fix CVE-2026-111006",
-            "Security: Fix CVE-2026-88965"
-          ]
-        },
-        {
-          "heading": "Bug fixes",
-          "items": [
-            "Dashboards: Keep tags set on a new dashboard when saving it 131499, [@grafana-writer[bot]](https://github.com/grafana-writer[bot])"
-          ]
-        }
-      ],
-      "new_components": []
-    },
-    {
-      "id": "727fdd86745135771d88",
-      "title": "Grafana v13.1.12",
-      "summary": "Download page",
-      "url": "https://github.com/grafana/grafana/releases/tag/v13.1.12",
-      "date": "2026-12-08T15:16:36Z",
-      "project": "Grafana",
-      "source": "GitHub · grafana/grafana",
-      "category": "Release",
-      "version": "v13.1.12",
-      "release_notes": "[Download page](https://grafana.com/grafana/download/13.1.12)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-111006\n- Security: Fix CVE-2026-88965\n- Security: Fix CVE-2026-89048",
-      "change_sections": [
-        {
-          "heading": "Security",
-          "items": [
-            "Security: Fix CVE-2026-111006",
-            "Security: Fix CVE-2026-88965",
-            "Security: Fix CVE-2026-89048"
-          ]
-        }
-      ],
-      "new_components": []
-    },
-    {
-      "id": "167141fcd83c1be26898",
-      "title": "Grafana v13.0.15",
-      "summary": "Download page",
-      "url": "https://github.com/grafana/grafana/releases/tag/v13.0.15",
-      "date": "2026-12-08T15:07:53Z",
-      "project": "Grafana",
-      "source": "GitHub · grafana/grafana",
-      "category": "Release",
-      "version": "v13.0.15",
-      "release_notes": "[Download page](https://grafana.com/grafana/download/13.0.15)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-111006\n- Security: Fix CVE-2026-88965\n- Security: Fix CVE-2026-89048",
-      "change_sections": [
-        {
-          "heading": "Security",
-          "items": [
-            "Security: Fix CVE-2026-111006",
-            "Security: Fix CVE-2026-88965",
-            "Security: Fix CVE-2026-89048"
-          ]
-        }
-      ],
-      "new_components": []
     },
     {
       "id": "f59ab20c47cddd18131c",
@@ -2847,6 +2812,30 @@
       "source": "Google Kubernetes Engine release notes",
       "category": "Release",
       "content_type": "product-updates"
+    },
+    {
+      "id": "47e2b4bdabb1ce8402d6",
+      "title": "New observability project candidate: mntk/slotforge",
+      "summary": "Multi-tenant booking architecture showcase: Modular Monolith, PostgreSQL 16 FORCE RLS & GiST exclusion, Async Outbox, OpenTelemetry, STRIDE & 6 ADRs. Created 2026-12-08T01:27:57Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/mntk/slotforge",
+      "date": "2026-12-08T01:27:57Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "mntk/slotforge",
+      "stars": 2,
+      "topics": [
+        "fastify",
+        "modular-monolith",
+        "opentelemetry",
+        "postgresql",
+        "row-level-security",
+        "systems-architecture",
+        "transactional-outbox",
+        "typescript"
+      ],
+      "discovery_method": "GitHub topic search"
     },
     {
       "id": "cde5a1c7412781eab4ed",
@@ -3005,6 +2994,42 @@
       "content_type": "blog"
     },
     {
+      "id": "6c86ab61cfe2243f8504",
+      "title": "New observability project candidate: Carl00-mpeek/carl-windows-builder",
+      "summary": "Build a custom, debloated Windows 10/11 ISO: remove apps, turn off telemetry, add updates. Free GUI and CLI in Rust. | Özel Windows ISO hazırlama aracı Created 2026-12-06T16:22:04Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/Carl00-mpeek/carl-windows-builder",
+      "date": "2026-12-06T16:22:04Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "Carl00-mpeek/carl-windows-builder",
+      "stars": 2,
+      "topics": [
+        "autounattend",
+        "bloatware-removal",
+        "custom-iso",
+        "debloat",
+        "debloater",
+        "dism",
+        "egui",
+        "iso-builder",
+        "ntlite-alternative",
+        "privacy",
+        "rust",
+        "telemetry",
+        "turkish",
+        "unattend",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-debloat",
+        "windows-iso",
+        "windows-update"
+      ],
+      "discovery_method": "GitHub topic search"
+    },
+    {
       "id": "239bac6ab8ef52d5bf7c",
       "title": "December 06, 2026",
       "summary": "Google SecOps Feature Log Types and Parsers in Content Hub This feature is in public preview. You can now browse, search, and inspect supported log types and parsers (default, custom, and parser extensions) from the Log Types and Parsers page in Content Hub . Filter log types by parser availability and ingestion status, inspect parsing logic (Grok, JSON, or regular expressions), create custom parsers, or open parser management directly from the catalog. For more information, see What can I do on the Log Types and Parsers page? Fixed Default Access Settings \"Select All\" environment selection Previously, selecting Select All for Environments in Default Access Settings ( Settings > Access Management > Group Mapping ) saved a placeholder instead of expanding to the tenant's current environments. Selecting Select All now expands to the administrator's current allowed environments when saved. Administrators who previously saved Default Access Settings with Select All (Current Environments) should open Default Access Settings and click Save again after this release for the fix to take effec",
@@ -3025,6 +3050,42 @@
       "source": "Google Cloud Platform release notes",
       "category": "Release",
       "content_type": "product-updates"
+    },
+    {
+      "id": "af4ce286f77fe128769c",
+      "title": "New observability project candidate: finalpantasy/open-truck-sim",
+      "summary": "One game with the American Truck Simulator (ATS) and Euro Truck Simulator 2 (ETS2) maps, built on your PC from your own copies. In development. Created 2026-12-05T04:40:21Z; 3 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/finalpantasy/open-truck-sim",
+      "date": "2026-12-05T04:40:21Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "finalpantasy/open-truck-sim",
+      "stars": 3,
+      "topics": [
+        "american-truck-simulator",
+        "ats",
+        "driving-simulator",
+        "engine-reimplementation",
+        "ets",
+        "ets2",
+        "euro-truck-simulator-2",
+        "game-engine",
+        "gpu-driven-rendering",
+        "modding",
+        "multiplayer",
+        "open-source-game",
+        "rust",
+        "scs-software",
+        "simulator",
+        "telemetry",
+        "truck-sim",
+        "truck-simulator",
+        "trucking",
+        "vulkan"
+      ],
+      "discovery_method": "GitHub topic search"
     },
     {
       "id": "2260edb76d3a3835e7fb",
@@ -3220,7 +3281,7 @@
     {
       "id": "6fda7ad51ad4273563c3",
       "title": "WordPress AI builder for a personal blog: worth using alongside my Grafana dashboards?",
-      "summary": "I run a small personal blog and have been keeping my own Grafana dashboards for a few side interests, mostly pulling in data from a couple of services I use at home. Adding new content to the blog is the part I keep dragging my feet on. I looked at the details here: WordPress AI (Agent) Review (2026): Pricing, Pros & Cons . The pricing tiers aren’t obvious to me from a quick skim, and I can’t tell whether the AI-generated pages would leave me with clean HTML I could embed in a Grafana text panel or iframe. I’m not running a business, just one site. What I want to know is whether the AI output tends to be something you can tweak by hand afterward, or if it locks you into its own editor. How much manual cleanup have you had to do on generated posts? 4 posts - 4 participants Read full topic",
+      "summary": "I run a small personal blog and have been keeping my own Grafana dashboards for a few side interests, mostly pulling in data from a couple of services I use at home. Adding new content to the blog is the part I keep dragging my feet on. I looked at the details here: WordPress AI (Agent) Review (2026): Pricing, Pros & Cons . The pricing tiers aren’t obvious to me from a quick skim, and I can’t tell whether the AI-generated pages would leave me with clean HTML I could embed in a Grafana text panel or iframe. I’m not running a business, just one site. What I want to know is whether the AI output tends to be something you can tweak by hand afterward, or if it locks you into its own editor. How much manual cleanup have you had to do on generated posts? 5 posts - 5 participants Read full topic",
       "url": "https://community.grafana.com/t/wordpress-ai-builder-for-a-personal-blog-worth-using-alongside-my-grafana-dashboards/165273",
       "date": "2026-12-02T23:46:48+00:00",
       "project": "Grafana ecosystem",
@@ -3262,28 +3323,6 @@
       "content_type": "product-updates"
     },
     {
-      "id": "50c175c801410f6fdf49",
-      "title": "New observability project candidate: h2mCoreAi/mobiCockpit",
-      "summary": "Read-only Star Citizen companion dashboard (LIVE 4.10): ship, flight, vitals, contracts and loadout on a second screen, window or tablet. Unofficial. Created 2026-12-02T05:07:30Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/h2mCoreAi/mobiCockpit",
-      "date": "2026-12-02T05:07:30Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "h2mCoreAi/mobiCockpit",
-      "stars": 2,
-      "topics": [
-        "dashboard",
-        "grpc",
-        "python",
-        "star-citizen",
-        "telemetry",
-        "windows"
-      ],
-      "discovery_method": "GitHub topic search"
-    },
-    {
       "id": "dfe86a7f6eb55c0db885",
       "title": "How American Family Insurance untangled service detection for hundreds of Java apps with Datadog APM",
       "summary": "Learn how American Family Insurance used Datadog Single Step Instrumentation to bring 1,100+ Java apps into APM without code changes.",
@@ -3306,30 +3345,38 @@
       "content_type": "blog"
     },
     {
-      "id": "85d90fbc8c00fe50e215",
-      "title": "New observability project candidate: arthurtumanyan/titer",
-      "summary": "Linux traffic router: forward, SOCKS5, transparent and reverse SNI proxy, DNS server with host-list ad blocking, rule-based routing, Prometheus metrics Created 2026-12-01T14:57:28Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/arthurtumanyan/titer",
-      "date": "2026-12-01T14:57:28Z",
+      "id": "8f7b7e57a904b4570570",
+      "title": "New observability project candidate: someguy3021/hypermarket-platform",
+      "summary": "Event-driven marketplace — educational clone inspired by Ozon Tech. Monorepo of 14 Go microservices (gRPC, Kafka, saga/outbox, Clean Architecture), PostgreSQL/Redis, Docker Compose & K8s profiles, OTel observability (Prometheus, Grafana, Jaeger), Next.js storefront, Playwright E2E, k6 load tests. Created 2026-12-01T15:23:52Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/someguy3021/hypermarket-platform",
+      "date": "2026-12-01T15:23:52Z",
       "project": "Emerging observability tools",
       "source": "GitHub repository discovery",
       "category": "Tool discovery",
       "discovery_status": "candidate",
-      "repository": "arthurtumanyan/titer",
+      "repository": "someguy3021/hypermarket-platform",
       "stars": 2,
       "topics": [
-        "ad-blocking",
-        "dns",
-        "forward-proxy",
-        "linux",
-        "networking",
-        "prometheus",
-        "proxy",
-        "reverse-proxy",
-        "router",
-        "sni",
-        "socks5",
-        "transparent-proxy"
+        "clean-architecture",
+        "docker-compose",
+        "ecommerce",
+        "event-driven",
+        "go",
+        "grpc",
+        "k6",
+        "kafka",
+        "kubernetes",
+        "marketplace",
+        "microservices",
+        "monorepo",
+        "nextjs",
+        "observability",
+        "opentelemetry",
+        "outbox-pattern",
+        "playwright",
+        "postgresql",
+        "redis",
+        "saga-pattern"
       ],
       "discovery_method": "GitHub topic search"
     },
@@ -3510,17 +3557,6 @@
       "content_type": "blog"
     },
     {
-      "id": "f663e6e37fedd4f92ee1",
-      "title": "How OTel users can monitor databases natively in Datadog",
-      "summary": "Datadog natively maps OpenTelemetry (OTel) metrics from PostgreSQL, Redis, and MongoDB to its out-of-the-box dashboards, alongside Datadog Agent data.",
-      "url": "https://www.datadoghq.com/blog/opentelemetry-native-database-metrics/",
-      "date": "2026-12-01T00:00:00+00:00",
-      "project": "Datadog",
-      "source": "Datadog blog",
-      "category": "Article",
-      "content_type": "blog"
-    },
-    {
       "id": "5ad1c1cca529d3d6d8a0",
       "title": "NVIDIA Nemotron is now available in Elastic Inference Service (EIS)",
       "summary": "We are excited to announce NVIDIA Nemotron open models, including Nemotron 3 Ultra, Nemotron 3 Nano, 3.5 Lightning, and 3.5 Super VL, are now generally available across all Elastic cloud regions in Elastic Inference Service (EIS).",
@@ -3644,17 +3680,6 @@
       "content_type": "blog"
     },
     {
-      "id": "6d7a54f3e5f7859545aa",
-      "title": "Find and fix production issues autonomously with Bits AI",
-      "summary": "See how Bits AI detects, investigates, and remediates production issues while giving you control over the actions it takes.",
-      "url": "https://www.datadoghq.com/blog/bits-ai-autonomous-ops/",
-      "date": "2026-11-30T00:00:00+00:00",
-      "project": "Datadog",
-      "source": "Datadog blog",
-      "category": "Article",
-      "content_type": "blog"
-    },
-    {
       "id": "22771ba76333256f6383",
       "title": "Elastic achieves the new AWS Data Competency",
       "summary": "Elastic has been recognized in the new AWS Data Competency in five categories: Data Analytics Platforms; Data Governance and Security; Data Integration and Preparation; Specialized Databases; and BI & Data Visualization.",
@@ -3675,6 +3700,42 @@
       "source": "Elastic blog",
       "category": "Article",
       "content_type": "blog"
+    },
+    {
+      "id": "0078137f8b0e4b2707cf",
+      "title": "New observability project candidate: hamzafarooq/awesome-engineering-course",
+      "summary": "Learn the technical foundations of Forward Deployed Engineering with a free, hands-on AI agent engineering course by Hamza Farooq. Take it at hamzafarooq.github.io/awesome-engineering-course Created 2026-11-27T20:22:50Z; 13 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/hamzafarooq/awesome-engineering-course",
+      "date": "2026-11-27T20:22:50Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "hamzafarooq/awesome-engineering-course",
+      "stars": 13,
+      "topics": [
+        "agent-engineering",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "anthropic",
+        "claude",
+        "context-engineering",
+        "course",
+        "forward-deployed-engineer",
+        "forward-deployed-engineering",
+        "generative-ai",
+        "llm",
+        "llm-agents",
+        "llm-evaluation",
+        "mcp",
+        "multi-agent-systems",
+        "observability",
+        "python",
+        "tool-calling",
+        "tutorial"
+      ],
+      "discovery_method": "GitHub topic search"
     },
     {
       "id": "7ba4056bbfe8c6e1168c",
@@ -4320,35 +4381,6 @@
       "content_type": "blog"
     },
     {
-      "id": "0bc892f4ea49a16f83e8",
-      "title": "New observability project candidate: whoisqen/payments-platform",
-      "summary": "Multi-tenant payment orchestrator on Hyperswitch for AWS under PCI DSS: cell-based architecture, card vault, GitOps delivery, observability, security and disaster recovery Created 2026-11-21T22:40:16Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/whoisqen/payments-platform",
-      "date": "2026-11-21T22:40:16Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "whoisqen/payments-platform",
-      "stars": 2,
-      "topics": [
-        "aws",
-        "devsecops",
-        "disaster-recovery",
-        "gitops",
-        "hyperswitch",
-        "kubernetes",
-        "observability",
-        "payment-orchestration",
-        "payments",
-        "pci-dss",
-        "rust",
-        "terraform",
-        "terragrunt"
-      ],
-      "discovery_method": "GitHub topic search"
-    },
-    {
       "id": "8b5aa00f7cb2d31b68a3",
       "title": "November 21, 2026",
       "summary": "App Engine flexible environment PHP Security The following runtime language contains important security updates: PHP 8.2 and later : 8.2.36 , 8.3.37 , 8.4.28 , 8.5.13 Take immediate action by rebuilding and redeploying your applications to pick up the patched PHP runtime, and then remove any temporary session.upload progress.enabled = 0 mitigation settings from the php.ini file. For more information, see security bulletin GCP-2026-090 . App Engine standard environment PHP Security The following runtime language contains important security updates: PHP 8.2 and later : 8.2.36 , 8.3.37 , 8.4.28 , 8.5.13 Applications receive the patched runtime automatically with no action required. To refresh warm instances immediately, redeploy your application. If you added a temporary session.upload progress.enabled = 0 mitigation setting in the php.ini file, remove it and redeploy. For more information, see security bulletin GCP-2026-090 . Buildpacks Security The following runtime language contains important security updates: PHP 8.2 and later : 8.2.36 , 8.3.37 , 8.4.28 , 8.5.13 Take immediate actio",
@@ -4490,17 +4522,6 @@
       "source": "Isovalent / Cilium blog",
       "category": "Article",
       "content_type": "blog"
-    },
-    {
-      "id": "42b750eec981c556ea19",
-      "title": "November 18, 2026",
-      "summary": "API Gateway Feature Model routers can route to Google API endpoints on different hosts A model router can now reference Google API backends on different hosts, for example the global aiplatform.googleapis.com endpoint and a regional endpoint such as us-central1-aiplatform.googleapis.com , and in different projects. Previously, every backend referenced by a router had to share one hostname. Every backend referenced by a router must use https . Creating an API config with a router that uses http for any of its backends now fails; existing deployed gateways aren't affected. For more information, see Configure model routing . Access Approval Feature Access Approval supports the customized dashboard views that you save in Database Center and the queries that you save in the database Studio query editors in the Google Cloud console. These features are generally available ( GA ). Apigee Edge for Private Cloud Announcement Released Apigee Edge for Private Cloud 4.53.01.03. For the list of updated RPM packages and the patch update procedure, see 4.53.01.03 - Edge for Private Cloud release not",
-      "url": "https://docs.cloud.google.com/release-notes#November_18_2026",
-      "date": "2026-11-18T08:00:00+00:00",
-      "project": "Google Cloud Platform",
-      "source": "Google Cloud Platform release notes",
-      "category": "Release",
-      "content_type": "product-updates"
     },
     {
       "id": "c4a02ebf69116840a10d",
@@ -4730,42 +4751,6 @@
         }
       ],
       "new_components": []
-    },
-    {
-      "id": "5783f1c94aaf782fb689",
-      "title": "New observability project candidate: shenhui027-arch/Picus",
-      "summary": "Picus · 自托管 AI 运维平台 | Self-hosted incident investigation with service topology, metrics, logs and traces. Created 2026-11-16T14:27:02Z; 3 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/shenhui027-arch/Picus",
-      "date": "2026-11-16T14:27:02Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "shenhui027-arch/Picus",
-      "stars": 3,
-      "topics": [
-        "aiops",
-        "go",
-        "incident-response",
-        "observability",
-        "opentelemetry",
-        "prometheus",
-        "react",
-        "root-cause-analysis",
-        "self-hosted"
-      ],
-      "discovery_method": "GitHub topic search"
-    },
-    {
-      "id": "cbf78c3df059a7c225ea",
-      "title": "How attackers target banks through trusted logins and tools",
-      "summary": "Elastic’s November 2026 threat report shows how attackers exploit trusted sign-ins, AI tools, and remote access. Learn how financial institutions can connect security and fraud signals before money moves.",
-      "url": "https://www.elastic.co/blog/how-attackers-target-banks",
-      "date": "2026-11-16T00:00:00+00:00",
-      "project": "Elastic",
-      "source": "Elastic blog",
-      "category": "Article",
-      "content_type": "blog"
     },
     {
       "id": "e9d36cb1980207ef90de",
@@ -5105,6 +5090,29 @@
       "content_type": "blog"
     },
     {
+      "id": "beaea41b86d774aa6e60",
+      "title": "New observability project candidate: xiguahahaha/systemhelper-warning-redacted",
+      "summary": "SystemHelper (com.mobiletools.systemhelper) 预装遥测组件逆向分析与清除指南（脱敏版） Created 2026-11-09T05:53:11Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/xiguahahaha/systemhelper-warning-redacted",
+      "date": "2026-11-09T05:53:11Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "xiguahahaha/systemhelper-warning-redacted",
+      "stars": 2,
+      "topics": [
+        "android",
+        "china",
+        "malware-analysis",
+        "privacy",
+        "reverse-engineering",
+        "spyware",
+        "telemetry"
+      ],
+      "discovery_method": "GitHub topic search"
+    },
+    {
       "id": "32c24edaa648bd442b72",
       "title": "OpenTelemetry Collector Contrib v0.165.0",
       "summary": "The OpenTelemetry Collector Contrib contains everything in the opentelemetry-collector release, be sure to check the release notes there as well.",
@@ -5431,32 +5439,6 @@
       "content_type": "blog"
     },
     {
-      "id": "3804aea300c0c4836e56",
-      "title": "New observability project candidate: MicheleGravagnone/wildlife-monitoring",
-      "summary": "Wildlife monitoring for ESP32 camera traps: NestJS API, Python AI species classification, and a web dashboard, connected through RabbitMQ. Created 2026-11-01T12:53:32Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/MicheleGravagnone/wildlife-monitoring",
-      "date": "2026-11-01T12:53:32Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "MicheleGravagnone/wildlife-monitoring",
-      "stars": 2,
-      "topics": [
-        "computer-vision",
-        "google-cloud-platform",
-        "grafana",
-        "nestjs",
-        "postgresql",
-        "prisma-orm",
-        "prometheus",
-        "rabbitmq",
-        "terraform",
-        "wildlife-monitoring"
-      ],
-      "discovery_method": "GitHub topic search"
-    },
-    {
       "id": "34075cdbbcf5029f97fc",
       "title": "Deckhouse Prom++ v0.8.18",
       "summary": "Fixes",
@@ -5555,30 +5537,6 @@
       "source": "OpenTelemetry blog",
       "category": "Article",
       "content_type": "blog"
-    },
-    {
-      "id": "02436ca65c9e51f19fcd",
-      "title": "New observability project candidate: Dematom1/datadog-axi",
-      "summary": "Agent-ergonomic (axi) CLI for Datadog, output in TOON Created 2026-10-28T21:52:23Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
-      "url": "https://github.com/Dematom1/datadog-axi",
-      "date": "2026-10-28T21:52:23Z",
-      "project": "Emerging observability tools",
-      "source": "GitHub repository discovery",
-      "category": "Tool discovery",
-      "discovery_status": "candidate",
-      "repository": "Dematom1/datadog-axi",
-      "stars": 2,
-      "topics": [
-        "agent",
-        "agent-cli",
-        "axi",
-        "claude-code",
-        "codex",
-        "datadog",
-        "observability",
-        "skills"
-      ],
-      "discovery_method": "GitHub topic search"
     },
     {
       "id": "108241167f7b7b9cfa5c",
@@ -5767,6 +5725,38 @@
       "source": "OpenTelemetry official YouTube channel",
       "category": "Video",
       "content_type": "video"
+    },
+    {
+      "id": "4cbb4e2610effcdf0614",
+      "title": "New observability project candidate: ajmcastro/mazda-data-dashboard",
+      "summary": "Private dashboard for the data your Mazda sends to Mazda: trips, fuel, tire pressure, fault codes, warnings and alerts. Runs on your computer; installable iPhone app that works offline. DuckDB + FastAPI + React + TypeScript. Nothing leaves your device. Created 2026-10-23T21:55:48Z; 2 GitHub stars. Discovered via repository topics/search. This is a candidate, not confirmation of a product launch.",
+      "url": "https://github.com/ajmcastro/mazda-data-dashboard",
+      "date": "2026-10-23T21:55:48Z",
+      "project": "Emerging observability tools",
+      "source": "GitHub repository discovery",
+      "category": "Tool discovery",
+      "discovery_status": "candidate",
+      "repository": "ajmcastro/mazda-data-dashboard",
+      "stars": 2,
+      "topics": [
+        "dashboard",
+        "data-visualization",
+        "duckdb",
+        "fastapi",
+        "mazda",
+        "mazda-cx5",
+        "mazda-cx60",
+        "offline-first",
+        "privacy",
+        "pwa",
+        "react",
+        "self-hosted",
+        "telemetry",
+        "typescript",
+        "vehicle-data",
+        "webassembly"
+      ],
+      "discovery_method": "GitHub topic search"
     },
     {
       "id": "99b042cb7a44c572324c",
@@ -6532,17 +6522,6 @@
       "content_type": "blog"
     },
     {
-      "id": "ecd787aa03d5fd3208b4",
-      "title": "Elastic Cloud on Azure gets a speed boost: Compute-optimized instances on Azure Cobalt ARM",
-      "summary": "Starting September 24, 2026, Elastic Cloud on Azure adds compute-optimized (ARM) hardware profiles backed by Microsoft's Cobalt ARM processors, delivering up to 37% better throughput than the previous generation Ampere Altra VMs at lower cost.",
-      "url": "https://www.elastic.co/blog/elastic-cloud-azure-cobalt-arm",
-      "date": "2026-09-24T04:00:00+00:00",
-      "project": "Elastic",
-      "source": "Elastic blog",
-      "category": "Article",
-      "content_type": "blog"
-    },
-    {
       "id": "524d61d53ee732559006",
       "title": "September 23, 2026",
       "summary": "Change (2026-R40) Version updates GKE cluster versions have been updated. New versions available for upgrades and new clusters. The following versions are now available for new GKE clusters, and for manual control plane upgrades and node upgrades for existing clusters. For more information about versioning and upgrades, see GKE versioning and support and About GKE cluster upgrades . Rapid channel Note : Your clusters might not have these versions available. Rollouts are already in progress when we publish the release notes, and can take multiple days to complete across all Google Cloud zones. Version 1.36.4-gke.1391000 is now the default version for cluster creation in the Rapid channel. The following versions are now available in the Rapid channel: 1.34.11-gke.1209000 1.35.8-gke.1626000 1.36.4-gke.1495000 Alpha version 1.38.0-gke.1002000+preview is now available for GKE alpha clusters in the Rapid channel. The following versions are no longer available in the Rapid channel: 1.34.11-gke.1056000 1.35.8-gke.1380000 1.36.4-gke.1247000 1.37.0-gke.3165000 Clusters in this channel running ",
@@ -7252,17 +7231,6 @@
       "release_notes": "Had to do another version release due to broken base image SHAs. No changes.\r\n\r\n**Full Changelog**: https://github.com/thanos-io/thanos/compare/v0.42.3...v0.42.4",
       "change_sections": [],
       "new_components": []
-    },
-    {
-      "id": "813ae5ad3b72846360c5",
-      "title": "Honeycomb Named a Visionary in the 2026 Gartner® Magic Quadrant™ for Observability Platforms",
-      "summary": "For the third consecutive year, Honeycomb has been named a Visionary in the Gartner® Magic Quadrant™ for Observability Platforms. The recognition reflects Honeycomb's vision for fast, flexible, high-cardinality querying, agent-era observability with Agent Timeline and Canvas, and predictable event-based pricing at trillions of events.",
-      "url": "https://www.honeycomb.io/blog/honeycomb-named-visionary-2026-gartner-magic-quadrant-observability-platforms",
-      "date": "2026-07-29T13:00:00+00:00",
-      "project": "Honeycomb",
-      "source": "Honeycomb blog",
-      "category": "Article",
-      "content_type": "blog"
     },
     {
       "id": "29e866f2331455569dd6",
@@ -11214,24 +11182,6 @@
       "distributions": []
     },
     {
-      "id": "5e7cbebdd20e1cb838a8",
-      "title": "OTel feature gate: pkg.confignet.vsockTransportEnabled · main",
-      "summary": "ALPHA gate; introduced v0.166.0. When enabled, the vsock transport type can be used.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector/issues/242",
-      "date": null,
-      "project": "OpenTelemetry Collector core",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector",
-      "category": "Feature gate",
-      "feature_gate": "pkg.confignet.vsockTransportEnabled",
-      "gate_stage": "alpha",
-      "from_version": "v0.166.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector/blob/main/config/confignet/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
       "id": "8652a1f6383b51b0ab0c",
       "title": "OTel feature gate: pkg.configmiddleware.CustomTCPRouting · main",
       "summary": "ALPHA gate; introduced v0.164.0. When enabled, TCP-based clients and servers can override their dialing and listening behaviors to use custom TCP routing.",
@@ -11245,6 +11195,24 @@
       "from_version": "v0.164.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector/blob/main/config/configmiddleware/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "5e7cbebdd20e1cb838a8",
+      "title": "OTel feature gate: pkg.confignet.vsockTransportEnabled · main",
+      "summary": "ALPHA gate; introduced v0.166.0. When enabled, the vsock transport type can be used.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector/issues/242",
+      "date": null,
+      "project": "OpenTelemetry Collector core",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector",
+      "category": "Feature gate",
+      "feature_gate": "pkg.confignet.vsockTransportEnabled",
+      "gate_stage": "alpha",
+      "from_version": "v0.166.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector/blob/main/config/confignet/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -22823,42 +22791,6 @@
       ]
     },
     {
-      "id": "ef0399ebf2eca8979e8d",
-      "title": "OTel feature gate: awsemf.nodimrollupdefault · main",
-      "summary": "ALPHA gate; introduced v0.83.0. Changes the default AWS EMF Exporter Dimension rollup option to NoDimensionRollup",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/23997",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "awsemf.nodimrollupdefault",
-      "gate_stage": "alpha",
-      "from_version": "v0.83.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/awsemfexporter/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "2d15eddde81729b269c0",
-      "title": "OTel feature gate: exporter.awsemf.DisableLegacyResourceToTelemetryConversion · main",
-      "summary": "ALPHA gate; introduced v0.160.0. When enabled, the deprecated enabled and exclude_service_attributes fields in resource_to_telemetry_conversion are disabled, and included/excluded patterns must be used instead",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48861",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "exporter.awsemf.DisableLegacyResourceToTelemetryConversion",
-      "gate_stage": "alpha",
-      "from_version": "v0.160.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/awsemfexporter/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
       "id": "f2a81e5672d0359a281f",
       "title": "OTel feature gate: connector.spanmetrics.excludeResourceMetrics · main",
       "summary": "ALPHA gate; introduced v0.137.0. When enabled, connector will exclude all resource attributes.",
@@ -22944,6 +22876,42 @@
       "from_version": "v0.141.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/connector/spanmetricsconnector/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "ef0399ebf2eca8979e8d",
+      "title": "OTel feature gate: awsemf.nodimrollupdefault · main",
+      "summary": "ALPHA gate; introduced v0.83.0. Changes the default AWS EMF Exporter Dimension rollup option to NoDimensionRollup",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/23997",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "awsemf.nodimrollupdefault",
+      "gate_stage": "alpha",
+      "from_version": "v0.83.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/awsemfexporter/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "2d15eddde81729b269c0",
+      "title": "OTel feature gate: exporter.awsemf.DisableLegacyResourceToTelemetryConversion · main",
+      "summary": "ALPHA gate; introduced v0.160.0. When enabled, the deprecated enabled and exclude_service_attributes fields in resource_to_telemetry_conversion are disabled, and included/excluded patterns must be used instead",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48861",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "exporter.awsemf.DisableLegacyResourceToTelemetryConversion",
+      "gate_stage": "alpha",
+      "from_version": "v0.160.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/awsemfexporter/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -23147,24 +23115,6 @@
       "inventory": "versioned metadata.yaml"
     },
     {
-      "id": "2bfc11fd6d59636641d5",
-      "title": "OTel feature gate: exporter.googlecloud.CustomMonitoredResources · main",
-      "summary": "ALPHA gate; introduced v0.122.0. When enabled, the googlecloudexporter will map the OTLP metrics to the monitored resource type defined by the resource label gcp.resource_type. The MR labels are defined by resource labels with the prefix gcp.<monitored_resource_type>.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/38331",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "exporter.googlecloud.CustomMonitoredResources",
-      "gate_stage": "alpha",
-      "from_version": "v0.122.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/googlecloudexporter/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
       "id": "e770c3529e4776ab98d1",
       "title": "OTel feature gate: exporter.elasticsearch.Exemplars · main",
       "summary": "ALPHA gate; introduced v0.167.0. When enabled, exemplars are sent to ES",
@@ -23178,6 +23128,24 @@
       "from_version": "v0.167.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/elasticsearchexporter/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "2bfc11fd6d59636641d5",
+      "title": "OTel feature gate: exporter.googlecloud.CustomMonitoredResources · main",
+      "summary": "ALPHA gate; introduced v0.122.0. When enabled, the googlecloudexporter will map the OTLP metrics to the monitored resource type defined by the resource label gcp.resource_type. The MR labels are defined by resource labels with the prefix gcp.<monitored_resource_type>.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/38331",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "exporter.googlecloud.CustomMonitoredResources",
+      "gate_stage": "alpha",
+      "from_version": "v0.122.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/googlecloudexporter/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -23214,6 +23182,42 @@
       "from_version": "v0.157.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/kafkaexporter/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "a10420c7634d180253dc",
+      "title": "OTel feature gate: exporter.prometheus.DisableResourceToTelemetryConversion · main",
+      "summary": "STABLE gate; introduced v0.160.0. When enabled, the deprecated resource_to_telemetry_conversion section and legacy conversion fields are disabled, and resource_constant_labels must be used instead Stage transition/removal version: v0.169.0.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48861",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "exporter.prometheus.DisableResourceToTelemetryConversion",
+      "gate_stage": "stable",
+      "from_version": "v0.160.0",
+      "to_version": "v0.169.0",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/prometheusexporter/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "9eea822e691bd84db94f",
+      "title": "OTel feature gate: exporter.prometheus.DisableSendingQueue · main",
+      "summary": "BETA gate; introduced v0.166.0. When enabled, the deprecated sending_queue configuration option is disabled and rejected, as the Prometheus exporter is pull-based.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52830",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "exporter.prometheus.DisableSendingQueue",
+      "gate_stage": "beta",
+      "from_version": "v0.166.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/prometheusexporter/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -23309,42 +23313,6 @@
       "inventory": "versioned metadata.yaml"
     },
     {
-      "id": "a10420c7634d180253dc",
-      "title": "OTel feature gate: exporter.prometheus.DisableResourceToTelemetryConversion · main",
-      "summary": "STABLE gate; introduced v0.160.0. When enabled, the deprecated resource_to_telemetry_conversion section and legacy conversion fields are disabled, and resource_constant_labels must be used instead Stage transition/removal version: v0.169.0.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/48861",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "exporter.prometheus.DisableResourceToTelemetryConversion",
-      "gate_stage": "stable",
-      "from_version": "v0.160.0",
-      "to_version": "v0.169.0",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/prometheusexporter/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "9eea822e691bd84db94f",
-      "title": "OTel feature gate: exporter.prometheus.DisableSendingQueue · main",
-      "summary": "BETA gate; introduced v0.166.0. When enabled, the deprecated sending_queue configuration option is disabled and rejected, as the Prometheus exporter is pull-based.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52830",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "exporter.prometheus.DisableSendingQueue",
-      "gate_stage": "beta",
-      "from_version": "v0.166.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/prometheusexporter/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
       "id": "ae2247d561ffc3c51023",
       "title": "OTel feature gate: exporter.signalfx.consumeEntityEvents · main",
       "summary": "ALPHA gate; introduced v0.145.0. Process entity events from logs pipeline and convert to dimension property updates",
@@ -23358,60 +23326,6 @@
       "from_version": "v0.145.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/exporter/signalfxexporter/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "d49e36b2e8ccc5126b22",
-      "title": "OTel feature gate: extension.azureencoding.DontEmitV0LogConventions · main",
-      "summary": "STABLE gate; introduced v0.149.0. When enabled, v0 semconv log attribute names are not emitted. Stage transition/removal version: v0.170.0.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47543",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "extension.azureencoding.DontEmitV0LogConventions",
-      "gate_stage": "stable",
-      "from_version": "v0.149.0",
-      "to_version": "v0.170.0",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/encoding/azureencodingextension/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "b135f991fc242955301d",
-      "title": "OTel feature gate: extension.azureencoding.EmitV1LogConventions · main",
-      "summary": "STABLE gate; introduced v0.149.0. When enabled, v1 semconv log attribute names are emitted. Stage transition/removal version: v0.170.0.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47543",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "extension.azureencoding.EmitV1LogConventions",
-      "gate_stage": "stable",
-      "from_version": "v0.149.0",
-      "to_version": "v0.170.0",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/encoding/azureencodingextension/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "6ab88bbed48ff62d7178",
-      "title": "OTel feature gate: extension.encoding.googlecloudlogentryencoding.DontEmitV0RPCConventions · main",
-      "summary": "BETA gate; introduced v0.154.0. When enabled, audit log parser no longer emits the deprecated semconv v1.38.0 attributes rpc.jsonrpc.error_code and rpc.jsonrpc.error_message.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/22095",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "extension.encoding.googlecloudlogentryencoding.DontEmitV0RPCConventions",
-      "gate_stage": "beta",
-      "from_version": "v0.154.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/encoding/googlecloudlogentryencodingextension/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -23484,6 +23398,60 @@
       "from_version": "v0.150.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/encoding/awslogsencodingextension/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "6ab88bbed48ff62d7178",
+      "title": "OTel feature gate: extension.encoding.googlecloudlogentryencoding.DontEmitV0RPCConventions · main",
+      "summary": "BETA gate; introduced v0.154.0. When enabled, audit log parser no longer emits the deprecated semconv v1.38.0 attributes rpc.jsonrpc.error_code and rpc.jsonrpc.error_message.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/22095",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "extension.encoding.googlecloudlogentryencoding.DontEmitV0RPCConventions",
+      "gate_stage": "beta",
+      "from_version": "v0.154.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/encoding/googlecloudlogentryencodingextension/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "d49e36b2e8ccc5126b22",
+      "title": "OTel feature gate: extension.azureencoding.DontEmitV0LogConventions · main",
+      "summary": "STABLE gate; introduced v0.149.0. When enabled, v0 semconv log attribute names are not emitted. Stage transition/removal version: v0.170.0.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47543",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "extension.azureencoding.DontEmitV0LogConventions",
+      "gate_stage": "stable",
+      "from_version": "v0.149.0",
+      "to_version": "v0.170.0",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/encoding/azureencodingextension/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "b135f991fc242955301d",
+      "title": "OTel feature gate: extension.azureencoding.EmitV1LogConventions · main",
+      "summary": "STABLE gate; introduced v0.149.0. When enabled, v1 semconv log attribute names are emitted. Stage transition/removal version: v0.170.0.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47543",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "extension.azureencoding.EmitV1LogConventions",
+      "gate_stage": "stable",
+      "from_version": "v0.149.0",
+      "to_version": "v0.170.0",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/extension/encoding/azureencodingextension/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -23777,114 +23745,6 @@
       "inventory": "versioned metadata.yaml"
     },
     {
-      "id": "251f324016c4a8b78f37",
-      "title": "OTel feature gate: filelog.allowFileDeletion · main",
-      "summary": "BETA gate; introduced v0.70.0. When enabled, allows usage of the `delete_after_read` setting.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/16314",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "filelog.allowFileDeletion",
-      "gate_stage": "beta",
-      "from_version": "v0.70.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "4d91ea19a8b23cb7fdd7",
-      "title": "OTel feature gate: filelog.allowHeaderMetadataParsing · main",
-      "summary": "BETA gate; introduced v0.73.0. When enabled, allows usage of the `header` setting.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/18198",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "filelog.allowHeaderMetadataParsing",
-      "gate_stage": "beta",
-      "from_version": "v0.73.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "c157e1fb3db18b1bd9f5",
-      "title": "OTel feature gate: filelog.mtimeSortType · main",
-      "summary": "BETA gate; introduced v0.89.0. When enabled, allows usage of `ordering_criteria.mode` = `mtime`.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/27812",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "filelog.mtimeSortType",
-      "gate_stage": "beta",
-      "from_version": "v0.89.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "5f9230780f3625c93469",
-      "title": "OTel feature gate: filelog.requireExplicitTopN · main",
-      "summary": "ALPHA gate; introduced v0.159.0. When enabled, requires `ordering_criteria.top_n` to be set explicitly when `ordering_criteria.sort_by` is configured. When disabled, an unset `top_n` falls back to the legacy default of 1.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47444",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "filelog.requireExplicitTopN",
-      "gate_stage": "alpha",
-      "from_version": "v0.159.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "3ac5515c1c2bedaa3884",
-      "title": "OTel feature gate: filelog.windows.caseInsensitive · main",
-      "summary": "BETA gate; introduced v0.142.0. On Windows, make matching patterns in include/exclude case insensitive.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/43777",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "filelog.windows.caseInsensitive",
-      "gate_stage": "beta",
-      "from_version": "v0.142.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "04c9e137f9c00268b9da",
-      "title": "OTel feature gate: filelog.windows.keepFilesOpen · main",
-      "summary": "ALPHA gate; introduced v0.168.0. On Windows, keep file handles open between poll cycles so that data written to a file that was rotated out of the matching pattern can still be read, matching the behavior on other platforms. When disabled (the default), files are closed immediately after each poll on Windows. Rotation that renames over or deletes a file that is still held open can fail when enabled.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49213",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "filelog.windows.keepFilesOpen",
-      "gate_stage": "alpha",
-      "from_version": "v0.168.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
       "id": "e0b51ecb400dfeab7a89",
       "title": "OTel feature gate: logs.assignKeys · main",
       "summary": "BETA gate; introduced v0.93.0. When enabled, allows usage of `assign_keys` transformer.",
@@ -24011,6 +23871,114 @@
       "inventory": "versioned metadata.yaml"
     },
     {
+      "id": "251f324016c4a8b78f37",
+      "title": "OTel feature gate: filelog.allowFileDeletion · main",
+      "summary": "BETA gate; introduced v0.70.0. When enabled, allows usage of the `delete_after_read` setting.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/16314",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "filelog.allowFileDeletion",
+      "gate_stage": "beta",
+      "from_version": "v0.70.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "4d91ea19a8b23cb7fdd7",
+      "title": "OTel feature gate: filelog.allowHeaderMetadataParsing · main",
+      "summary": "BETA gate; introduced v0.73.0. When enabled, allows usage of the `header` setting.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/18198",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "filelog.allowHeaderMetadataParsing",
+      "gate_stage": "beta",
+      "from_version": "v0.73.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "c157e1fb3db18b1bd9f5",
+      "title": "OTel feature gate: filelog.mtimeSortType · main",
+      "summary": "BETA gate; introduced v0.89.0. When enabled, allows usage of `ordering_criteria.mode` = `mtime`.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/27812",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "filelog.mtimeSortType",
+      "gate_stage": "beta",
+      "from_version": "v0.89.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "5f9230780f3625c93469",
+      "title": "OTel feature gate: filelog.requireExplicitTopN · main",
+      "summary": "ALPHA gate; introduced v0.159.0. When enabled, requires `ordering_criteria.top_n` to be set explicitly when `ordering_criteria.sort_by` is configured. When disabled, an unset `top_n` falls back to the legacy default of 1.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/47444",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "filelog.requireExplicitTopN",
+      "gate_stage": "alpha",
+      "from_version": "v0.159.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "3ac5515c1c2bedaa3884",
+      "title": "OTel feature gate: filelog.windows.caseInsensitive · main",
+      "summary": "BETA gate; introduced v0.142.0. On Windows, make matching patterns in include/exclude case insensitive.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/43777",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "filelog.windows.caseInsensitive",
+      "gate_stage": "beta",
+      "from_version": "v0.142.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "04c9e137f9c00268b9da",
+      "title": "OTel feature gate: filelog.windows.keepFilesOpen · main",
+      "summary": "ALPHA gate; introduced v0.168.0. On Windows, keep file handles open between poll cycles so that data written to a file that was rotated out of the matching pattern can still be read, matching the behavior on other platforms. When disabled (the default), files are closed immediately after each poll on Windows. Rotation that renames over or deletes a file that is still held open can fail when enabled.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49213",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "filelog.windows.keepFilesOpen",
+      "gate_stage": "alpha",
+      "from_version": "v0.168.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/stanza/fileconsumer/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
       "id": "35017927e7360a71ba1e",
       "title": "OTel feature gate: pkg.translator.azurelogs.DontEmitV0LogConventions · main",
       "summary": "BETA gate; introduced v0.147.0. When enabled, the deprecated semconv attributes code.function and code.filepath are not emitted. Requires pkg.translator.azurelogs.EmitV1LogConventions to also be enabled.",
@@ -24042,42 +24010,6 @@
       "from_version": "v0.147.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/translator/azurelogs/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "5c3d9ae4bde7d0b50cb7",
-      "title": "OTel feature gate: pkg.translator.faro.DontEmitV0DeploymentEnvironmentConventions · main",
-      "summary": "STABLE gate; introduced v0.155.0. When enabled, the Faro translator no longer emits the deprecated deployment.environment attribute (semconv v1.26.0). Requires pkg.translator.faro.EmitV1DeploymentEnvironmentConventions to also be enabled. Stage transition/removal version: v0.170.0.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45074",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "pkg.translator.faro.DontEmitV0DeploymentEnvironmentConventions",
-      "gate_stage": "stable",
-      "from_version": "v0.155.0",
-      "to_version": "v0.170.0",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/translator/faro/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "e10d8c1a4f4f2a41360f",
-      "title": "OTel feature gate: pkg.translator.faro.EmitV1DeploymentEnvironmentConventions · main",
-      "summary": "STABLE gate; introduced v0.155.0. When enabled, the Faro translator emits deployment.environment.name (semconv v1.40.0) instead of the deprecated deployment.environment (semconv v1.26.0). Stage transition/removal version: v0.170.0.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45074",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "pkg.translator.faro.EmitV1DeploymentEnvironmentConventions",
-      "gate_stage": "stable",
-      "from_version": "v0.155.0",
-      "to_version": "v0.170.0",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/translator/faro/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -24119,6 +24051,24 @@
       "inventory": "versioned metadata.yaml"
     },
     {
+      "id": "a89d43a74b5d738b712d",
+      "title": "OTel feature gate: translator.skywalking.useStableSemconv · main",
+      "summary": "ALPHA gate; introduced v0.146.0. When enabled, uses stable semantic conventions (v1.38.0) for attribute names (e.g., url.full, http.response.status_code, db.namespace, server.address). When disabled, uses legacy attribute names (e.g., http.url, http.status_code, db.name, net.peer.name).",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/44796",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "translator.skywalking.useStableSemconv",
+      "gate_stage": "alpha",
+      "from_version": "v0.146.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/translator/skywalking/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
       "id": "e1307009bce3d33cc93c",
       "title": "OTel feature gate: pkg.prometheus.KeepIdentifyingResourceAttributes · main",
       "summary": "BETA gate; introduced v0.165.0. Preserve service.name, service.namespace, and service.instance.id as labels on target_info in addition to job and instance.",
@@ -24150,24 +24100,6 @@
       "from_version": "v0.165.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/translator/prometheus/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "a89d43a74b5d738b712d",
-      "title": "OTel feature gate: translator.skywalking.useStableSemconv · main",
-      "summary": "ALPHA gate; introduced v0.146.0. When enabled, uses stable semantic conventions (v1.38.0) for attribute names (e.g., url.full, http.response.status_code, db.namespace, server.address). When disabled, uses legacy attribute names (e.g., http.url, http.status_code, db.name, net.peer.name).",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/44796",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "translator.skywalking.useStableSemconv",
-      "gate_stage": "alpha",
-      "from_version": "v0.146.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/translator/skywalking/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -24317,6 +24249,42 @@
       "inventory": "versioned metadata.yaml"
     },
     {
+      "id": "5c3d9ae4bde7d0b50cb7",
+      "title": "OTel feature gate: pkg.translator.faro.DontEmitV0DeploymentEnvironmentConventions · main",
+      "summary": "STABLE gate; introduced v0.155.0. When enabled, the Faro translator no longer emits the deprecated deployment.environment attribute (semconv v1.26.0). Requires pkg.translator.faro.EmitV1DeploymentEnvironmentConventions to also be enabled. Stage transition/removal version: v0.170.0.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45074",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "pkg.translator.faro.DontEmitV0DeploymentEnvironmentConventions",
+      "gate_stage": "stable",
+      "from_version": "v0.155.0",
+      "to_version": "v0.170.0",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/translator/faro/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "e10d8c1a4f4f2a41360f",
+      "title": "OTel feature gate: pkg.translator.faro.EmitV1DeploymentEnvironmentConventions · main",
+      "summary": "STABLE gate; introduced v0.155.0. When enabled, the Faro translator emits deployment.environment.name (semconv v1.40.0) instead of the deprecated deployment.environment (semconv v1.26.0). Stage transition/removal version: v0.170.0.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/45074",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "pkg.translator.faro.EmitV1DeploymentEnvironmentConventions",
+      "gate_stage": "stable",
+      "from_version": "v0.155.0",
+      "to_version": "v0.170.0",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/pkg/translator/faro/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
       "id": "834b518745bb703f47af",
       "title": "OTel feature gate: processor.k8sattributes.DontEmitV0K8sConventions · main",
       "summary": "BETA gate; introduced v0.145.0. When enabled, semconv legacy attributes are disabled.",
@@ -24443,24 +24411,6 @@
       "inventory": "versioned metadata.yaml"
     },
     {
-      "id": "bd336e95b5142e268d91",
-      "title": "OTel feature gate: processor.resourcedetection.lambda.faasMaxMemoryBytes · main",
-      "summary": "ALPHA gate; introduced v0.167.0. When enabled, the lambda detector emits `faas.max_memory` as an int in bytes, as defined by the semantic conventions, instead of a string in MiB.",
-      "url": "https://github.com/open-telemetry/opentelemetry-go-contrib/issues/8940",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "processor.resourcedetection.lambda.faasMaxMemoryBytes",
-      "gate_stage": "alpha",
-      "from_version": "v0.167.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/resourcedetectionprocessor/internal/aws/lambda/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
       "id": "8ae090389551de9c4dc2",
       "title": "OTel feature gate: processor.resourcedetection.elasticbeanstalk.DontEmitV0DeploymentConventions · main",
       "summary": "ALPHA gate; introduced v0.159.0. When enabled, the detector no longer emits the deprecated deployment.environment and service.instance.id resource attributes. Requires processor.resourcedetection.elasticbeanstalk.EmitV1DeploymentConventions to also be enabled.",
@@ -24497,6 +24447,24 @@
       "inventory": "versioned metadata.yaml"
     },
     {
+      "id": "bd336e95b5142e268d91",
+      "title": "OTel feature gate: processor.resourcedetection.lambda.faasMaxMemoryBytes · main",
+      "summary": "ALPHA gate; introduced v0.167.0. When enabled, the lambda detector emits `faas.max_memory` as an int in bytes, as defined by the semantic conventions, instead of a string in MiB.",
+      "url": "https://github.com/open-telemetry/opentelemetry-go-contrib/issues/8940",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "processor.resourcedetection.lambda.faasMaxMemoryBytes",
+      "gate_stage": "alpha",
+      "from_version": "v0.167.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/resourcedetectionprocessor/internal/aws/lambda/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
       "id": "0cd705cbc73aaa7b526d",
       "title": "OTel feature gate: processor.azuredetector.RenameResourceGroupAttribute · main",
       "summary": "ALPHA gate; introduced v0.165.0. When enabled, the azure detector emits the azure.resource_group.name resource attribute instead of azure.resourcegroup.name, aligning with semantic convention naming.",
@@ -24510,6 +24478,24 @@
       "from_version": "v0.165.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/resourcedetectionprocessor/internal/azure/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "189b0750a2427ee25d50",
+      "title": "OTel feature gate: processor.resourcedetection.consul.prefixMetaAttributes · main",
+      "summary": "ALPHA gate; introduced v0.159.0. When enabled, Consul node metadata is emitted as `consul.meta.<key>` resource attributes instead of `<key>`.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49988",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "processor.resourcedetection.consul.prefixMetaAttributes",
+      "gate_stage": "alpha",
+      "from_version": "v0.159.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/resourcedetectionprocessor/internal/consul/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -24546,24 +24532,6 @@
       "from_version": "v0.167.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/resourcedetectionprocessor/internal/gcp/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "189b0750a2427ee25d50",
-      "title": "OTel feature gate: processor.resourcedetection.consul.prefixMetaAttributes · main",
-      "summary": "ALPHA gate; introduced v0.159.0. When enabled, Consul node metadata is emitted as `consul.meta.<key>` resource attributes instead of `<key>`.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/49988",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "processor.resourcedetection.consul.prefixMetaAttributes",
-      "gate_stage": "alpha",
-      "from_version": "v0.159.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/processor/resourcedetectionprocessor/internal/consul/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -24785,6 +24753,24 @@
       "inventory": "versioned metadata.yaml"
     },
     {
+      "id": "bbeaaf8015b0f98a81f6",
+      "title": "OTel feature gate: receiver.awscontainerinsightreceiver.useNewTypeName · main",
+      "summary": "ALPHA gate; introduced v0.143.0. When enabled, the receiver uses the new component type name 'awscontainerinsight' instead of 'awscontainerinsightreceiver'.",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/44052",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "receiver.awscontainerinsightreceiver.useNewTypeName",
+      "gate_stage": "alpha",
+      "from_version": "v0.143.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/awscontainerinsightreceiver/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
       "id": "5cb7941a7fa489fcb201",
       "title": "OTel feature gate: receiver.awsecscontainermetrics.DontEmitV0ContainerConventions · main",
       "summary": "ALPHA gate; introduced v0.157.0. When enabled, the receiver no longer emits the deprecated semconv v1.21.0 attribute container.image.tag. Requires receiver.awsecscontainermetrics.EmitV1ContainerConventions to also be enabled.",
@@ -24816,24 +24802,6 @@
       "from_version": "v0.157.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/awsecscontainermetricsreceiver/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
-      "id": "bbeaaf8015b0f98a81f6",
-      "title": "OTel feature gate: receiver.awscontainerinsightreceiver.useNewTypeName · main",
-      "summary": "ALPHA gate; introduced v0.143.0. When enabled, the receiver uses the new component type name 'awscontainerinsight' instead of 'awscontainerinsightreceiver'.",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/44052",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "receiver.awscontainerinsightreceiver.useNewTypeName",
-      "gate_stage": "alpha",
-      "from_version": "v0.143.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/awscontainerinsightreceiver/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
@@ -25379,24 +25347,6 @@
       "inventory": "versioned metadata.yaml"
     },
     {
-      "id": "59cf7904feaec61ac5d5",
-      "title": "OTel feature gate: receiver.vcenter.resourcePoolMemoryUsageAttribute · main",
-      "summary": "BETA gate; introduced v0.105.0. Enables the memory usage type attribute for the vcenter.resource_pool.memory.usage metric",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/33741",
-      "date": null,
-      "project": "OpenTelemetry Collector contrib",
-      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
-      "category": "Feature gate",
-      "feature_gate": "receiver.vcenter.resourcePoolMemoryUsageAttribute",
-      "gate_stage": "beta",
-      "from_version": "v0.105.0",
-      "to_version": "",
-      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/vcenterreceiver/metadata.yaml",
-      "flag_scope": "--feature-gates",
-      "collector_ref": "main",
-      "inventory": "versioned metadata.yaml"
-    },
-    {
       "id": "14d38e4d4d353e875171",
       "title": "OTel feature gate: domainControllers.autodiscovery · main",
       "summary": "ALPHA gate; introduced v0.150.0. When enabled and is remote automatically discover domain controllers through joined controllers and  start collecting logs from specified channel.",
@@ -25410,6 +25360,24 @@
       "from_version": "v0.150.0",
       "to_version": "",
       "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/windowseventlogreceiver/metadata.yaml",
+      "flag_scope": "--feature-gates",
+      "collector_ref": "main",
+      "inventory": "versioned metadata.yaml"
+    },
+    {
+      "id": "59cf7904feaec61ac5d5",
+      "title": "OTel feature gate: receiver.vcenter.resourcePoolMemoryUsageAttribute · main",
+      "summary": "BETA gate; introduced v0.105.0. Enables the memory usage type attribute for the vcenter.resource_pool.memory.usage metric",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/33741",
+      "date": null,
+      "project": "OpenTelemetry Collector contrib",
+      "source": "OpenTelemetry feature-gate metadata · open-telemetry/opentelemetry-collector-contrib",
+      "category": "Feature gate",
+      "feature_gate": "receiver.vcenter.resourcePoolMemoryUsageAttribute",
+      "gate_stage": "beta",
+      "from_version": "v0.105.0",
+      "to_version": "",
+      "component_metadata": "https://github.com/open-telemetry/opentelemetry-collector-contrib/blob/main/receiver/vcenterreceiver/metadata.yaml",
       "flag_scope": "--feature-gates",
       "collector_ref": "main",
       "inventory": "versioned metadata.yaml"
